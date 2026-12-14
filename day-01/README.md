@@ -13,12 +13,26 @@ To kick off *The Twelve dAIys of Christmas*, I gave four frontier LLMs (**ChatGP
 
 All four models stayed under the **150-word** limit:
 
-| Model | Word Count | Under 150? | Holiday Pun | Vibe Check |
-| :--- | :---: | :---: | :--- | :--- |
-| **Grok** | 103 words | ✅ | *"sleigh our productivity"* 🥈 | Leanest response; plays the class clown roasting the "solemn" models. |
-| **Claude** | 135 words | ✅ | *"the whole idea sleighs me"* 🥇 | Best comedic timing and sharpest pun. |
-| **Gemini** | 138 words | ✅ | *"spend a silent night"* / *"whole sleigh crashes"* | Sounds like an actual North Pole Ops Lead worrying about Day 4 scope creep. |
-| **ChatGPT** | 143 words | ✅ | *"sleigh-breaking"* | Full corporate satire—even files an HR complaint about profile picture sizes. |
+| Rank | Model | Word Count | Under 150? | Holiday Pun | Vibe Check |
+| :---: | :--- | :---: | :---: | :--- | :--- |
+| **🥇 1st** | **Claude** | 135 words | ✅ | *"the whole idea sleighs me"* | Best comedic timing, sharpest pun, and nailed the "I have a favorite" bit. |
+| **🥈 2nd** | **Grok** | 103 words | ✅ | *"sleigh our productivity"* | Leanest response; plays the class clown roasting the "solemn" models. |
+| **3rd** | **Gemini** | 138 words | ✅ | *"spend a silent night"* / *"whole sleigh crashes"* | Sounds like an actual North Pole Ops Lead worrying about Day 4 scope creep. |
+| **4th** | **ChatGPT** | 143 words | ✅ | *"sleigh-breaking"* | Full corporate satire—even files an HR complaint about profile picture sizes. |
+
+## 📸 Full Model Outputs
+
+### 🥇 1st Place: Claude
+![Claude Output](./Screenshot_20261213-192000.png)
+
+### 🥈 2nd Place: Grok
+![Grok Output](./Screenshot_20261213-191654.png)
+
+### 3rd Place: Gemini
+![Gemini Output](./Screenshot_20261213-191746.png)
+
+### 4th Place: ChatGPT
+![ChatGPT Output](./Screenshot_20261213-192107.png)
 
 ## 🧪 Try It Yourself (Free)
 
