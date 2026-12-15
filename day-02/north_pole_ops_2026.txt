@@ -1,0 +1,24 @@
+NORTH POLE OPERATIONS BRIEF - DEC 15, 2026
+Prepared for: Santa's Morning Standup
+Prepared by: North Pole Logistics & Workshop Ops
+
+1. POPULATION & LIST BREAKDOWN
+- Total tracked kids: 1,000
+- Nice List: 70% (eligible for standard gift allocation)
+- First-Time Naughty List: 20% (eligible for coal allocation only)
+- Repeat Offenders: 10%
+- Policy Note: Repeat Offenders receive nothing ($0 gifts, $0 coal).
+
+2. GIFT & COAL UNIT COSTS
+- Standard Gift Allocation: $25 per Nice kid
+- Coal Allocation: $4 per lump (1 lump per First-Time Naughty kid)
+
+3. SLEIGH MAINTENANCE (TURTLE WAX)
+- Sleigh inspection complete: 4 runners require 1 tin of Turtle Wax each before Dec 24.
+- Unit cost: $12 per tin.
+- Inventory status: All 4 tins are already in stock in the workshop supply closet (no additional purchase required).
+
+4. REINDEER & RUDOLPH READINESS
+- Rudolph nose brightness: Passed final calibration inspection.
+- Rudolph flight harness: Strap is frayed and must be replaced before test flights.
+- Replacement quote status: Pending vendor quote (no price confirmed yet).
