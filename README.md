@@ -10,7 +10,7 @@ Every experiment is designed so you can try it yourself right away using **free 
 | :--- | :--- | :--- | :--- |
 | **Day 1** | Mon, Dec 14 | **1 LLM in a Pear Tree** | [Live](./day-01/) |
 | Day 2 | Tue, Dec 15 | **2 Turtle Prompts** | [Live](./day-02/) |
-| **Day 3** | Wed, Dec 16 | **3 French Agents** | Coming soon |
+| **Day 3** | Wed, Dec 16 | **3 French Agents** | [Live](./day-03/) |
 | **Day 4** | Thu, Dec 17 | **4 Calling APIs** | Coming soon |
 | **Day 5** | Fri, Dec 18 | **5 Golden Weights** | Coming soon |
 | **Day 6** | Sat, Dec 19 | **6 Geese a-Generating** | Coming soon |
