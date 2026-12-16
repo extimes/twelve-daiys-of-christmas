@@ -4,7 +4,7 @@
 **Date:** Wednesday, December 16, 2026  
 **Tools:** LangGraph (Open-Source, \$0) + Gemini (`gemini-3.5-flash-lite`) in Google Colab
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]([https://colab.research.google.com/])
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/extimes/twelve-daiys-of-christmas/blob/main/day-03/day_03.ipynb)
 
 ---
 
