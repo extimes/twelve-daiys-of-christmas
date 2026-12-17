@@ -1,26 +1,132 @@
-# 🎄 The Twelve dAIys of Christmas (Dec 14–25, 2026)
+# 🎄 The Twelve dAIys of Christmas
 
-Welcome to **The Twelve dAIys of Christmas**—a 12-day holiday AI series on LinkedIn featuring cute, meta, and practical AI experiments running through Christmas Day.
+**12 Days. 12 AI Experiments. One Christmas Day Finale.**
 
-Every experiment is designed so you can try it yourself right away using **free or freemium AI tools** (where I test on a paid plan or small API credit, I'll note it clearly and point you to the free alternative).
-
-## 📅 The 12-Day Lineup
-
-| Day | Date | Theme | Status |
-| :--- | :--- | :--- | :--- |
-| **Day 1** | Mon, Dec 14 | **1 LLM in a Pear Tree** | [Live](./day-01/) |
-| Day 2 | Tue, Dec 15 | **2 Turtle Prompts** | [Live](./day-02/) |
-| **Day 3** | Wed, Dec 16 | **3 French Agents** | [Live](./day-03/) |
-| **Day 4** | Thu, Dec 17 | **4 Calling APIs** | [Live](./day-04/) |
-| **Day 5** | Fri, Dec 18 | **5 Golden Weights** | Coming soon |
-| **Day 6** | Sat, Dec 19 | **6 Geese a-Generating** | Coming soon |
-| **Day 7** | Sun, Dec 20 | **7 Swans a-Synthesizing** | Coming soon |
-| **Day 8** | Mon, Dec 21 | **8 Maids a-Scraping** | Coming soon |
-| **Day 9** | Tue, Dec 22 | **9 Ladies Dancing** | Coming soon |
-| **Day 10** | Wed, Dec 23 | **10 Lords a-Coding** | Coming soon |
-| **Day 11** | Thu, Dec 24 | **11 Pipers Piping** | Coming soon |
-| **Day 12** | Fri, Dec 25 | **12 Drummers Drumming** | Coming soon |
+📅 December 14–25, 2026  
+🎅 Created by John Zak
 
 ---
 
-© 2026 [John Zak]. All rights reserved.
+What can you actually accomplish with AI using tools available to practically anyone?
+
+How much technical expertise do you need? How much does it cost? What happens when things go wrong? And how much of what we're being told about AI holds up when we actually try it?
+
+Over twelve days, I'm exploring those questions through a series of Christmas-themed AI experiments, published daily on LinkedIn.
+
+We'll start with familiar AI chatbots, progressively introduce more sophisticated capabilities, and work toward building a playable browser game for Christmas Day.
+
+Along the way, we'll explore the implications for business, technology, productivity, governance, and decision-making.
+
+Santa's workshop is our testing ground.
+
+## 🎁 What's in It for You?
+
+Whether you're an executive evaluating AI investments, a professional exploring new ways of working, a technologist experimenting with emerging capabilities, or simply AI-curious, you're invited to participate.
+
+Each experiment is designed to help you understand:
+
+* What the technology can do.
+* How it works.
+* Where it creates business value.
+* Where it falls short.
+* What you still need to worry about.
+
+You don't need a computer science degree, an enterprise technology budget, or a team of developers to follow along.
+
+## 🚀 Two Ways to Participate
+
+### Option A: Explore the Experiment
+
+**Time:** Approximately 3–5 minutes  
+**Technical experience required:** None  
+**Cost:** $0
+
+Read the experiment, examine the actual AI-generated results, and consider the business implications.
+
+No installations, API keys, or programming required.
+
+### Option B: Run It Yourself
+
+**Time:** Typically 10–20 minutes  
+**Technical experience required:** Varies by experiment  
+**Cost:** Free or freemium where possible
+
+Follow the instructions, use the provided prompts and notebooks, and compare your results with mine.
+
+Where an experiment requires code, I'll provide it. Where an experiment requires an account, API key, or additional setup, I'll walk you through it.
+
+You can start on any day or follow the entire series in sequence.
+
+---
+
+## 📅 The 12-Day Lineup
+
+| Day | Experiment | What We're Exploring |
+| :--- | :--- | :--- |
+| Dec 14 | 🍐 [**1 LLM in a Pear Tree**](./day-01/) | How four AI models respond to the same instructions. |
+| Dec 15 | 🐢 [**2 Turtle Prompts**](./day-02/) | Prompt engineering, context, and the dangers of invented information. |
+| Dec 16 | 🐦 [**3 French Agents**](./day-03/) | Multi-agent workflows, orchestration, and automated quality control. |
+| Dec 17 | 📡 [**4 Calling APIs**](./day-04/) | Connecting AI to external systems and live data. |
+| Dec 18 | **5 Golden Weights** | Coming soon |
+| Dec 19 | **6 Geese a-Generating** | Coming soon |
+| Dec 20 | **7 Swans a-Synthesizing** | Coming soon |
+| Dec 21 | **8 Maids a-Scraping** | Coming soon |
+| Dec 22 | **9 Ladies Dancing** | Coming soon |
+| Dec 23 | **10 Lords a-Coding** | Coming soon |
+| Dec 24 | **11 Pipers Piping** | Coming soon |
+| Dec 25 | 🎮 **12 Drummers Drumming** | The Christmas Day finale! |
+
+---
+
+## 🧪 About the Experiments
+
+These are actual experiments, with actual outputs, actual limitations, and occasionally unexpected results.
+
+Sometimes the AI gets it right.
+
+Sometimes it invents a $45 billion operating budget for the North Pole.
+
+Sometimes it retrieves eight weather measurements, omits critical information from its executive summary, and receives an enthusiastic approval from another AI agent.
+
+Those outcomes are part of the experiment.
+
+I'll share the prompts, instructions, code, and results so you can reproduce the experiments, challenge the conclusions, and draw your own insights.
+
+Your results may differ from mine. That's worth exploring, too.
+
+## 💰 What Does It Cost?
+
+The goal is to make these experiments accessible using free or freemium AI tools wherever practical.
+
+* Where I use a paid subscription, I'll identify it.
+* Where free alternatives are available, I'll point them out.
+* Where API usage limits or credits apply, I'll explain them.
+* Where additional software is required, I'll provide setup instructions.
+
+Pricing, model availability, and free-tier allowances may change over time.
+
+## 🎮 Where Is This All Going?
+
+On Christmas Day, we'll bring together capabilities explored throughout the series to create a playable holiday browser game.
+
+Between now and then, we'll explore the individual building blocks, the opportunities they create, and the challenges of getting them to work together.
+
+Will it all come together by Christmas morning?
+
+Well, that's part of the experiment.
+
+---
+
+## 💬 Join the Conversation
+
+Try the experiments. Change the prompts. Challenge the assumptions. Break things. Improve them.
+
+If you get different results, discover a better approach, or see an application in your own organization, I'd love to hear about it.
+
+Follow the series on [LinkedIn](https://linkedin.com/in/JohnZak) or bookmark this repository and check back daily.
+
+**Happy experimenting, and Merry Christmas!** 🎄
+
+---
+
+© 2026 John Zak. All rights reserved.
