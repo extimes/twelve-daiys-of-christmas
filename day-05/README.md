@@ -139,6 +139,50 @@ Ollama 0.40.22, Qwen3 model tags listed above, one execution per model per task,
 
 This is a small exploratory benchmark, not a controlled scientific ranking. Model tags, quantization, runtime versions, hardware, caching and instruction handling may affect results. The 4B model emitted reasoning in its response and hit the length limit. API success indicates a completed request, not a correct or complete answer. The hosted notebook is a reproduction path, not a measured cloud benchmark.
 
+### 🍎 Using macOS or Linux?
+
+My experiment was conducted on Windows, but you don't need the same operating system or hardware to participate.
+
+Instead of maintaining separate instructions for every possible hardware and operating system combination, let's use AI to help you reproduce the experiment on your own computer.
+
+Copy the following prompt into ChatGPT, Claude, Gemini or another AI assistant capable of reading GitHub repositories.
+
+```text
+I want to reproduce the Five Golden Weights experiment:
+
+https://github.com/extimes/twelve-daiys-of-christmas/blob/main/day-05/README.md
+
+Act as my technical guide and help me reproduce this experiment on my own computer.
+
+Before providing instructions, ask me about:
+
+- My operating system and version.
+- My processor, available RAM and GPU, if applicable.
+- My available disk space.
+- My technical experience and ability to install software.
+
+Then:
+
+1. Recommend which of the five Qwen3 models my hardware can reasonably run.
+2. Guide me through installing and configuring Ollama for my operating system.
+3. Provide appropriate terminal commands and explain what each command does.
+4. Retrieve and preserve the original benchmark prompts from prompts.json.
+5. Use the same inference settings documented in the experiment: temperature 0, seed 42, context size 4096, generation limit 512 tokens, and thinking requested off.
+6. Help me measure inference speed, response quality and hardware utilization.
+7. Help me verify that inference continues to work after disconnecting from the internet.
+8. Compare my actual results with the published benchmark and expected answers.
+
+Do not assume I have administrator privileges or dedicated GPU hardware.
+
+Do not modify the benchmark prompts, invent results or claim that my hardware supports something without verification.
+
+Guide me through one step at a time. Wait for me to confirm each step before continuing.
+```
+
+If your AI assistant cannot access GitHub directly, provide it with this README and the accompanying `prompts.json` file.
+
+Your results will vary depending on your hardware, operating system and runtime configuration. That's part of the experiment!
+
 </details>
 
 ## Today's Executive Takeaway
