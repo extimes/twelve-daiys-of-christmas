@@ -68,7 +68,7 @@ You can start on any day or follow the entire series in sequence.
 | Dec 16 | 🐦 [**3 French Agents**](./day-03/) | Multi-agent workflows, orchestration, and automated quality control. |
 | Dec 17 | 📡 [**4 Calling APIs**](./day-04/) | Connecting AI to external systems and live data. |
 | Dec 18 | 🪙 [**5 Golden Weights**](./day-05/) | Open-weight AI models, local inference, hardware requirements and the economics of AI. |
-| Dec 19 | **6 Geese a-Generating** | Coming soon |
+| Dec 19 | 🪿 [**6 Geese a-Generating**](./day-06/) | Image generation, visual context engineering, brand consistency and creative governance. |
 | Dec 20 | **7 Swans a-Synthesizing** | Coming soon |
 | Dec 21 | **8 Maids a-Scraping** | Coming soon |
 | Dec 22 | **9 Ladies Dancing** | Coming soon |
