@@ -22,7 +22,7 @@ The ability to generate convincing speech is not the same as the ability to deli
 
 **Final production: 1:55**
 
-[Watch the subtitled video (MP4)](./north-pole-business-report.mp4) (click View raw) | [Listen to the audio (MP3)](./audio/north-pole-business-report.mp3) | [Read the caption transcript (SRT)](./transcript.srt)
+[Watch the subtitled video (MP4)](./north-pole-business-report.mp4) (click View raw to download) | [Listen to the audio (MP3)](./audio/north-pole-business-report.mp3) (click View raw to download) | [Read the caption transcript (SRT)](./transcript.srt)
 
 The spoken content uses synthesized voices. Santa's introduction was generated with [ElevenLabs](https://elevenlabs.io/); the two-host discussion was generated with [Google NotebookLM](https://notebooklm.google/). ChatGPT created the cover using Day 6 art references and assembled the final production with FFmpeg. The opening uses an available voice-library voice, not a voice model cloned by me.
 
