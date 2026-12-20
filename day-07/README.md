@@ -47,7 +47,7 @@ The revised instructions asked the hosts to act like North Pole AI consultants, 
 
 ### Round 3: Produce the Audiogram
 
-The revised discussion and Santa introduction were assembled into a square 1080 × 1080 video with:
+The revised discussion and Santa introduction were assembled by ChatGPT into a square 1080 × 1080 video with:
 
 - A single cover illustration inspired by the selected [Day 6](../day-06/README.md) workshop and Santa assets.
 - An animated, audio-reactive waveform.
