@@ -1,0 +1,185 @@
+1
+00:00:00,000 --> 00:00:02,607
+Ho, ho, ho! Santa here.
+
+2
+00:00:03,013 --> 00:00:05,800
+I've given my elves access to artificial
+intelligence,
+
+3
+00:00:05,800 --> 00:00:09,128
+and apparently, they've started a podcast.
+
+4
+00:00:09,540 --> 00:00:12,000
+Let's hear what two AI-generated analysts
+
+5
+00:00:12,000 --> 00:00:14,665
+have to say about North Pole operations.
+
+6
+00:00:15,154 --> 00:00:17,750
+I just hope they've remembered Rudolph's harness.
+
+7
+00:00:18,433 --> 00:00:20,600
+This is the brief on Santa's AI operations.
+
+8
+00:00:21,169 --> 00:00:24,290
+We're reviewing developer John Zak's mostly free
+AI experiments today.
+
+9
+00:00:24,290 --> 00:00:27,490
+And honestly, they prove that just handing elves
+a tech stack
+
+10
+00:00:27,490 --> 00:00:30,722
+doesn't miraculously fix a broken supply chain.
+
+11
+00:00:31,150 --> 00:00:31,468
+Right.
+
+12
+00:00:31,671 --> 00:00:35,171
+First, Papa Elf's automated quality control is a
+massive liability.
+
+13
+00:00:35,612 --> 00:00:38,690
+He blindly approved the Flight Weather Elf's
+report
+
+14
+00:00:38,690 --> 00:00:41,190
+even after the AI totally deleted all the live
+wind speeds
+
+15
+00:00:41,190 --> 00:00:43,519
+and exact temperatures from the summary.
+
+16
+00:00:44,032 --> 00:00:46,875
+Are we just using AI to make decisions faster
+now?
+
+17
+00:00:47,134 --> 00:00:48,544
+He approved the launch
+
+18
+00:00:48,785 --> 00:00:51,490
+and we still don't have the vendor quote to
+replace Rudolph's frayed flight harness.
+
+19
+00:00:51,490 --> 00:00:53,520
+Still waiting on that.
+
+20
+00:00:53,852 --> 00:00:56,614
+Second, these bad decisions have real hardware
+costs.
+
+21
+00:00:57,043 --> 00:01:00,050
+Let's look at AI economics using John Zak's tests
+with Qwen3.
+
+22
+00:01:00,470 --> 00:01:02,100
+These are open-weight models.
+
+23
+00:01:02,351 --> 00:01:05,716
+So basically, they're free, publicly available AI
+brains you run locally.
+
+24
+00:01:05,986 --> 00:01:08,789
+Yeah, but there is a huge speed versus accuracy
+trade-off.
+
+25
+00:01:09,203 --> 00:01:12,290
+The tiny model ran 17 times faster than the
+massive one,
+
+26
+00:01:12,290 --> 00:01:15,290
+but it completely hallucinated an $18,300 budget.
+
+27
+00:01:15,290 --> 00:01:18,690
+And the massive version still missed the frayed
+harness risk.
+
+28
+00:01:19,049 --> 00:01:21,174
+You don't always need the biggest, most expensive
+model.
+
+29
+00:01:21,380 --> 00:01:23,783
+You just need to know the business cost of being
+wrong.
+
+30
+00:01:24,106 --> 00:01:24,812
+Exactly.
+
+31
+00:01:25,140 --> 00:01:26,777
+Finally, let's look at creative productivity.
+
+32
+00:01:27,250 --> 00:01:29,468
+When generating the Gingerbread Clockwork game
+assets,
+
+33
+00:01:29,974 --> 00:01:32,117
+AI didn't just replace the creative director.
+
+34
+00:01:32,373 --> 00:01:34,540
+It provided an entire creative department.
+
+35
+00:01:34,895 --> 00:01:37,790
+But Canva ultimately beat ChatGPT's own outputs
+
+36
+00:01:37,790 --> 00:01:40,608
+because a human stepped in to select for warmth
+and brand alignment.
+
+37
+00:01:41,028 --> 00:01:44,242
+Without human governance, character consistency
+instantly collapses.
+
+38
+00:01:44,615 --> 00:01:45,105
+Bottom line,
+
+39
+00:01:45,410 --> 00:01:48,429
+deploying AI doesn't solve your organizational
+flaws.
+
+40
+00:01:48,639 --> 00:01:50,786
+It just executes your existing bad habits at
+light speed.
+
+41
+00:01:51,778 --> 00:01:54,153
+Seriously, who is actually following up on that
+harness quote?
