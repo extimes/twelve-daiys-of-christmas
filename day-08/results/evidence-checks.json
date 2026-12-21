@@ -1,0 +1,141 @@
+[
+  {
+    "document_id": "doc-01",
+    "line_ids": [
+      "L003"
+    ],
+    "quote": "QUOTATION",
+    "supports": "Identifies the document type as a quotation.",
+    "location_valid": true,
+    "quote_found": true
+  },
+  {
+    "document_id": "doc-01",
+    "line_ids": [
+      "L021"
+    ],
+    "quote": "Total Quoted: | S400.00",
+    "supports": "Establishes the quoted total amount.",
+    "location_valid": true,
+    "quote_found": true
+  },
+  {
+    "document_id": "doc-02",
+    "line_ids": [
+      "L020"
+    ],
+    "quote": "PAID: CLAUS-CARD (AMEX *xxx-1225) | 8102.54",
+    "supports": "Explicit payment confirmation with card details and amount.",
+    "location_valid": true,
+    "quote_found": true
+  },
+  {
+    "document_id": "doc-03",
+    "line_ids": [
+      "L024"
+    ],
+    "quote": "PAID | DEC | 20 2026",
+    "supports": "Indicates the expense claim was paid.",
+    "location_valid": true,
+    "quote_found": true
+  },
+  {
+    "document_id": "doc-03",
+    "line_ids": [
+      "L019"
+    ],
+    "quote": "Total Claim Amount: | S252.05",
+    "supports": "States the total claim amount.",
+    "location_valid": true,
+    "quote_found": true
+  },
+  {
+    "document_id": "doc-04",
+    "line_ids": [
+      "L005"
+    ],
+    "quote": "INVOICE",
+    "supports": "Identifies the document as an invoice.",
+    "location_valid": true,
+    "quote_found": true
+  },
+  {
+    "document_id": "doc-04",
+    "line_ids": [
+      "L016"
+    ],
+    "quote": "Total Due: | S26,750.00",
+    "supports": "States the total amount due.",
+    "location_valid": true,
+    "quote_found": true
+  },
+  {
+    "document_id": "doc-05",
+    "line_ids": [
+      "L002"
+    ],
+    "quote": "INVOICE",
+    "supports": "Identifies the document type as an invoice.",
+    "location_valid": true,
+    "quote_found": true
+  },
+  {
+    "document_id": "doc-05",
+    "line_ids": [
+      "L029"
+    ],
+    "quote": "TOTAL DUE | S237.82",
+    "supports": "States the total amount due.",
+    "location_valid": true,
+    "quote_found": true
+  },
+  {
+    "document_id": "doc-06",
+    "line_ids": [
+      "L012"
+    ],
+    "quote": "STATEMENT OF ACCOUNT | SECOND NOTICE",
+    "supports": "Indicates this is a second notice / payment reminder.",
+    "location_valid": true,
+    "quote_found": true
+  },
+  {
+    "document_id": "doc-06",
+    "line_ids": [
+      "L003"
+    ],
+    "quote": "No. BHC-2026-1225",
+    "supports": "Matches invoice number from doc-05.",
+    "location_valid": true,
+    "quote_found": true
+  },
+  {
+    "document_id": "doc-07",
+    "line_ids": [],
+    "quote": "",
+    "supports": "No text present in document.",
+    "location_valid": false,
+    "quote_found": false
+  },
+  {
+    "document_id": "doc-08",
+    "line_ids": [
+      "L019"
+    ],
+    "quote": "PAID: VISA #*xx********1225",
+    "supports": "Confirms payment via Visa card.",
+    "location_valid": true,
+    "quote_found": true
+  },
+  {
+    "document_id": "doc-08",
+    "line_ids": [
+      "L022",
+      "L023"
+    ],
+    "quote": "Tip: | $50.00\nTotal: | $164.14",
+    "supports": "Provides handwritten tip amount and final charged total.",
+    "location_valid": true,
+    "quote_found": true
+  }
+]

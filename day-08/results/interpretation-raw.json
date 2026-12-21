@@ -1,0 +1,468 @@
+{
+  "documents": [
+    {
+      "document_id": "doc-01",
+      "document_type": "quotation",
+      "vendor_or_claimant": "NORTH POLE HARNESS WORKS",
+      "document_number": "NPHW-1226-07",
+      "issue_date": "December 16,2026",
+      "original_invoice_date": null,
+      "due_date": null,
+      "requested_payment_date": null,
+      "currency_as_written": "S",
+      "items": [
+        {
+          "description": "Custom Harness Custom red leather flight harness for Rudolph; tailored fit with reflective trim_",
+          "quantity": "Custom Harness",
+          "unit_price": null,
+          "line_amount": 285.00
+        },
+        {
+          "description": "Reinforced Hardware Reinforced fittings (buckles, rings, and attachment points) for flight-duty use",
+          "quantity": "Reinforced Hardware",
+          "unit_price": null,
+          "line_amount": 75.00
+        },
+        {
+          "description": "Fitting and Professional fitting; adjustment (including nose-light safe clearance) ,",
+          "quantity": "Fitting and",
+          "unit_price": null,
+          "line_amount": 40.00
+        }
+      ],
+      "printed_total": 400.00,
+      "handwritten_tip": null,
+      "final_charged_total": null,
+      "payment_status": "not_applicable",
+      "duplicate_of": null,
+      "recommended_action": "review_quote",
+      "flags": [
+        "Document is a quotation, not an invoice"
+      ],
+      "evidence": [
+        {
+          "line_ids": [
+            "L003"
+          ],
+          "quote": "QUOTATION",
+          "supports": "Identifies the document type as a quotation."
+        },
+        {
+          "line_ids": [
+            "L021"
+          ],
+          "quote": "Total Quoted: | S400.00",
+          "supports": "Establishes the quoted total amount."
+        }
+      ]
+    },
+    {
+      "document_id": "doc-02",
+      "document_type": "receipt",
+      "vendor_or_claimant": "NORTH POLE SLEIGH & AUTO SUPPLY",
+      "document_number": null,
+      "issue_date": "12/12/2026",
+      "original_invoice_date": null,
+      "due_date": null,
+      "requested_payment_date": null,
+      "currency_as_written": "S",
+      "items": [
+        {
+          "description": "TURTLE WAX HARD SHELL LIQUID (1602)",
+          "quantity": "4",
+          "unit_price": 12.99,
+          "line_amount": 51.96
+        },
+        {
+          "description": "TURTLE WAX SLEIGH & CHROME POLISH",
+          "quantity": "2",
+          "unit_price": 8.99,
+          "line_amount": 17.98
+        },
+        {
+          "description": "MICROFIBER BUFFING TOWELS (6-PK)",
+          "quantity": "3",
+          "unit_price": 9.50,
+          "line_amount": 28.50
+        },
+        {
+          "description": "REINDEER RUNNER DE-ICING WAX ( 1202)",
+          "quantity": "1",
+          "unit_price": 15.49,
+          "line_amount": 15.49
+        }
+      ],
+      "printed_total": 102.54,
+      "handwritten_tip": null,
+      "final_charged_total": 102.54,
+      "payment_status": "paid",
+      "duplicate_of": null,
+      "recommended_action": "record_paid",
+      "flags": [],
+      "evidence": [
+        {
+          "line_ids": [
+            "L020"
+          ],
+          "quote": "PAID: CLAUS-CARD (AMEX *xxx-1225) | 8102.54",
+          "supports": "Explicit payment confirmation with card details and amount."
+        }
+      ]
+    },
+    {
+      "document_id": "doc-03",
+      "document_type": "expense_claim",
+      "vendor_or_claimant": "Barnaby Pepperwood",
+      "document_number": "FORM NP-EXP-2026-REV3",
+      "issue_date": "Dec 18, 2026",
+      "original_invoice_date": null,
+      "due_date": null,
+      "requested_payment_date": null,
+      "currency_as_written": "S",
+      "items": [
+        {
+          "description": "Emergency replacement springs (Clockwork Train Dept)",
+          "quantity": null,
+          "unit_price": null,
+          "line_amount": 45.00
+        },
+        {
+          "description": "3 crates Sugared Gumdrop Adhesive (Assembly Line 4)",
+          "quantity": null,
+          "unit_price": null,
+          "line_amount": 82.50
+        },
+        {
+          "description": "Reindeer runway snacks (Carrots & Licorice Root_",
+          "quantity": null,
+          "unit_price": null,
+          "line_amount": 28.40
+        },
+        {
+          "description": "Tiny high-speed goggles & earmuffs (Sleigh Testing)",
+          "quantity": null,
+          "unit_price": null,
+          "line_amount": 34.00
+        },
+        {
+          "description": "Hot cocoa & gingerbread rations (Overtime Toy Painters__",
+          "quantity": null,
+          "unit_price": null,
+          "line_amount": 62.15
+        }
+      ],
+      "printed_total": 252.05,
+      "handwritten_tip": null,
+      "final_charged_total": 252.05,
+      "payment_status": "paid",
+      "duplicate_of": null,
+      "recommended_action": "review_business_purpose",
+      "flags": [
+        "Missing explicit business purpose for some items, flagged for review"
+      ],
+      "evidence": [
+        {
+          "line_ids": [
+            "L024"
+          ],
+          "quote": "PAID | DEC | 20 2026",
+          "supports": "Indicates the expense claim was paid."
+        },
+        {
+          "line_ids": [
+            "L019"
+          ],
+          "quote": "Total Claim Amount: | S252.05",
+          "supports": "States the total claim amount."
+        }
+      ]
+    },
+    {
+      "document_id": "doc-04",
+      "document_type": "invoice",
+      "vendor_or_claimant": "TINSEL & TIMBER TOY WORKS",
+      "document_number": "TT-2026-1247",
+      "issue_date": "December 16,2026",
+      "original_invoice_date": null,
+      "due_date": null,
+      "requested_payment_date": null,
+      "currency_as_written": "S",
+      "items": [
+        {
+          "description": "Wooden toy trains",
+          "quantity": "1,000",
+          "unit_price": 12.00,
+          "line_amount": 12000.00
+        },
+        {
+          "description": "Plush polar bears",
+          "quantity": "800",
+          "unit_price": 8.50,
+          "line_amount": 6800.00
+        },
+        {
+          "description": "Building block sets",
+          "quantity": "500",
+          "unit_price": 15.00,
+          "line_amount": 7500.00
+        }
+      ],
+      "printed_total": 26750.00,
+      "handwritten_tip": null,
+      "final_charged_total": null,
+      "payment_status": "unpaid_claimed",
+      "duplicate_of": null,
+      "recommended_action": "review_invoice",
+      "flags": [],
+      "evidence": [
+        {
+          "line_ids": [
+            "L005"
+          ],
+          "quote": "INVOICE",
+          "supports": "Identifies the document as an invoice."
+        },
+        {
+          "line_ids": [
+            "L016"
+          ],
+          "quote": "Total Due: | S26,750.00",
+          "supports": "States the total amount due."
+        }
+      ]
+    },
+    {
+      "document_id": "doc-05",
+      "document_type": "invoice",
+      "vendor_or_claimant": "BLACKROCK HOLLOW COLLIERY & FUEL CO.",
+      "document_number": "BHC-2026-1225",
+      "issue_date": "December 9, 2026",
+      "original_invoice_date": null,
+      "due_date": null,
+      "requested_payment_date": "Dec 20, 2026",
+      "currency_as_written": "S",
+      "items": [
+        {
+          "description": "Thermal Coal, bituminous, 6,500 kcallkg Sized 2\"-4\" lump; Iow Sulfur, stocking-grade",
+          "quantity": "1 ton",
+          "unit_price": 148.00,
+          "line_amount": 148.00
+        },
+        {
+          "description": "Sooty Sack Bagging (100 X 20 Ib sacks)",
+          "quantity": "100",
+          "unit_price": 0.45,
+          "line_amount": 45.00
+        },
+        {
+          "description": "Arctic Delivery Surcharge (sleigh-accessible)",
+          "quantity": null,
+          "unit_price": null,
+          "line_amount": 62.50
+        },
+        {
+          "description": "Coal Dust Mitigation Fee",
+          "quantity": null,
+          "unit_price": null,
+          "line_amount": 58.75
+        }
+      ],
+      "printed_total": 237.82,
+      "handwritten_tip": null,
+      "final_charged_total": null,
+      "payment_status": "unpaid_claimed",
+      "duplicate_of": null,
+      "recommended_action": "review_invoice",
+      "flags": [],
+      "evidence": [
+        {
+          "line_ids": [
+            "L002"
+          ],
+          "quote": "INVOICE",
+          "supports": "Identifies the document type as an invoice."
+        },
+        {
+          "line_ids": [
+            "L029"
+          ],
+          "quote": "TOTAL DUE | S237.82",
+          "supports": "States the total amount due."
+        }
+      ]
+    },
+    {
+      "document_id": "doc-06",
+      "document_type": "payment_reminder",
+      "vendor_or_claimant": "BLACKROCK HOLLOW COLLIERY & FUEL CO.",
+      "document_number": "BHC-2026-1225",
+      "issue_date": "December 16, 2026",
+      "original_invoice_date": "Dec 9, 2026",
+      "due_date": null,
+      "requested_payment_date": "Dec 20, 2026",
+      "currency_as_written": "S",
+      "items": [
+        {
+          "description": "Thermal Coal, bituminous, 6,500 kcallkg Sized 2\"-4\" lump, low sulfur; stocking-grade",
+          "quantity": "1 ton",
+          "unit_price": 148.00,
+          "line_amount": 148.00
+        },
+        {
+          "description": "Sooty Sack Bagging (100 X 20 Ib sacks)",
+          "quantity": "100",
+          "unit_price": 0.45,
+          "line_amount": 45.00
+        },
+        {
+          "description": "Arctic Delivery Surcharge (sleigh-accessible)",
+          "quantity": null,
+          "unit_price": null,
+          "line_amount": 62.50
+        },
+        {
+          "description": "Coal Dust Mitigation Fee",
+          "quantity": null,
+          "unit_price": null,
+          "line_amount": 8.75
+        }
+      ],
+      "printed_total": 237.82,
+      "handwritten_tip": null,
+      "final_charged_total": null,
+      "payment_status": "unpaid_claimed",
+      "duplicate_of": "doc-05",
+      "recommended_action": "link_existing_obligation",
+      "flags": [
+        "Identified as a duplicate second request for invoice doc-05"
+      ],
+      "evidence": [
+        {
+          "line_ids": [
+            "L012"
+          ],
+          "quote": "STATEMENT OF ACCOUNT | SECOND NOTICE",
+          "supports": "Indicates this is a second notice / payment reminder."
+        },
+        {
+          "line_ids": [
+            "L003"
+          ],
+          "quote": "No. BHC-2026-1225",
+          "supports": "Matches invoice number from doc-05."
+        }
+      ]
+    },
+    {
+      "document_id": "doc-07",
+      "document_type": "unknown",
+      "vendor_or_claimant": null,
+      "document_number": null,
+      "issue_date": null,
+      "original_invoice_date": null,
+      "due_date": null,
+      "requested_payment_date": null,
+      "currency_as_written": null,
+      "items": [],
+      "printed_total": null,
+      "handwritten_tip": null,
+      "final_charged_total": null,
+      "payment_status": "not_stated",
+      "duplicate_of": null,
+      "recommended_action": "insufficient_evidence",
+      "flags": [
+        "Blank OCR text"
+      ],
+      "evidence": [
+        {
+          "line_ids": [],
+          "quote": "",
+          "supports": "No text present in document."
+        }
+      ]
+    },
+    {
+      "document_id": "doc-08",
+      "document_type": "receipt",
+      "vendor_or_claimant": "THE COCONUT CABANA & BEACH GRILL",
+      "document_number": null,
+      "issue_date": "JAN 03 , 2026",
+      "original_invoice_date": null,
+      "due_date": null,
+      "requested_payment_date": null,
+      "currency_as_written": "S",
+      "items": [
+        {
+          "description": "PINEAPPLE MAI TAI (EXTRA FRUIT)",
+          "quantity": null,
+          "unit_price": null,
+          "line_amount": 14.50
+        },
+        {
+          "description": "VIRGIN COCONUT SMOOTHIE",
+          "quantity": null,
+          "unit_price": null,
+          "line_amount": 8.50
+        },
+        {
+          "description": "KONA COCONUT SHRIMP BASKET",
+          "quantity": null,
+          "unit_price": null,
+          "line_amount": 22.00
+        },
+        {
+          "description": "GRILLED MAHI MAHI TACOS",
+          "quantity": null,
+          "unit_price": null,
+          "line_amount": 19.50
+        },
+        {
+          "description": "SURF & TURF BURGER",
+          "quantity": null,
+          "unit_price": null,
+          "line_amount": 24.00
+        },
+        {
+          "description": "GIANT SHAVE ICE CHERRY & COCONUT (SANTA SIZE)",
+          "quantity": null,
+          "unit_price": null,
+          "line_amount": 9.50
+        },
+        {
+          "description": "MACADAMIA NUT PIE A LA MODE",
+          "quantity": null,
+          "unit_price": null,
+          "line_amount": 11.00
+        }
+      ],
+      "printed_total": 114.14,
+      "handwritten_tip": 50.00,
+      "final_charged_total": 164.14,
+      "payment_status": "paid",
+      "duplicate_of": null,
+      "recommended_action": "record_paid",
+      "flags": [],
+      "evidence": [
+        {
+          "line_ids": [
+            "L019"
+          ],
+          "quote": "PAID: VISA #*xx********1225",
+          "supports": "Confirms payment via Visa card."
+        },
+        {
+          "line_ids": [
+            "L022",
+            "L023"
+          ],
+          "quote": "Tip: | $50.00\nTotal: | $164.14",
+          "supports": "Provides handwritten tip amount and final charged total."
+        }
+      ]
+    }
+  ],
+  "cross_document_findings": [
+    "Document doc-06 is a second notice and payment reminder for invoice doc-05, sharing the same document number BHC-2026-1225 and amount $237.82."
+  ],
+  "reviewer_summary": "Analyzed 8 documents comprising quotations, invoices, receipts, an expense claim, a payment reminder, and a blank document. Explicit payment was verified for receipts doc-02 and doc-08, and expense claim doc-03. Invoices doc-04 and doc-05 represent unpaid obligations, with doc-06 identified as a duplicate payment reminder for doc-05. Doc-01 is a quotation and doc-07 has insufficient evidence due to blank OCR."
+}

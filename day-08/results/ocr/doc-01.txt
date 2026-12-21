@@ -1,0 +1,22 @@
+L001: NORTH POLE HARNESS WORKS
+L002: CUstom | FLIG HT | HA RNES SIN G | F0 R | S A NTA'S | TEA M
+L003: QUOTATION
+L004: Prepared for: | Quote #: NPHW-1226-07
+L005: Santa Claus,
+L006: Date: December 16,2026
+L007: North Pole Flight Operations
+L008: Description:
+L009: Rudolph harness replacement; custom red leather flight harness,
+L010: reinforced | fittings, reflective trim, nose-light safe adjustment:
+L011: ITEM | DESCRIPTION | AMOUNT
+L012: Custom Harness | Custom red leather flight harness | S285.00
+L013: for Rudolph; tailored fit with
+L014: reflective trim_
+L015: Reinforced Hardware | Reinforced fittings (buckles, | rings, | S75.00
+L016: and attachment points) for
+L017: flight-duty use 
+L018: Fitting and | Professional | fitting; | adjustment | S40.00
+L019: (including nose-light safe clearance) ,
+L020: Safety Inspection | and full safety inspection.
+L021: Total Quoted: | S400.00
+L022: Valid for 30 | days:

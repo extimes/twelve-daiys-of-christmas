@@ -1,0 +1,22 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 4540,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 4457,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4457
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 8997,
+    "traffic_type": null
+  },
+  "input": "OCR text only; no images, classifier predictions, filenames or reference answers"
+}

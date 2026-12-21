@@ -1,0 +1,185 @@
+{
+  "model": "microsoft/dit-base-finetuned-rvlcdip",
+  "revision": "87fb1d94bf7aad1469a1aabe19a4666da28c4947",
+  "device": "cuda",
+  "labels": {
+    "0": "letter",
+    "1": "form",
+    "2": "email",
+    "3": "handwritten",
+    "4": "advertisement",
+    "5": "scientific report",
+    "6": "scientific publication",
+    "7": "specification",
+    "8": "file folder",
+    "9": "news article",
+    "10": "budget",
+    "11": "invoice",
+    "12": "presentation",
+    "13": "questionnaire",
+    "14": "resume",
+    "15": "memo"
+  },
+  "documents": [
+    {
+      "document_id": "doc-01",
+      "top_label": "budget",
+      "top_score": 0.7217913866043091,
+      "top3": [
+        {
+          "label": "budget",
+          "score": 0.7217913866043091
+        },
+        {
+          "label": "form",
+          "score": 0.15205980837345123
+        },
+        {
+          "label": "invoice",
+          "score": 0.045099589973688126
+        }
+      ],
+      "seconds": 1.205
+    },
+    {
+      "document_id": "doc-02",
+      "top_label": "budget",
+      "top_score": 0.5043901801109314,
+      "top3": [
+        {
+          "label": "budget",
+          "score": 0.5043901801109314
+        },
+        {
+          "label": "invoice",
+          "score": 0.3147636651992798
+        },
+        {
+          "label": "form",
+          "score": 0.09382062405347824
+        }
+      ],
+      "seconds": 0.115
+    },
+    {
+      "document_id": "doc-03",
+      "top_label": "form",
+      "top_score": 0.8534820675849915,
+      "top3": [
+        {
+          "label": "form",
+          "score": 0.8534820675849915
+        },
+        {
+          "label": "invoice",
+          "score": 0.05292655527591705
+        },
+        {
+          "label": "budget",
+          "score": 0.012809130363166332
+        }
+      ],
+      "seconds": 0.107
+    },
+    {
+      "document_id": "doc-04",
+      "top_label": "form",
+      "top_score": 0.35075128078460693,
+      "top3": [
+        {
+          "label": "form",
+          "score": 0.35075128078460693
+        },
+        {
+          "label": "invoice",
+          "score": 0.3133912980556488
+        },
+        {
+          "label": "budget",
+          "score": 0.12121320515871048
+        }
+      ],
+      "seconds": 0.074
+    },
+    {
+      "document_id": "doc-05",
+      "top_label": "invoice",
+      "top_score": 0.8271711468696594,
+      "top3": [
+        {
+          "label": "invoice",
+          "score": 0.8271711468696594
+        },
+        {
+          "label": "form",
+          "score": 0.08290287852287292
+        },
+        {
+          "label": "budget",
+          "score": 0.012907033786177635
+        }
+      ],
+      "seconds": 0.093
+    },
+    {
+      "document_id": "doc-06",
+      "top_label": "invoice",
+      "top_score": 0.8991391658782959,
+      "top3": [
+        {
+          "label": "invoice",
+          "score": 0.8991391658782959
+        },
+        {
+          "label": "form",
+          "score": 0.014433232136070728
+        },
+        {
+          "label": "budget",
+          "score": 0.007909252308309078
+        }
+      ],
+      "seconds": 0.084
+    },
+    {
+      "document_id": "doc-07",
+      "top_label": "advertisement",
+      "top_score": 0.8854413032531738,
+      "top3": [
+        {
+          "label": "advertisement",
+          "score": 0.8854413032531738
+        },
+        {
+          "label": "news article",
+          "score": 0.01407170481979847
+        },
+        {
+          "label": "questionnaire",
+          "score": 0.008906606584787369
+        }
+      ],
+      "seconds": 0.067
+    },
+    {
+      "document_id": "doc-08",
+      "top_label": "invoice",
+      "top_score": 0.7509585618972778,
+      "top3": [
+        {
+          "label": "invoice",
+          "score": 0.7509585618972778
+        },
+        {
+          "label": "budget",
+          "score": 0.14719773828983307
+        },
+        {
+          "label": "form",
+          "score": 0.02373383566737175
+        }
+      ],
+      "seconds": 0.096
+    }
+  ]
+}
