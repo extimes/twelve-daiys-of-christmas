@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Santa's Workshop</title>
+  <meta name="description" content="Make, wrap and load 600 presents before Santa's midnight departure.">
+  <link rel="icon" href="assets/icon-present.webp" type="image/webp">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="hud">
+    <div class="hud-inner">
+      <h1>Santa's Workshop</h1>
+      <div class="stat clock">
+        <span class="label">Christmas Eve</span>
+        <strong id="clock">2:00 PM</strong>
+        <span><b id="left">10:00</b> to departure</span>
+      </div>
+      <div class="stat sleigh">
+        <span class="label">On the sleigh</span>
+        <strong><span id="loaded">0</span> / <span id="target">600</span></strong>
+        <div class="bar" id="bar" role="progressbar" aria-label="Presents loaded" aria-valuemin="0"><i id="barFill"></i></div>
+      </div>
+      <div class="stat purse">
+        <span class="label">Star coins</span>
+        <strong><img src="assets/icon-coin.webp" alt="" width="26" height="26"><span id="coins">0</span></strong>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="note">
+      <img src="assets/santa.webp" alt="Santa" width="334" height="520">
+      <p id="note" role="status">Make a toy, wrap it, then load it.</p>
+    </div>
+    <div class="stations" id="stations"></div>
+  </main>
+
+  <template id="stationTemplate">
+    <section class="station">
+      <div class="scene" aria-hidden="true">
+        <img class="floor" src="assets/workshop.webp" alt="">
+        <img class="bench" src="assets/workbench.webp" alt="">
+        <img class="bench engine" src="assets/station.webp" alt="">
+        <img class="gears" src="assets/icon-gears.webp" alt="">
+        <div class="crew"></div>
+        <span class="status"></span>
+      </div>
+      <div class="body">
+        <h2></h2>
+        <div class="waiting">
+          <span class="pile" aria-hidden="true"></span>
+          <span class="count"></span>
+        </div>
+        <dl>
+          <div><dt>Elves</dt><dd class="elves"></dd></div>
+          <div><dt>Automatic speed</dt><dd class="rate"></dd></div>
+          <div class="kit"><dt>Machine</dt><dd class="machine"></dd></div>
+        </dl>
+        <button type="button" class="work"><i class="cool"></i><span></span><small class="queue"></small></button>
+        <div class="shop">
+          <button type="button" class="buy" data-kind="elf"></button>
+          <button type="button" class="buy" data-kind="machine"></button>
+        </div>
+      </div>
+    </section>
+  </template>
+
+  <dialog id="intro" aria-labelledby="introTitle">
+    <img src="assets/santa.webp" alt="" width="334" height="520">
+    <div>
+      <h2 id="introTitle">Midnight is ten minutes away</h2>
+      <p>Get <b id="introTarget">600</b> presents onto the sleigh before Santa leaves.</p>
+      <ol>
+        <li><b>Make</b>, <b>wrap</b>, then <b>load</b> each present. Tap a button, or hold it to keep working.</li>
+        <li>Every loaded present earns star coins.</li>
+        <li>Spend them on elves and machines. Watch where presents pile up.</li>
+      </ol>
+      <button type="button" class="primary" id="start">Start the shift</button>
+    </div>
+  </dialog>
+
+  <dialog id="result" aria-labelledby="resultTitle">
+    <img class="art-won" src="assets/santa.webp" alt="" width="334" height="520">
+    <img class="art-lost" src="assets/elf.webp" alt="">
+    <div>
+      <h2 id="resultTitle"></h2>
+      <p id="resultText"></p>
+      <dl>
+        <div><dt>Loaded</dt><dd id="resultLoaded"></dd></div>
+        <div><dt>Time used</dt><dd id="resultUsed"></dd></div>
+        <div><dt>Time left</dt><dd id="resultLeft"></dd></div>
+      </dl>
+      <button type="button" class="primary" id="restart">Play again</button>
+    </div>
+  </dialog>
+
+  <noscript>This game needs JavaScript.</noscript>
+  <script src="js/game.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

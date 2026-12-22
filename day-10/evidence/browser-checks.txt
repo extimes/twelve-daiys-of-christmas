@@ -1,0 +1,59 @@
+Automated checks in headless Chrome 159 against serve.ps1, 2026-12-22. Clock x20 where marked.
+
+TOUCH hold 3s 5 toys waiting to wrap | 1.5s after release 5 toys waiting to wrap
+TOUCH tap wrap, load: {"loaded":"1","coins":"5","left":"9:54","count":["Plenty of wood, always in stock","4 toys waiting to wrap","0 presents waiting to load"],"elves":["0 of 6","0 of 6","0 of 6"],"mach":["Hand tools (×1)","Hand ribbons (×1)","Hand carrying (×1)"],"open":false,"title":"","text":"","note":"Now load it onto the sleigh to earn star coins.","overflow":0}
+KEYBOARD Enter: 5 toys waiting to wrap
+HIDDEN before/after 3s/1.1s after return 9:54 9:54 9:53
+SIZES under 44px: 0 clipped text: [] bad ratio: [] problems []
+
+win m x20
+ mid {"loaded":"224","coins":"28","left":"6:22","count":["Plenty of wood, always in stock","3 toys waiting to wrap","2 presents waiting to load"],"elves":["4 of 6","4 of 6","4 of 6"],"mach":["Treadle Lathe (×2)","Ribbon Winder (×2)","Rope Pulley (×2)"],"open":false,"title":"","text":"","note":"Make is our slowest station at 1.6/s. The sleigh fills no faster than that.","overflow":0} 
+ end {"loaded":"600","coins":"68","left":"4:35","count":["Plenty of wood, always in stock","1 toy waiting to wrap","4 presents waiting to load"],"elves":["6 of 6","6 of 6","6 of 6"],"mach":["Cuckoo Press (×3)","Bow-Tying Arm (×3)","Rope Pulley (×2)"],"open":true,"title":"The sleigh is away!","text":"All 600 presents are aboard. Christmas is saved.","note":"Load is our slowest station at 3.6/s. The sleigh fills no faster than that.","overflow":0} 
+ frozen after end: true
+ after restart {"loaded":"0","coins":"0","left":"9:59","count":["Plenty of wood, always in stock","0 toys waiting to wrap","0 presents waiting to load"],"elves":["0 of 6","0 of 6","0 of 6"],"mach":["Hand tools (×1)","Hand ribbons (×1)","Hand carrying (×1)"],"open":false,"title":"The sleigh is away!","text":"All 600 presents are aboard. Christmas is saved.","note":"Make a toy, wrap it, then load it.","overflow":0} problems []
+
+loss d x20
+ mid {"loaded":"124","coins":"170","left":"6:20","count":["Plenty of wood, always in stock","130 toys waiting to wrap","2 presents waiting to load"],"elves":["5 of 6","0 of 6","0 of 6"],"mach":["Treadle Lathe (×2)","Hand ribbons (×1)","Hand carrying (×1)"],"open":false,"title":"","text":"","note":"Toys are piling up. Wrapping can't keep pace, so add muscle at Wrap.","overflow":0} 
+ end {"loaded":"356","coins":"790","left":"0:00","count":["Plenty of wood, always in stock","1118 toys waiting to wrap","3 presents waiting to load"],"elves":["6 of 6","0 of 6","0 of 6"],"mach":["Cuckoo Press (×3)","Hand ribbons (×1)","Hand carrying (×1)"],"open":true,"title":"Midnight. The sleigh had to go.","text":"You were 244 presents short. 1121 more were still in the workshop, mostly stuck at Wrap.","note":"Last minute! Toys are piling up. Wrapping can't keep pace, so add muscle at Wrap.","overflow":0} 
+ frozen after end: true
+ after restart {"loaded":"0","coins":"0","left":"9:59","count":["Plenty of wood, always in stock","0 toys waiting to wrap","0 presents waiting to load"],"elves":["0 of 6","0 of 6","0 of 6"],"mach":["Hand tools (×1)","Hand ribbons (×1)","Hand carrying (×1)"],"open":false,"title":"Midnight. The sleigh had to go.","text":"You were 244 presents short. 1121 more were still in the workshop, mostly stuck at Wrap.","note":"Make a toy, wrap it, then load it.","overflow":0} problems []
+
+REAL-TIME idle game ended after 600.021 s {"loaded":"0","coins":"0","left":"0:00","count":["Plenty of wood, always in stock","0 toys waiting to be wrapped","0 presents waiting to be loaded"],"elves":["0 of 6","0 of 6","0 of 6"],"mach":["Hand tools (×1)","Hand ribbons (×1)","Hand carrying (×1)"],"open":true,"title":"Midnight. The sleigh had to go.","text":"You were 600 presents short. The whole line needed more speed, so try spending coins sooner.","note":"Make a toy, wrap it, then load it.","overflow":0} []
+
+[exited with code 0]
+
+=== Revision after John's feedback: stacked desktop layout. Win and loss runs had the connection cut right after Start. ===
+
+TOUCH hold 3s 5 toys waiting to wrap | 1.5s after release 5 toys waiting to wrap
+TOUCH tap wrap, load: {"loaded":"1","coins":"5","left":"9:54","count":["Wood always in stock","4 toys waiting to wrap","0 presents waiting to load"],"elves":["0 of 6","0 of 6","0 of 6"],"mach":["Hand tools (×1)","Hand ribbons (×1)","Hand carrying (×1)"],"open":false,"title":"","text":"","note":"Now load it onto the sleigh to earn star coins.","overflow":0}
+KEYBOARD Enter: 5 toys waiting to wrap
+HIDDEN before/after 3s/1.1s after return 9:54 9:54 9:53
+SIZES under 44px: 0 clipped text: [] bad ratio: [] problems []
+
+BROKEN IMAGES: []
+win m x20
+ mid {"loaded":"241","coins":"113","left":"6:16","count":["Wood always in stock","2 toys waiting to wrap","2 presents waiting to load"],"elves":["4 of 6","4 of 6","4 of 6"],"mach":["Treadle Lathe (×2)","Ribbon Winder (×2)","Rope Pulley (×2)"],"open":false,"title":"","text":"","note":"Make is our slowest station at 1.6/s. The sleigh fills no faster than that.","overflow":0} 
+ end {"loaded":"600","coins":"68","left":"4:36","count":["Wood always in stock","1 toy waiting to wrap","2 presents waiting to load"],"elves":["6 of 6","6 of 6","6 of 6"],"mach":["Cuckoo Press (×3)","Bow-Tying Arm (×3)","Rope Pulley (×2)"],"open":true,"title":"The sleigh is away!","text":"All 600 presents are aboard. Christmas is saved.","note":"Load is our slowest station at 3.6/s. The sleigh fills no faster than that.","overflow":0} 
+ frozen after end: true
+ after restart {"loaded":"0","coins":"0","left":"9:59","count":["Wood always in stock","0 toys waiting to wrap","0 presents waiting to load"],"elves":["0 of 6","0 of 6","0 of 6"],"mach":["Hand tools (×1)","Hand ribbons (×1)","Hand carrying (×1)"],"open":false,"title":"The sleigh is away!","text":"All 600 presents are aboard. Christmas is saved.","note":"Make a toy, wrap it, then load it.","overflow":0} problems []
+
+BROKEN IMAGES: []
+win d x20
+ mid {"loaded":"503","coins":"199","left":"4:55","count":["Wood always in stock","4 toys waiting to wrap","2 presents waiting to load"],"elves":["6 of 6","6 of 6","5 of 6"],"mach":["Cuckoo Press (×3)","Ribbon Winder (×2)","Rope Pulley (×2)"],"open":false,"title":"","text":"","note":"Wrap is our slowest station at 3/s. The sleigh fills no faster than that.","overflow":0} 
+ end {"loaded":"600","coins":"68","left":"4:32","count":["Wood always in stock","4 toys waiting to wrap","1 present waiting to load"],"elves":["6 of 6","6 of 6","6 of 6"],"mach":["Cuckoo Press (×3)","Bow-Tying Arm (×3)","Rope Pulley (×2)"],"open":true,"title":"The sleigh is away!","text":"All 600 presents are aboard. Christmas is saved.","note":"Load is our slowest station at 3.6/s. The sleigh fills no faster than that.","overflow":0} 
+ frozen after end: true
+ after restart {"loaded":"0","coins":"0","left":"9:59","count":["Wood always in stock","0 toys waiting to wrap","0 presents waiting to load"],"elves":["0 of 6","0 of 6","0 of 6"],"mach":["Hand tools (×1)","Hand ribbons (×1)","Hand carrying (×1)"],"open":false,"title":"The sleigh is away!","text":"All 600 presents are aboard. Christmas is saved.","note":"Make a toy, wrap it, then load it.","overflow":0} problems []
+
+BROKEN IMAGES: []
+win l x20
+ mid {"loaded":"227","coins":"43","left":"6:18","count":["Wood always in stock","2 toys waiting to wrap","3 presents waiting to load"],"elves":["4 of 6","4 of 6","4 of 6"],"mach":["Treadle Lathe (×2)","Ribbon Winder (×2)","Rope Pulley (×2)"],"open":false,"title":"","text":"","note":"Make is our slowest station at 1.6/s. The sleigh fills no faster than that.","overflow":0} 
+ end {"loaded":"600","coins":"68","left":"4:32","count":["Wood always in stock","5 toys waiting to wrap","2 presents waiting to load"],"elves":["6 of 6","6 of 6","6 of 6"],"mach":["Cuckoo Press (×3)","Bow-Tying Arm (×3)","Rope Pulley (×2)"],"open":true,"title":"The sleigh is away!","text":"All 600 presents are aboard. Christmas is saved.","note":"Load is our slowest station at 3.6/s. The sleigh fills no faster than that.","overflow":0} 
+ frozen after end: true
+ after restart {"loaded":"0","coins":"0","left":"9:59","count":["Wood always in stock","0 toys waiting to wrap","0 presents waiting to load"],"elves":["0 of 6","0 of 6","0 of 6"],"mach":["Hand tools (×1)","Hand ribbons (×1)","Hand carrying (×1)"],"open":false,"title":"The sleigh is away!","text":"All 600 presents are aboard. Christmas is saved.","note":"Make a toy, wrap it, then load it.","overflow":0} problems []
+
+BROKEN IMAGES: []
+loss d x20
+ mid {"loaded":"122","coins":"160","left":"6:18","count":["Wood always in stock","128 toys waiting to wrap","3 presents waiting to load"],"elves":["5 of 6","0 of 6","0 of 6"],"mach":["Treadle Lathe (×2)","Hand ribbons (×1)","Hand carrying (×1)"],"open":false,"title":"","text":"","note":"Toys are piling up. Wrapping can't keep pace, so add muscle at Wrap.","overflow":0} 
+ end {"loaded":"348","coins":"750","left":"0:00","count":["Wood always in stock","1107 toys waiting to wrap","2 presents waiting to load"],"elves":["6 of 6","0 of 6","0 of 6"],"mach":["Cuckoo Press (×3)","Hand ribbons (×1)","Hand carrying (×1)"],"open":true,"title":"Midnight. The sleigh had to go.","text":"You were 252 presents short. 1109 more were still in the workshop, mostly stuck at Wrap.","note":"Last minute! Toys are piling up. Wrapping can't keep pace, so add muscle at Wrap.","overflow":0} 
+ frozen after end: true
+ after restart {"loaded":"0","coins":"0","left":"9:59","count":["Wood always in stock","0 toys waiting to wrap","0 presents waiting to load"],"elves":["0 of 6","0 of 6","0 of 6"],"mach":["Hand tools (×1)","Hand ribbons (×1)","Hand carrying (×1)"],"open":false,"title":"Midnight. The sleigh had to go.","text":"You were 252 presents short. 1109 more were still in the workshop, mostly stuck at Wrap.","note":"Make a toy, wrap it, then load it.","overflow":0} problems []
