@@ -1,9 +1,9 @@
-# ðŸŽ„ The Twelve dAIys of Christmas
+# 🎄 The Twelve dAIys of Christmas
 
 **12 Days. 12 AI Experiments. One Christmas Day Finale.**
 
-ðŸ“… December 14â€“25, 2026  
-ðŸŽ… Created by John Zak
+📅 December 14–25, 2026  
+🎅 Created by John Zak
 
 ---
 
@@ -19,7 +19,7 @@ Along the way, we'll explore the implications for business, technology, producti
 
 Santa's workshop is our testing ground.
 
-## ðŸŽ What's in It for You?
+## 🎁 What's in It for You?
 
 Whether you're an executive evaluating AI investments, a professional exploring new ways of working, a technologist experimenting with emerging capabilities, or simply AI-curious, you're invited to participate.
 
@@ -33,11 +33,11 @@ Each experiment is designed to help you understand:
 
 You don't need a computer science degree, an enterprise technology budget, or a team of developers to follow along.
 
-## ðŸš€ Two Ways to Participate
+## 🚀 Two Ways to Participate
 
 ### Option A: Explore the Experiment
 
-**Time:** Approximately 3â€“5 minutes  
+**Time:** Approximately 3–5 minutes  
 **Technical experience required:** None  
 **Cost:** $0
 
@@ -47,7 +47,7 @@ No installations, API keys, or programming required.
 
 ### Option B: Run It Yourself
 
-**Time:** Typically 10â€“20 minutes  
+**Time:** Typically 10–20 minutes  
 **Technical experience required:** Varies by experiment  
 **Cost:** Free or freemium where possible
 
@@ -59,26 +59,26 @@ You can start on any day or follow the entire series in sequence.
 
 ---
 
-## ðŸ“… The 12-Day Lineup
+## 📅 The 12-Day Lineup
 
 | Day | Experiment | What We're Exploring |
 | :--- | :--- | :--- |
-| Dec 14 | ðŸ [**1 LLM in a Pear Tree**](./day-01/) | How four AI models respond to the same instructions. |
-| Dec 15 | ðŸ¢ [**2 Turtle Prompts**](./day-02/) | Prompt engineering, context, and the dangers of invented information. |
-| Dec 16 | ðŸ¦ [**3 French Agents**](./day-03/) | Multi-agent workflows, orchestration, and automated quality control. |
-| Dec 17 | ðŸ“¡ [**4 Calling APIs**](./day-04/) | Connecting AI to external systems and live data. |
-| Dec 18 | ðŸª™ [**5 Golden Weights**](./day-05/) | Open-weight AI models, local inference, hardware requirements and the economics of AI. |
-| Dec 19 | ðŸª¿ [**6 Geese a-Generating**](./day-06/) | Image generation, visual context engineering, brand consistency and creative governance. |
-| Dec 20 | ðŸ¦¢ [**7 Swans a-Synthesizing**](./day-07/) | AI-generated voices and podcasts: better creative direction, convincing delivery and the need to check the facts. |
+| Dec 14 | 🍐 [**1 LLM in a Pear Tree**](./day-01/) | How four AI models respond to the same instructions. |
+| Dec 15 | 🐢 [**2 Turtle Prompts**](./day-02/) | Prompt engineering, context, and the dangers of invented information. |
+| Dec 16 | 🐦 [**3 French Agents**](./day-03/) | Multi-agent workflows, orchestration, and automated quality control. |
+| Dec 17 | 📡 [**4 Calling APIs**](./day-04/) | Connecting AI to external systems and live data. |
+| Dec 18 | 🪙 [**5 Golden Weights**](./day-05/) | Open-weight AI models, local inference, hardware requirements and the economics of AI. |
+| Dec 19 | 🪿 [**6 Geese a-Generating**](./day-06/) | Image generation, visual context engineering, brand consistency and creative governance. |
+| Dec 20 | 🦢 [**7 Swans a-Synthesizing**](./day-07/) | AI-generated voices and podcasts: better creative direction, convincing delivery and the need to check the facts. |
 | Dec 21 | **8 Maids a-Scraping** | Coming soon |
 | Dec 22 | 💃 [**9 Ladies Dancing**](./day-09/) | Turning approved artwork into a video trailer: animation, continuity, editing and the work required to reach a usable result. |
 | Dec 23 | **10 Lords a-Coding** | Coming soon |
 | Dec 24 | **11 Pipers Piping** | Coming soon |
-| Dec 25 | ðŸŽ® **12 Drummers Drumming** | The Christmas Day finale! |
+| Dec 25 | 🎮 **12 Drummers Drumming** | The Christmas Day finale! |
 
 ---
 
-## ðŸ§ª About the Experiments
+## 🧪 About the Experiments
 
 These are actual experiments, with actual outputs, actual limitations, and occasionally unexpected results.
 
@@ -94,7 +94,7 @@ I'll share the prompts, instructions, code, and results so you can reproduce the
 
 Your results may differ from mine. That's worth exploring, too.
 
-## ðŸ’° What Does It Cost?
+## 💰 What Does It Cost?
 
 The goal is to make these experiments accessible using free or freemium AI tools wherever practical.
 
@@ -105,7 +105,7 @@ The goal is to make these experiments accessible using free or freemium AI tools
 
 Pricing, model availability, and free-tier allowances may change over time.
 
-## ðŸŽ® Where Is This All Going?
+## 🎮 Where Is This All Going?
 
 On Christmas Day, we'll bring together capabilities explored throughout the series to create a playable holiday browser game.
 
@@ -117,7 +117,7 @@ Well, that's part of the experiment.
 
 ---
 
-## ðŸ’¬ Join the Conversation
+## 💬 Join the Conversation
 
 Try the experiments. Change the prompts. Challenge the assumptions. Break things. Improve them.
 
@@ -125,8 +125,8 @@ If you get different results, discover a better approach, or see an application 
 
 Follow the series on [LinkedIn](https://linkedin.com/in/JohnZak) or bookmark this repository and check back daily.
 
-**Happy experimenting, and Merry Christmas!** ðŸŽ„
+**Happy experimenting, and Merry Christmas!** 🎄
 
 ---
 
-Â© 2026 John Zak. All rights reserved.
+© 2026 John Zak. All rights reserved.
