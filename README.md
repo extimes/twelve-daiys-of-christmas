@@ -70,7 +70,7 @@ You can start on any day or follow the entire series in sequence.
 | Dec 18 | 🪙 [**5 Golden Weights**](./day-05/) | Open-weight AI models, local inference, hardware requirements and the economics of AI. |
 | Dec 19 | 🪿 [**6 Geese a-Generating**](./day-06/) | Image generation, visual context engineering, brand consistency and creative governance. |
 | Dec 20 | 🦢 [**7 Swans a-Synthesizing**](./day-07/) | AI-generated voices and podcasts: better creative direction, convincing delivery and the need to check the facts. |
-| Dec 21 | **8 Maids a-Scraping** | Coming soon |
+| Dec 21 | [**8 Maids a-Scanning**](./day-08/) | Document classification, OCR and LLM interpretation: extracting information and checking what it actually means. |
 | Dec 22 | 💃 [**9 Ladies Dancing**](./day-09/) | Turning approved artwork into a video trailer: animation, continuity, editing and the work required to reach a usable result. |
 | Dec 23 | **10 Lords a-Coding** | Coming soon |
 | Dec 24 | **11 Pipers Piping** | Coming soon |
