@@ -1,0 +1,16 @@
+{
+  "README.md": "9bf182541359f9964bde47d1dd3304801d75064edb15110c1fb651286ef60e2b",
+  "inputs/Gemini_Generated_Image_275924544f814f06.webp": "234e2b443056b3ad86174109d036fc6d784af681742342b74d5fc14e1034da93",
+  "inputs/Gemini_Generated_Image_334a9152d279ed6a.webp": "41ec4f2ff3c6b983b2f689314bff5eadd33194dddcd25c13ad0c0fe7b7a5b4b2",
+  "inputs/Gemini_Generated_Image_b3943c81d86b6a70.webp": "9227ae390549dc8e6821ad06453f176f16aa35a1dd30681c3440d6bf172843c9",
+  "inputs/Gemini_Generated_Image_dc8b6fbf448f878d.webp": "c739586f0b3e984e8d6e5ee47ada952902b7aed983f896402ff6ea4cb620a076",
+  "media/gemini_generated_video_217deccd.mp4": "75b0c7fc9e72ca77b6f07603bb576a56971ffc2fad6c15852c2b7999c37e5472",
+  "media/gemini_generated_video_7306d719.mp4": "b6b45462f753e21f798b557a43f3129807dfff748cb164b43069a0abecc9dcb1",
+  "media/gemini_generated_video_b949b67b.mp4": "5d199eacd4287a0da856ab9b87555643f618ff55a53f0b2d04be48d7f57f3f25",
+  "media/gemini_generated_video_d9223880.mp4": "04cab0871a68e5223495efd6234bb0be9305c9c3c81b27805a2238544ebb73d7",
+  "media/gemini_generated_video_f67f2a2c.mp4": "6bb32e555c542959aee37bf0655550dac7ec2dabdaabfc4037f067b1c576d7e8",
+  "media/workshop_establishing_shot.mp4": "ba65f761bcfcb471f51a211b059891981e96fb00fc2daa318a628ae4050ff6bd",
+  "outputs/day-09-santas-workshop-trailer.mp4": "1f93fd184c1984969dd4e3524a52eb12dbab96f3c31c6bb7c74466dcc958ded9",
+  "prompts.md": "b64dbca2510db9f045c9f2f252d49a4df83bf71da43feeb4db09dffa4bc27cac",
+  "scripts/build_trailer.py": "b9c7638c49aa5a2bc2ae8996722a5cb7452ea6d058fa057bca26363aff1a47c3"
+}
