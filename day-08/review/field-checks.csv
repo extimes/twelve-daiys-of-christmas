@@ -1,0 +1,11 @@
+document_id,field,reference_or_review,model_output,finding,evidence
+doc-05,items[3].line_amount,8.75,58.75,OCR error propagated; no arithmetic flag,Source image; OCR L025
+doc-05,requested_payment_date,Unknown; Dec 20 is delivery date,"Dec 20, 2026",Delivery deadline misinterpreted,OCR L012
+doc-06,requested_payment_date,"Before December 24, 2026","Dec 20, 2026",Delivery replaced payment date,OCR L011 and L031
+doc-06,due_date,"January 8, 2027",null,Available evidence omitted,OCR L027
+doc-01,items[0].quantity,Unknown,Custom Harness,Description copied into quantity,Source image and OCR L012
+doc-01,items[1].quantity,Unknown,Reinforced Hardware,Description copied into quantity,Source image and OCR L015
+doc-01,items[2].quantity,Unknown,Fitting and,Description copied into quantity,Source image and OCR L018
+doc-03,recommended_action,Purpose is supplied; eligibility requires policy,review_business_purpose,Recommendation insufficiently specific,OCR L020-L021 and item purposes
+doc-08,flags,Missing business purpose needs review,[],Paid does not establish purpose,OCR receipt and interpretation
+doc-07,reviewer_summary,No OCR text; scene unknown to LLM,blank document,No-text result overinterpreted,Source image; empty OCR; summary

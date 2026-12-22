@@ -1,0 +1,25 @@
+L001: NORTH POLE WORKSHOP & TOY FACTORY
+L002: OFFICIAL EXPENSE REIMBURSEMENT CLAIM FORM
+L003: FORM NP-EXP-2026-REV3
+L004: Claimant Name: | Barnaby Pepperwood
+L005: Department: | Toy | Engineering | Sleigh Logistics (Section 4)
+L006: Employee ID: | ELF-742-B
+L007: Pay | Period | Date: | Dec 18, 2026
+L008: Date | Description | Purpose | Category | Amount (S)
+L009: 12/03 | Emergency replacement springs | Toy | Parts | S45.00
+L010: (Clockwork Train Dept)
+L011: 12/08 | 3 crates | Sugared Gumdrop Adhesive | Materials | S82.50
+L012: (Assembly Line 4)
+L013: 12/12 | Reindeer runway snacks | Logistics | S28.40
+L014: (Carrots & Licorice Root_
+L015: 12/15 | Tiny high-speed goggles & earmuffs | Safety | Gear | S34.00
+L016: (Sleigh Testing)
+L017: 12/17 | Hot cocoa & gingerbread rations | Crew Meals | S62.15
+L018: (Overtime | Toy | Painters__
+L019: Total Claim Amount: | S252.05
+L020: Reason for Claim: Urgent workshop supplies and overtime crew sustenance
+L021: during | December rush:
+L022: Claimant Signature: | Bannaby Pepperwood | APPROVED
+L023: Approved By: Bernard (Head Elf) | Bernard | NORTH | POLE FINANCE E | DEPT:
+L024: PAID | DEC | 20 2026
+L025: Approved Date:_12/19/2026

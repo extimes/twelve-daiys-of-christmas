@@ -1,0 +1,23 @@
+L001: 8
+L002: 3
+L003: TINSEL & TIMBER
+L004: TOY | W O RKS
+L005: INVOICE
+L006: Bill to:
+L007: Invoice No:: | TT-2026-1247
+L008: Santas Workshop,
+L009: North Pole | Date: December 16,2026
+L010: Description | Quantity | Rate | Total
+L011: Wooden toy trains | 1,000 | S12.00 | S12,000.00
+L012: Plush | polar | bears | 800 | $8.50 | $6,800.00
+L013: Building block sets | 500 | $15.00 | $7,500.00
+L014: Subtotal: | $26,300.00
+L015: Shipping: | S450.00
+L016: Total Due: | S26,750.00
+L017: Terms: Net 30
+L018: 12 , | 0o0_
+L019: 6, | 8o0]
+L020: 7 | '5oo,
+L021: 0o
+L022: 26, | 300 _
+L023: 00

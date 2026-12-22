@@ -1,0 +1,9 @@
+document,first,first_score,second,second_score,third,third_score
+doc-01,budget,0.7218,form,0.1521,invoice,0.0451
+doc-02,budget,0.5044,invoice,0.3148,form,0.0938
+doc-03,form,0.8535,invoice,0.0529,budget,0.0128
+doc-04,form,0.3508,invoice,0.3134,budget,0.1212
+doc-05,invoice,0.8272,form,0.0829,budget,0.0129
+doc-06,invoice,0.8991,form,0.0144,budget,0.0079
+doc-07,advertisement,0.8854,news article,0.0141,questionnaire,0.0089
+doc-08,invoice,0.751,budget,0.1472,form,0.0237

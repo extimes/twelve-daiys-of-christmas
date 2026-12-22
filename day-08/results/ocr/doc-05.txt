@@ -1,0 +1,39 @@
+L001: BLACKROCK HOLLOW
+L002: INVOICE
+L003: COLLIERY & FUEL CO.
+L004: Est 1887 | Quality Anthracite & Thermal Coal | No. BHC-2026-1225
+L005: Date: December 9, 2026
+L006: 14 Cinder Ridge Road, Blackrock Hollow; Northern Territories | Tel: (555) 018-2264
+L007: BILL TO: | SHIP TO:
+L008: S. Claus, Proprietor | Workshop Loading Dock €
+L009: Naughty List Fulfillment Dept: | Attn: Head Elf, Logistics
+L010: 1 Candy Cane Lane | North Pole Distribution Ctr.
+L011: North Pole, HOH OHO
+L012: Deliver by: | Dec | 20, | 2026
+L013: PO: NUMBER | ACCOUNT NO. | TERMS | SHIP VIA
+L014: NP-NAUGHTY-0042 | SC-000o01 | Net 30
+L015: Reindeer Freight
+L016: ITEM # | DESCRIPTION | QTY | UNIT PRICE | AMOUNT
+L017: TC-6500 | Thermal Coal, bituminous, 6,500 kcallkg | 1 ton | S148.00
+L018: S148.00
+L019: Sized 2"-4" lump; Iow Sulfur, stocking-grade
+L020: SV-110 | Sooty | Sack Bagging (100 X 20 Ib sacks) | 100 | S0.45
+L021: S45.00
+L022: FR-NP | Arctic Delivery Surcharge (sleigh-accessible)
+L023: S62.50 | S62.50
+L024: EN-01 | Coal Dust Mitigation Fee
+L025: 58.75 | 58.75
+L026: SUBTOTAL | S264.25
+L027: ELF SALES TAX (0%) | SO.00
+L028: LESS: LOYALTY DISCOUNT (Since 1823) | -S26.43
+L029: TOTAL DUE | S237.82
+L030: NOTES:
+L031: Product suitable for stockings of the persistently naughty: Not for consumption,
+L032: Store in a dry chimney: Lumps may vary in size and disappointment:
+L033: Please remit payment to Blackrock Hollow Colliery & Fuel Co. within 30 days: | RECEIVED
+L034: Late payments subject to 1.5% | monthly interest and one (1) stern letter; | DEC | 12 | 2026
+L035: AccTS
+L036: NP
+L037: Received by
+L038: Authorized: M: Coalfax, Accounts
+L039: THANK YOU FOR YOUR CONTINUED BUSINESS
