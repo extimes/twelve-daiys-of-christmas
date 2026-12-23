@@ -1,0 +1,6 @@
+{
+  "result": "pass",
+  "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+  "package_sha256": "0550ee3f4e6726736aa00987c08068382c4e4d9be82700c939734c4185c2e361",
+  "note": "Local paths removed. package.zip is not published because it holds the same 20 files as game/."
+}

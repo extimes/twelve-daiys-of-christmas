@@ -1,0 +1,13 @@
+# Complete raw evidence stays on John's computer. See evidence/README.md for what is published.
+/evidence/runs/
+/evidence/validation/
+/evidence/local/
+# Early working records, superseded by the published ones
+/evidence/integrity.json
+/evidence/launcher-integrity.json
+/evidence/handoffs.jsonl
+/pull-requests/
+# Contains a personal local path; its setup steps are in README.md
+/orchestration/browser/README.md
+/orchestration/delivery.lock
+node_modules/

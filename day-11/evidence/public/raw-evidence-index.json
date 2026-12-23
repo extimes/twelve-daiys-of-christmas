@@ -1,0 +1,131 @@
+{
+  "note": "Raw evidence kept locally and not published. Digest: SHA-256 of \"relative/path sha256\" lines, sorted by path in code-point order and joined with LF.",
+  "folders": [
+    {
+      "folder": "evidence/runs/20261223T033957911Z-3e94b370",
+      "files": 195,
+      "bytes": 6381494,
+      "digest": "1a840ff1e1a7e8e70c49ff3ff0b1c5b0758795619b6a4de814a7ee88b5b3cb71"
+    },
+    {
+      "folder": "evidence/runs/20261223T040317458Z-174683c8",
+      "files": 258,
+      "bytes": 4211970,
+      "digest": "43ef45f08cb0bb891f85f75fdff3a1803483ab3609081766085e42178a43dda0"
+    },
+    {
+      "folder": "evidence/runs/20261223T145544172Z-64a2ed0a",
+      "files": 97,
+      "bytes": 6775021,
+      "digest": "b372c6b06ac53c3ea1db2655ea1ffe35a820f3def3eef16403759f84b8a9e2f8"
+    },
+    {
+      "folder": "evidence/runs/20261223T152650722Z-2cbf1535",
+      "files": 463,
+      "bytes": 21373567,
+      "digest": "b09b5fbe03221947067a9e444a1152765a8708a2b2992568166f5222c6b193c7"
+    },
+    {
+      "folder": "evidence/runs/20261223T165154527Z-4b3e7593",
+      "files": 227,
+      "bytes": 14948690,
+      "digest": "ec969772ad28169e5378d9c86a67abb92506c73e18bbffd83c00c73988e18847"
+    },
+    {
+      "folder": "evidence/runs/20261223T174537510Z-568d1b9b",
+      "files": 43,
+      "bytes": 1057262,
+      "digest": "9a1db31ef03b4b06bd0f97b6ec005b41207a5fdf93eec5b27b1226677fcf94b1"
+    },
+    {
+      "folder": "evidence/validation/20261223T031532732Z",
+      "files": 1,
+      "bytes": 3682,
+      "digest": "6729752b5dba51421dadc5b5e35b7b85575b2747d998d24db7256d26dfb0425c"
+    },
+    {
+      "folder": "evidence/validation/20261223T031551133Z",
+      "files": 24,
+      "bytes": 91640,
+      "digest": "1a674229ff0a08293cdbe9efd99564c20bf997113c76eb4c21d21440a2c2e123"
+    },
+    {
+      "folder": "evidence/validation/20261223T031607083Z",
+      "files": 24,
+      "bytes": 91230,
+      "digest": "99ce85de3bcb27e1a108a6076b31945a8af1b763d67d53c2c13ccc59924f5068"
+    },
+    {
+      "folder": "evidence/validation/20261223T031742974Z",
+      "files": 26,
+      "bytes": 91804,
+      "digest": "7ef34cd8b816fa2c969fbeb4cec9befe4651ce5f6b8ca3860654ccf3fd9b903e"
+    },
+    {
+      "folder": "evidence/validation/20261223T032007444Z",
+      "files": 26,
+      "bytes": 91804,
+      "digest": "aabc47c930ca8bf3d6dc0443e744eecc8190e027d7f0911ac1235ef5dc2a0173"
+    },
+    {
+      "folder": "evidence/validation/20261223T035200450Z",
+      "files": 111,
+      "bytes": 167066,
+      "digest": "a7fd4e95e01bdd57eeeaa8d054b960446714b58d061783491e97d172c1d15073"
+    },
+    {
+      "folder": "evidence/validation/20261223T035222574Z",
+      "files": 127,
+      "bytes": 234509,
+      "digest": "4e67ec0bbf8773f4518ac5a6ea54557cffb9d24a38bab01579e6ab440ad5e09c"
+    },
+    {
+      "folder": "evidence/validation/20261223T035311305Z",
+      "files": 134,
+      "bytes": 234675,
+      "digest": "30b7649ef80fba98331a12edff87a97885131b3eca4aa092ded11003ff93ba45"
+    },
+    {
+      "folder": "evidence/validation/20261223T040139547Z",
+      "files": 193,
+      "bytes": 342936,
+      "digest": "9ad2d384a861c32d1f3bb39353d3268794545cc5add90ca694754930db0b81e1"
+    },
+    {
+      "folder": "evidence/validation/20261223T134808482Z",
+      "files": 325,
+      "bytes": 582086,
+      "digest": "a6e03e0f0608ebd0dc2e3f2fecf43361a1e6523b8a67ee33755ad4a31602a44b"
+    },
+    {
+      "folder": "evidence/validation/20261223T135232512Z",
+      "files": 322,
+      "bytes": 552271,
+      "digest": "31e409a5cefe8ec3b3445b31c093cf544be6acbdf0039293d327c1c0cd4cb08c"
+    },
+    {
+      "folder": "evidence/validation/20261223T161628113Z",
+      "files": 354,
+      "bytes": 606867,
+      "digest": "7b88d3cdd22b60034585d7f3a0d9e1bd56a13b6300acb14d317040332ea3c2bc"
+    },
+    {
+      "folder": "evidence/validation/20261223T173423552Z",
+      "files": 364,
+      "bytes": 700685,
+      "digest": "023cba1f9c86d75d64e3f6aae954a04e823d439c4ed1e753907cd3c697915b8f"
+    },
+    {
+      "folder": "evidence/validation/20261223T173809144Z",
+      "files": 209,
+      "bytes": 414548,
+      "digest": "1b02416210aafd1832865f356d0d33e0f37989f36d6a82b3ada32d9a11c1b4cf"
+    },
+    {
+      "folder": "evidence/validation/20261223T173809168Z",
+      "files": 187,
+      "bytes": 386817,
+      "digest": "d2ee3d1eb5caeca233cf9866533ebeccab2ad42aa893ab13e4848783cff6a7f3"
+    }
+  ]
+}

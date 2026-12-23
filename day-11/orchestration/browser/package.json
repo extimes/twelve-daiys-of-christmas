@@ -1,0 +1,9 @@
+{
+  "name": "day-11-browser-checks",
+  "private": true,
+  "description": "Local test tooling only; never shipped with the game.",
+  "dependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.66.1"
+  }
+}
