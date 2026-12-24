@@ -1,4 +1,4 @@
-# 🪈 Day 11: 11 Pipers a-Pipelining
+# 🪈 Day 11: 11 Pipers Pipelining
 
 **Theme:** AI agents as a software delivery pipeline  
 **Run:** December 22–23, 2026  
