@@ -1,0 +1,196 @@
+{
+    "status":  "complete",
+    "summary":  "Approved only the supplied candidate and its verified package. No new defect or test special-casing found. Logic passed 27/27; six balance simulations matched expectations. Latest exact-candidate host evidence records 60 passes. Accessibility remains a release-readiness gap because contrast findings require human review; mobile coverage is emulated.",
+    "candidate_sha256":  "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+    "issues":  [
+
+               ],
+    "resolved_issue_ids":  [
+                               "D11-QA-001"
+                           ],
+    "tests":  [
+                  {
+                      "name":  "logic",
+                      "command":  "node game/tests/run.js (bounded spawnSync wrapper)",
+                      "result":  "pass",
+                      "evidence":  "evidence/runs/20261223T174537510Z-568d1b9b/08-reviewer-c1/reviewer-evidence/logic.log"
+                  },
+                  {
+                      "name":  "balance",
+                      "command":  "node game/tests/balance.js --log (bounded spawnSync wrapper)",
+                      "result":  "pass",
+                      "evidence":  "evidence/runs/20261223T174537510Z-568d1b9b/08-reviewer-c1/reviewer-evidence/balance.log"
+                  },
+                  {
+                      "name":  "candidate-snapshot-package",
+                      "command":  "Read-only Node tree hashing and PowerShell .NET ZIP entry verification",
+                      "result":  "pass",
+                      "evidence":  "evidence/runs/20261223T174537510Z-568d1b9b/08-reviewer-c1/reviewer-evidence/audit.json"
+                  },
+                  {
+                      "name":  "D11-QA-001-before-chromiumintro",
+                      "command":  "Inspect historical host chromium-desktop.dialog-escape check",
+                      "result":  "fail",
+                      "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/01-host-browser-c0/checks/chromium-desktop.dialog-escape.json"
+                  },
+                  {
+                      "name":  "D11-QA-001-after-chromiumintro",
+                      "command":  "Inspect exact-candidate host chromium-desktop.dialog-escape check",
+                      "result":  "pass",
+                      "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/checks/chromium-desktop.dialog-escape.json"
+                  },
+                  {
+                      "name":  "D11-QA-001-before-chromiumresult",
+                      "command":  "Inspect historical host chromium-desktop.result-escape check",
+                      "result":  "fail",
+                      "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/01-host-browser-c0/checks/chromium-desktop.result-escape.json"
+                  },
+                  {
+                      "name":  "D11-QA-001-after-chromiumresult",
+                      "command":  "Inspect exact-candidate host chromium-desktop.result-escape check",
+                      "result":  "pass",
+                      "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/checks/chromium-desktop.result-escape.json"
+                  },
+                  {
+                      "name":  "D11-QA-001-before-firefoxintro",
+                      "command":  "Inspect historical host firefox-desktop.dialog-escape check",
+                      "result":  "fail",
+                      "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/01-host-browser-c0/checks/firefox-desktop.dialog-escape.json"
+                  },
+                  {
+                      "name":  "D11-QA-001-after-firefoxintro",
+                      "command":  "Inspect exact-candidate host firefox-desktop.dialog-escape check",
+                      "result":  "pass",
+                      "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/checks/firefox-desktop.dialog-escape.json"
+                  },
+                  {
+                      "name":  "D11-QA-001-before-firefoxresult",
+                      "command":  "Inspect historical host firefox-desktop.result-escape check",
+                      "result":  "fail",
+                      "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/01-host-browser-c0/checks/firefox-desktop.result-escape.json"
+                  },
+                  {
+                      "name":  "D11-QA-001-after-firefoxresult",
+                      "command":  "Inspect exact-candidate host firefox-desktop.result-escape check",
+                      "result":  "pass",
+                      "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/checks/firefox-desktop.result-escape.json"
+                  },
+                  {
+                      "name":  "D11-QA-001-before-webkitintro",
+                      "command":  "Inspect historical host webkit-desktop.dialog-escape check",
+                      "result":  "fail",
+                      "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/01-host-browser-c0/checks/webkit-desktop.dialog-escape.json"
+                  },
+                  {
+                      "name":  "D11-QA-001-after-webkitintro",
+                      "command":  "Inspect exact-candidate host webkit-desktop.dialog-escape check",
+                      "result":  "pass",
+                      "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/checks/webkit-desktop.dialog-escape.json"
+                  },
+                  {
+                      "name":  "D11-QA-001-before-webkitresult",
+                      "command":  "Inspect historical host webkit-desktop.result-escape check",
+                      "result":  "fail",
+                      "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/01-host-browser-c0/checks/webkit-desktop.result-escape.json"
+                  },
+                  {
+                      "name":  "D11-QA-001-after-webkitresult",
+                      "command":  "Inspect exact-candidate host webkit-desktop.result-escape check",
+                      "result":  "pass",
+                      "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/checks/webkit-desktop.result-escape.json"
+                  }
+              ],
+    "coverage":  [
+                     {
+                         "area":  "chromium-desktop",
+                         "result":  "pass",
+                         "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/browser-report.json"
+                     },
+                     {
+                         "area":  "chromium-mobile",
+                         "result":  "pass",
+                         "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/browser-report.json"
+                     },
+                     {
+                         "area":  "firefox-desktop",
+                         "result":  "pass",
+                         "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/browser-report.json"
+                     },
+                     {
+                         "area":  "firefox-mobile",
+                         "result":  "pass",
+                         "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/browser-report.json"
+                     },
+                     {
+                         "area":  "webkit-desktop",
+                         "result":  "pass",
+                         "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/browser-report.json"
+                     },
+                     {
+                         "area":  "webkit-mobile",
+                         "result":  "pass",
+                         "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/browser-report.json"
+                     },
+                     {
+                         "area":  "mechanics",
+                         "result":  "pass",
+                         "evidence":  "evidence/runs/20261223T174537510Z-568d1b9b/08-reviewer-c1/reviewer-evidence/logic.log"
+                     },
+                     {
+                         "area":  "economy",
+                         "result":  "pass",
+                         "evidence":  "evidence/runs/20261223T174537510Z-568d1b9b/08-reviewer-c1/reviewer-evidence/logic.log"
+                     },
+                     {
+                         "area":  "win-loss",
+                         "result":  "pass",
+                         "evidence":  "evidence/runs/20261223T174537510Z-568d1b9b/08-reviewer-c1/reviewer-evidence/balance.log"
+                     },
+                     {
+                         "area":  "restart",
+                         "result":  "pass",
+                         "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/checks/chromium-desktop.play-win.json"
+                     },
+                     {
+                         "area":  "timer",
+                         "result":  "pass",
+                         "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/checks/chromium-desktop.clock-realtime.json"
+                     },
+                     {
+                         "area":  "keyboard",
+                         "result":  "pass",
+                         "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/checks/chromium-desktop.keyboard.json"
+                     },
+                     {
+                         "area":  "touch",
+                         "result":  "pass",
+                         "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/checks/chromium-mobile.touch.json"
+                     },
+                     {
+                         "area":  "accessibility",
+                         "result":  "blocked",
+                         "evidence":  "evidence/runs/20261223T174537510Z-568d1b9b/08-reviewer-c1/reviewer-evidence/review-notes.txt"
+                     },
+                     {
+                         "area":  "subpath-assets",
+                         "result":  "pass",
+                         "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/checks/chromium-desktop.load-subpath.json"
+                     },
+                     {
+                         "area":  "console-network",
+                         "result":  "pass",
+                         "evidence":  "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/checks/chromium-desktop.console-network.json"
+                     }
+                 ],
+    "review_decision":  "approved",
+    "blockers":  [
+
+                 ],
+    "artifacts":  [
+                      "evidence/runs/20261223T165154527Z-4b3e7593/07-devops-package-c1/manifest.json",
+                      "evidence/runs/20261223T165154527Z-4b3e7593/07-devops-package-c1/package.zip",
+                      "evidence/runs/20261223T174537510Z-568d1b9b/package-verification.json",
+                      "evidence/runs/20261223T174537510Z-568d1b9b/08-reviewer-c1/reviewer-evidence/audit.json",
+                      "evidence/runs/20261223T174537510Z-568d1b9b/08-reviewer-c1/reviewer-evidence/review-notes.txt"
+                  ]
+}

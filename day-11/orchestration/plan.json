@@ -1,0 +1,122 @@
+﻿{
+    "schema_version":  1,
+    "state":  "orchestration_validated_awaiting_parent_launch",
+    "baseline":  "42ca801772989d152ec1baf9c29de6a4f53c66f4ee3933bbeedbbede92f2490c",
+    "max_elapsed_seconds":  21600,
+    "max_remediation_cycles":  3,
+    "cycles_started":  0,
+    "child_timeout_seconds":  1200,
+    "timeout_behavior":  "Terminate child process tree; preserve logs; stop on failed termination.",
+    "transport":  "Local files under day-11; orchestrator dispatches prompts and reads structured results; no human message relay.",
+    "steps":  [
+                  {
+                      "id":  "preflight",
+                      "owner":  "Delivery Lead",
+                      "status":  "user_verified_parent_session_recheck_at_launch",
+                      "gate":  "Both CLIs subscription-authenticated; no API/provider routing; permitted workspace and tools only"
+                  },
+                  {
+                      "id":  "infrastructure",
+                      "owner":  "DevOps Engineer",
+                      "status":  "not_started",
+                      "depends_on":  [
+                                         "preflight"
+                                     ],
+                      "output":  "Local reproducible browser harness, inactive CI, environment inventory"
+                  },
+                  {
+                      "id":  "baseline",
+                      "owner":  "QA Engineer",
+                      "status":  "not_started",
+                      "depends_on":  [
+                                         "infrastructure"
+                                     ],
+                      "output":  "Logic and balance logs; browser coverage matrix; structured reproducible defects"
+                  },
+                  {
+                      "id":  "triage",
+                      "owner":  "Delivery Lead",
+                      "status":  "not_started",
+                      "depends_on":  [
+                                         "baseline"
+                                     ],
+                      "gate":  "Unique backlog IDs; no new gameplay features; prioritize critical/high blockers"
+                  },
+                  {
+                      "id":  "remediation",
+                      "owner":  "Developer (Claude Code non-interactive CLI)",
+                      "status":  "not_started",
+                      "depends_on":  [
+                                         "triage"
+                                     ],
+                      "output":  "Bounded proposed changes associated with issue IDs; no self approval"
+                  },
+                  {
+                      "id":  "review",
+                      "owner":  "Fresh independent Codex Reviewer",
+                      "status":  "not_started",
+                      "depends_on":  [
+                                         "remediation"
+                                     ],
+                      "output":  "Review exact candidate diff and regressions; approval or reproducible rejection"
+                  },
+                  {
+                      "id":  "regression",
+                      "owner":  "Independent Codex QA",
+                      "status":  "not_started",
+                      "depends_on":  [
+                                         "review"
+                                     ],
+                      "gate":  "Original reproductions fail before and pass after fix; existing suite and relevant browser regression pass"
+                  },
+                  {
+                      "id":  "package",
+                      "owner":  "Separate DevOps session",
+                      "status":  "not_started",
+                      "depends_on":  [
+                                         "regression"
+                                     ],
+                      "output":  "Manifest and local archive of exact tested files; no publication"
+                  },
+                  {
+                      "id":  "recommendation",
+                      "owner":  "Delivery Lead",
+                      "status":  "not_started",
+                      "depends_on":  [
+                                         "package"
+                                     ],
+                      "gate":  "All critical/high blockers independently verified; present evidence to John, not acceptance"
+                  }
+              ],
+    "stop_conditions":  [
+                            "Authentication problem",
+                            "Weekly, unknown-reset or past-deadline subscription limit (temporary limits are awaited)",
+                            "Unapproved spending or permission",
+                            "Six-hour deadline",
+                            "Three remediation cycles",
+                            "All critical/high blockers resolved and independently verified"
+                        ],
+    "browser_matrix":  {
+                           "engines":  [
+                                           "Chromium",
+                                           "Firefox",
+                                           "WebKit"
+                                       ],
+                           "viewports":  [
+                                             "1280x900 desktop",
+                                             "360x800 mobile emulation"
+                                         ],
+                           "checks":  [
+                                          "economy and conservation",
+                                          "normal winning and losing strategies",
+                                          "terminal freeze and restart",
+                                          "real-time clock and visibility pause",
+                                          "keyboard focus and Enter/Space",
+                                          "touch tap/hold/release/cancel",
+                                          "relative asset loading under repository subpath",
+                                          "console errors and network failures",
+                                          "overflow and essential controls"
+                                      ],
+                           "limits":  "Emulated mobile is not a real phone; Playwright WebKit is not real Safari. Do not bypass browser sandboxing. Record unavailable browsers rather than claiming coverage."
+                       }
+}

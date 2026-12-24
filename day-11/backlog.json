@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "D11-001",
+      "type": "experiment_blocker",
+      "evidence": [
+        "evidence/observations.json"
+      ],
+      "severity": "high",
+      "changes": [],
+      "actual_behavior": "Historical Lead-environment failure preserved. John reports parent-session ChatGPT login and standalone read-only Codex READY succeeded.",
+      "owner": "Delivery Lead / John Zak authentication",
+      "verification": "User-supplied evidence; parent preflight will check again at launch. No inference run by Lead in this revision.",
+      "reproduction_steps": [
+        "From the clone run codex login status"
+      ],
+      "status": "resolved_user_confirmed",
+      "title": "Codex CLI subscription authentication unavailable",
+      "expected_behavior": "Existing subscription authentication permits independent Codex CLI sessions"
+    },
+    {
+      "id": "D11-002",
+      "type": "delivery_task",
+      "evidence": [
+        "evidence/runs/20261223T152650722Z-2cbf1535/01-host-browser-c0/response.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/02-qa-browser-c0/response.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/03-developer-c1/response.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/response.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/05-reviewer-c1/response.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/06-qa-regression-c1/response.json",
+        "evidence/runs/20261223T165154527Z-4b3e7593/07-devops-package-c1/response.json",
+        "evidence/runs/20261223T174537510Z-568d1b9b/08-reviewer-c1/response.json"
+      ],
+      "severity": "high",
+      "changes": [
+        "orchestration/",
+        "agents/",
+        "README.md",
+        "backlog.json",
+        "evidence/",
+        "RELEASE-READINESS.md",
+        "issues/",
+        "pull-requests/"
+      ],
+      "actual_behavior": "Parent-session direct CLI launcher implemented; local process and gate validation passed; actual agent workflow awaits John launch.",
+      "owner": "Delivery Lead",
+      "verification": "Actual separate role execution, independent review, regression and package gates completed. See run evidence.",
+      "reproduction_steps": [
+        "Inspect orchestration/plan.json and agents/README.md"
+      ],
+      "status": "verified",
+      "title": "Establish bounded local delivery orchestration and independent roles",
+      "expected_behavior": "Actual separate QA, Claude developer, fresh reviewer and DevOps executions, automatically handed off and bounded"
+    },
+    {
+      "id": "D11-003",
+      "type": "verification_task",
+      "evidence": [
+        "evidence/runs/20261223T152650722Z-2cbf1535/01-host-browser-c0/response.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/02-qa-browser-c0/response.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/03-developer-c1/response.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/response.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/05-reviewer-c1/response.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/06-qa-regression-c1/response.json",
+        "evidence/runs/20261223T165154527Z-4b3e7593/07-devops-package-c1/response.json",
+        "evidence/runs/20261223T174537510Z-568d1b9b/08-reviewer-c1/response.json"
+      ],
+      "severity": "high",
+      "changes": [
+        "game/"
+      ],
+      "actual_behavior": "Unchanged copy preserved; tests not run after authentication stop",
+      "owner": "Independent Codex QA",
+      "verification": "Executed stages passed their gates, but these were not verified: accessibility, test: accessibility-completeness",
+      "reproduction_steps": [
+        "node day-11/game/tests/run.js",
+        "node day-11/game/tests/balance.js --log",
+        "Execute planned browser matrix"
+      ],
+      "status": "completed_with_coverage_gaps",
+      "title": "Verify unchanged candidate with independent baseline and regression QA",
+      "expected_behavior": "Fresh baseline/final logs and reproducible defects with independent verification"
+    },
+    {
+      "id": "D11-004",
+      "type": "delivery_task",
+      "evidence": [
+        "evidence/runs/20261223T152650722Z-2cbf1535/01-host-browser-c0/response.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/02-qa-browser-c0/response.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/03-developer-c1/response.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/04-host-browser-c1/response.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/05-reviewer-c1/response.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/06-qa-regression-c1/response.json",
+        "evidence/runs/20261223T165154527Z-4b3e7593/07-devops-package-c1/response.json",
+        "evidence/runs/20261223T174537510Z-568d1b9b/08-reviewer-c1/response.json"
+      ],
+      "severity": "medium",
+      "changes": [
+        "ci/"
+      ],
+      "actual_behavior": "Inactive logic CI draft only; browser harness and release packaging not executed",
+      "owner": "Separate DevOps session",
+      "verification": "Executed stages passed their gates, but these were not verified: accessibility, test: accessibility-completeness",
+      "reproduction_steps": [
+        "Inspect ci/verify.yml"
+      ],
+      "status": "completed_with_coverage_gaps",
+      "title": "Prepare reproducible infrastructure, CI and local release package",
+      "expected_behavior": "Separate DevOps session validates infrastructure and packages exact tested candidate"
+    },
+    {
+      "id": "D11-QA-001",
+      "title": "Repeated Escape dismisses required dialogs and strands start or restart",
+      "severity": "high",
+      "type": "defect",
+      "reproduction_steps": [
+        "Open the game in desktop Chromium, Firefox or WebKit.",
+        "With the introduction open, press Escape three times, 150 ms apart; wait 1.5 seconds.",
+        "Observe that Start disappears while the clock remains at 10:00 and play has not started.",
+        "On a fresh page, start play and wait for departure; the host reproduces this using accelerated time.",
+        "Press Escape three times, 150 ms apart. Observe that the result and its only Play again control disappear."
+      ],
+      "expected_behavior": "Escape must preserve a usable start or restart path, either through the dialog or an equivalent accessible transition.",
+      "actual_behavior": "Both failures occurred twice in all three desktop engines. Shared dialog handling prevents cancel but provides no recovery when a dialog nevertheless closes. The precise native cancellation sequence was not instrumented.",
+      "owner": "Claude Code",
+      "status": "verified",
+      "evidence": [
+        "evidence/runs/20261223T152650722Z-2cbf1535/01-host-browser-c0/checks/chromium-desktop.dialog-escape.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/01-host-browser-c0/checks/firefox-desktop.dialog-escape.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/01-host-browser-c0/checks/webkit-desktop.dialog-escape.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/01-host-browser-c0/checks/chromium-desktop.result-escape.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/01-host-browser-c0/checks/firefox-desktop.result-escape.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/01-host-browser-c0/checks/webkit-desktop.result-escape.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/02-qa-browser-c0/notes.txt",
+        "evidence/runs/20261223T152650722Z-2cbf1535/06-qa-regression-c1/host-before/chromium-desktop.dialog-escape.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/06-qa-regression-c1/host-after/chromium-desktop.dialog-escape.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/05-reviewer-c1/response.json",
+        "evidence/runs/20261223T152650722Z-2cbf1535/06-qa-regression-c1/response.json"
+      ],
+      "verification": "Fresh reviewer approved exact candidate; independent QA reproduced before failure and after pass.",
+      "changes": [
+        "day-11/game/js/ui.js"
+      ]
+    },
+    {
+      "id": "D11-005",
+      "type": "improvement",
+      "title": "Make the \"+1\" production pop-up readable on mobile",
+      "severity": "low",
+      "status": "deferred",
+      "owner": "Unassigned",
+      "reproduction_steps": [
+        "Open the game in Google Chrome on Windows, in mobile emulation.",
+        "Start a shift and tap Make.",
+        "Watch the +1 that appears over the button."
+      ],
+      "expected_behavior": "The pop-up can be read comfortably before it disappears.",
+      "actual_behavior": "Difficult to read because of perceived low contrast and rapid fading (John Zak, manual inspection). The check is unverified, not a formal test failure. It does not affect usability or function.",
+      "verification": "Not started. Accepted by John Zak as non-blocking for the Christmas Day release.",
+      "evidence": [
+        "PRODUCT-OWNER-ACCEPTANCE.md",
+        "issues/D11-005.md"
+      ],
+      "changes": []
+    }
+  ],
+  "baseline": "42ca801772989d152ec1baf9c29de6a4f53c66f4ee3933bbeedbbede92f2490c",
+  "state": "candidate_presented_not_accepted",
+  "product_owner_decision": {
+    "decision": "ACCEPT WITH DOCUMENTED EXCEPTION",
+    "decided_by": "John Zak",
+    "recorded_on": "2026-12-23",
+    "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+    "exception": "D11-005",
+    "record": "PRODUCT-OWNER-ACCEPTANCE.md",
+    "note": "Separate from the automated state field and HOLD recommendation, which are unchanged."
+  }
+}

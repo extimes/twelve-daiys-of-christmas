@@ -1,0 +1,87 @@
+{
+  "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+  "algorithm": "SHA256",
+  "candidate_hash_rule": "SHA256 of sorted path + space + file SHA256 joined with LF, no final LF",
+  "files": [
+    {
+      "path": "assets/elf.webp",
+      "sha256": "f5b7d82d6e14cd50430d1fd935caf5d3017adb0f5e1d0d3bae947011aaa16e41"
+    },
+    {
+      "path": "assets/icon-coin.webp",
+      "sha256": "5613ef88a1191530a120a59a560dd9cc51e56d8d761869f02c80db4dc98d5edc"
+    },
+    {
+      "path": "assets/icon-gears.webp",
+      "sha256": "5b49358aa074405bfaa59458393cfc5d6ec13bbcfc7f001e473f364a22161d80"
+    },
+    {
+      "path": "assets/icon-present.webp",
+      "sha256": "c5e72fd8f77dd5b8ec876ef8fff9c5eac1ccdc6e98da02502dd8dbc334fa12d4"
+    },
+    {
+      "path": "assets/icon-toy.webp",
+      "sha256": "bee8e392e84c26bd952381131e88e335d732cfab5d404517ce2d6f8d03b796ee"
+    },
+    {
+      "path": "assets/icon-wood.webp",
+      "sha256": "7ae94bdd6c6d5f488390003de2895fbf16caf05aed41ee25a0fa07d06dfb280a"
+    },
+    {
+      "path": "assets/santa.webp",
+      "sha256": "e8a8ac6047392d95a3696a258513b3213339066811417630fdccb09a52165357"
+    },
+    {
+      "path": "assets/station.webp",
+      "sha256": "5568b8f38be30428d67a576cd396752bab6a931eb56f9d1f65cb1155b5b88d76"
+    },
+    {
+      "path": "assets/workbench.webp",
+      "sha256": "e741cc2d4525c60220b5b3ba129a2f47df82e9c28a98a6d88befcce13d2dcfa5"
+    },
+    {
+      "path": "assets/workshop.webp",
+      "sha256": "9360184c175dd337803427fa4281d8fe9b2e227a85645d1c2940035858b15a49"
+    },
+    {
+      "path": "css/styles.css",
+      "sha256": "7570bec84c85b45aefa265bfd897204a8f918a5e6ff7f9167747c7083bdb1d5b"
+    },
+    {
+      "path": "index.html",
+      "sha256": "a7948464572c0cd71860167ac1570a36f94184deb58904b047b570390cb1d5e9"
+    },
+    {
+      "path": "js/game.js",
+      "sha256": "42b7daade34fd389ff7c91c0d43a6242ef7116f6a334941637f57a381d2ba327"
+    },
+    {
+      "path": "js/ui.js",
+      "sha256": "242bb3f1b94438410036774f4fa07d9b57e834e48064ae8f9aabe1f0c0d715c4"
+    },
+    {
+      "path": "serve.ps1",
+      "sha256": "6c2e88be6ac1b3da3249860267f380a25551173ee79479e5140ba533c284d173"
+    },
+    {
+      "path": "tests/balance.js",
+      "sha256": "0bb7152795aaa1af672c063e1ccf8b9ebad3eb2506d015d6ef1734f97378fcdb"
+    },
+    {
+      "path": "tests/cases.js",
+      "sha256": "bfb598495b616d59b9d4a1b58872a3bad94213142f012ef8b8e4b29310236b5e"
+    },
+    {
+      "path": "tests/index.html",
+      "sha256": "b51a38dd0e348a1a36e4daa4ac8d510ee7a80f3587df16be1a7bc897e0559463"
+    },
+    {
+      "path": "tests/run.js",
+      "sha256": "ac076cd0aa9243e1b2e99a8f7ab12d507cc947f918fee4f3e259c2a087432419"
+    },
+    {
+      "path": "tests/strategies.js",
+      "sha256": "64ce1b0f32949f448a986adbd4fb90f4091693f4fe1a7d877fa2976edf8f01ea"
+    }
+  ]
+}

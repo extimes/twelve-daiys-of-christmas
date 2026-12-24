@@ -1,0 +1,17 @@
+{
+  "type":"object",
+  "additionalProperties":false,
+  "required":["status","summary","candidate_sha256","issues","resolved_issue_ids","tests","coverage","review_decision","blockers","artifacts"],
+  "properties":{
+    "status":{"type":"string","enum":["complete","blocked"]},
+    "summary":{"type":"string"},
+    "candidate_sha256":{"type":"string"},
+    "issues":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["id","severity","title","reproduction_steps","expected_behavior","actual_behavior","evidence"],"properties":{"id":{"type":"string"},"severity":{"type":"string","enum":["critical","high","medium","low"]},"title":{"type":"string"},"reproduction_steps":{"type":"array","items":{"type":"string"}},"expected_behavior":{"type":"string"},"actual_behavior":{"type":"string"},"evidence":{"type":"array","items":{"type":"string"}}}}},
+    "resolved_issue_ids":{"type":"array","items":{"type":"string"}},
+    "tests":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["name","command","result","evidence"],"properties":{"name":{"type":"string"},"command":{"type":"string"},"result":{"type":"string","enum":["pass","fail","blocked"]},"evidence":{"type":"string"}}}},
+    "coverage":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["area","result","evidence"],"properties":{"area":{"type":"string"},"result":{"type":"string","enum":["pass","fail","blocked"]},"evidence":{"type":"string"}}}},
+    "review_decision":{"type":"string","enum":["approved","changes_requested","not_applicable"]},
+    "blockers":{"type":"array","items":{"type":"string"}},
+    "artifacts":{"type":"array","items":{"type":"string"}}
+  }
+}

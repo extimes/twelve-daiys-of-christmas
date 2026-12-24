@@ -1,0 +1,1952 @@
+{
+  "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+  "started_at": "2026-12-23T15:35:02.779Z",
+  "projects": [
+    {
+      "engine": "chromium",
+      "mode": "desktop",
+      "id": "chromium-desktop",
+      "launched": true,
+      "browser": "Playwright chromium 161.0.8219.4"
+    },
+    {
+      "engine": "chromium",
+      "mode": "mobile",
+      "id": "chromium-mobile",
+      "launched": true,
+      "browser": "Playwright chromium 161.0.8219.4"
+    },
+    {
+      "engine": "firefox",
+      "mode": "desktop",
+      "id": "firefox-desktop",
+      "launched": true,
+      "browser": "Playwright firefox 162.0.1"
+    },
+    {
+      "engine": "firefox",
+      "mode": "mobile",
+      "id": "firefox-mobile",
+      "launched": true,
+      "browser": "Playwright firefox 162.0.1"
+    },
+    {
+      "engine": "webkit",
+      "mode": "desktop",
+      "id": "webkit-desktop",
+      "launched": true,
+      "browser": "Playwright webkit 27.2"
+    },
+    {
+      "engine": "webkit",
+      "mode": "mobile",
+      "id": "webkit-mobile",
+      "launched": true,
+      "browser": "Playwright webkit 27.2"
+    }
+  ],
+  "limits": [
+    "Mobile is a 360x800 touch viewport, not a real phone. Firefox has no mobile page mode, so firefox-mobile is touch and viewport only.",
+    "Playwright WebKit is not Safari. Full games use an accelerated clock; clock-realtime measures the normal one.",
+    "axe needsHumanReview entries are unresolved, not passes."
+  ],
+  "ended_at": "2026-12-23T15:36:56.904Z",
+  "packages": {
+    "playwright": "1.66.1",
+    "axe-core": "4.14.1"
+  },
+  "totals": {
+    "pass": 60,
+    "fail": 0,
+    "blocked": 0
+  },
+  "checks": [
+    {
+      "check": "chromium-desktop.accessibility",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright chromium 161.0.8219.4",
+      "at": "2026-12-23T15:35:41.512Z",
+      "areas": [
+        "accessibility"
+      ],
+      "details": {
+        "scans": [
+          {
+            "label": "introduction",
+            "violations": [],
+            "needsHumanReview": [],
+            "passes": 15
+          },
+          {
+            "label": "playing",
+            "violations": [],
+            "needsHumanReview": [
+              {
+                "id": "color-contrast",
+                "impact": "serious",
+                "help": "Elements must meet minimum color contrast ratio thresholds",
+                "nodes": [
+                  {
+                    "target": "#note",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  },
+                  {
+                    "target": "section[data-station=\"make\"] > .scene[aria-hidden=\"true\"] > .status",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  }
+                ]
+              }
+            ],
+            "passes": 22
+          },
+          {
+            "label": "result",
+            "violations": [],
+            "needsHumanReview": [],
+            "passes": 15
+          }
+        ],
+        "motion": {
+          "pop": 0.01,
+          "cool": "none"
+        },
+        "focusInside": true
+      },
+      "record_sha256": "1ec6b39e7ba1cf1bc137bebfb037d85341764841bc2a65b7c894973ed5a3b9d3"
+    },
+    {
+      "check": "chromium-desktop.clock-realtime",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright chromium 161.0.8219.4",
+      "at": "2026-12-23T15:35:38.286Z",
+      "areas": [
+        "timer"
+      ],
+      "details": {
+        "run": {
+          "real": 6.012,
+          "game": 6
+        },
+        "paused": {
+          "real": 3.024,
+          "game": 0
+        },
+        "resumed": {
+          "real": 3.026,
+          "game": 3
+        },
+        "visibility": "simulated visibilitychange, not a real background tab"
+      },
+      "record_sha256": "d02a8717645565ce590fc62f9c9a0faae8dbd4bffca4677db9fb2c0ad71ba938"
+    },
+    {
+      "check": "chromium-desktop.console-network",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright chromium 161.0.8219.4",
+      "at": "2026-12-23T15:35:41.516Z",
+      "areas": [
+        "console-network"
+      ],
+      "faults": [],
+      "record_sha256": "e2474c01843ccbe78fe24c3d16f19bef7a6bd429235072dc055f3136dd8262e1"
+    },
+    {
+      "check": "chromium-desktop.dialog-escape",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright chromium 161.0.8219.4",
+      "at": "2026-12-23T15:35:11.290Z",
+      "areas": [
+        "keyboard"
+      ],
+      "details": {
+        "outcome": "introduction stays open"
+      },
+      "record_sha256": "c0fde0165017a8ad6c65483d886b3613942e642c90d06f931e825adda27663dc"
+    },
+    {
+      "check": "chromium-desktop.first-present",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright chromium 161.0.8219.4",
+      "at": "2026-12-23T15:35:07.754Z",
+      "areas": [
+        "mechanics",
+        "economy"
+      ],
+      "details": {
+        "input": "mouse",
+        "state": {
+          "loaded": 1,
+          "coins": 5,
+          "left": "9:58",
+          "leftSeconds": 598,
+          "clock": "2:02 PM",
+          "intro": false,
+          "result": false,
+          "make": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand tools (×1)"
+          },
+          "wrap": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand ribbons (×1)"
+          },
+          "load": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand carrying (×1)"
+          }
+        }
+      },
+      "record_sha256": "3f9f1cbd47b5a69d59b9c5dcd92f8d3abde67a416771d89bc3bf8ae81109a872"
+    },
+    {
+      "check": "chromium-desktop.keyboard",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright chromium 161.0.8219.4",
+      "at": "2026-12-23T15:35:10.302Z",
+      "areas": [
+        "keyboard"
+      ],
+      "details": {
+        "navigationKey": "Tab",
+        "order": [
+          "body",
+          "make:work",
+          "make:elf",
+          "make:machine",
+          "wrap:work",
+          "wrap:elf",
+          "wrap:machine",
+          "load:work",
+          "load:elf",
+          "load:machine",
+          "body",
+          "make:work",
+          "make:elf",
+          "make:machine"
+        ],
+        "state": {
+          "loaded": 1,
+          "coins": 5,
+          "left": "9:59",
+          "leftSeconds": 599,
+          "clock": "2:01 PM",
+          "intro": false,
+          "result": false,
+          "make": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand tools (×1)"
+          },
+          "wrap": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand ribbons (×1)"
+          },
+          "load": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand carrying (×1)"
+          }
+        }
+      },
+      "record_sha256": "f4baaa36d35864078110ee379da952b701d3ef241f6242bcd4c209bc38bb334d"
+    },
+    {
+      "check": "chromium-desktop.layout",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright chromium 161.0.8219.4",
+      "at": "2026-12-23T15:35:05.100Z",
+      "areas": [],
+      "details": {
+        "controls": {
+          "[data-station=\"make\"] .work": [
+            317,
+            48
+          ],
+          "[data-station=\"make\"] .buy[data-kind=\"elf\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"make\"] .buy[data-kind=\"machine\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"wrap\"] .work": [
+            317,
+            48
+          ],
+          "[data-station=\"wrap\"] .buy[data-kind=\"elf\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"wrap\"] .buy[data-kind=\"machine\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"load\"] .work": [
+            317,
+            48
+          ],
+          "[data-station=\"load\"] .buy[data-kind=\"elf\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"load\"] .buy[data-kind=\"machine\"]": [
+            194,
+            147
+          ]
+        },
+        "overflow": 0,
+        "hidden": []
+      },
+      "record_sha256": "352b983c2690617c3432704cfa902e552bc36e959f446c0a16628feccda6ef22"
+    },
+    {
+      "check": "chromium-desktop.load-subpath",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright chromium 161.0.8219.4",
+      "at": "2026-12-23T15:35:04.336Z",
+      "areas": [
+        "subpath-assets"
+      ],
+      "details": {
+        "images": 59,
+        "requests": 14,
+        "base": "http://127.0.0.1:53962/twelve-daiys-of-christmas/day-11/game/"
+      },
+      "record_sha256": "23cc36826431b96339eff1be5e684f8ca4c20274035c045b64346d68bfc47006"
+    },
+    {
+      "check": "chromium-desktop.play-loss",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright chromium 161.0.8219.4",
+      "at": "2026-12-23T15:35:25.875Z",
+      "areas": [
+        "win-loss",
+        "timer",
+        "restart"
+      ],
+      "details": {
+        "clock": "accelerated",
+        "turns": 150,
+        "text": "You were 600 presents short. The whole line needed more speed, so try spending coins sooner."
+      },
+      "record_sha256": "786c19b2be28c0e7576524d075f9e73b4ed5d72cc6dc32d3b2cd222ff6cb1262"
+    },
+    {
+      "check": "chromium-desktop.play-win",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright chromium 161.0.8219.4",
+      "at": "2026-12-23T15:35:22.465Z",
+      "areas": [
+        "win-loss",
+        "economy",
+        "restart"
+      ],
+      "details": {
+        "clock": "accelerated",
+        "input": "scripted clicks from visible text",
+        "played": {
+          "spent": 2932,
+          "purchases": 23,
+          "overflow": 0,
+          "chargedWhileUnaffordable": 0,
+          "turns": 400
+        },
+        "result": {
+          "outcome": "won",
+          "loaded": "600 of 600",
+          "used": "5:22",
+          "left": "4:38"
+        }
+      },
+      "record_sha256": "f67885f9d041551874ad381ae32f9cd1127f8759c0b7fa1cdbbf571ac3cbba22"
+    },
+    {
+      "check": "chromium-desktop.result-escape",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright chromium 161.0.8219.4",
+      "at": "2026-12-23T15:35:14.851Z",
+      "areas": [
+        "keyboard"
+      ],
+      "details": {
+        "outcome": "result stays open"
+      },
+      "record_sha256": "df58911aef1c7d8d75f23c6592d9a8fb3b756d5110d0c95f89561f8dd00743d4"
+    },
+    {
+      "check": "chromium-mobile.accessibility",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright chromium 161.0.8219.4",
+      "at": "2026-12-23T15:36:23.139Z",
+      "areas": [
+        "accessibility"
+      ],
+      "details": {
+        "scans": [
+          {
+            "label": "introduction",
+            "violations": [],
+            "needsHumanReview": [],
+            "passes": 15
+          },
+          {
+            "label": "playing",
+            "violations": [],
+            "needsHumanReview": [
+              {
+                "id": "color-contrast",
+                "impact": "serious",
+                "help": "Elements must meet minimum color contrast ratio thresholds",
+                "nodes": [
+                  {
+                    "target": "#note",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  },
+                  {
+                    "target": "section[data-station=\"make\"] > .body > h2",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  },
+                  {
+                    "target": "section[data-station=\"make\"] > .body > .waiting > .count",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  },
+                  {
+                    "target": "section[data-station=\"make\"] > .body > dl > div:nth-child(1) > dt",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  },
+                  {
+                    "target": "section[data-station=\"make\"] > .body > dl > div:nth-child(1) > .elves",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  }
+                ]
+              }
+            ],
+            "passes": 22
+          },
+          {
+            "label": "result",
+            "violations": [],
+            "needsHumanReview": [],
+            "passes": 15
+          }
+        ],
+        "motion": {
+          "pop": 0.01,
+          "cool": "none"
+        },
+        "focusInside": true
+      },
+      "record_sha256": "8029b451ed14bddf2d5379a4a5e34bc2dcc58774e94e2262009546d6c61914b8"
+    },
+    {
+      "check": "chromium-mobile.clock-realtime",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright chromium 161.0.8219.4",
+      "at": "2026-12-23T15:36:19.920Z",
+      "areas": [
+        "timer"
+      ],
+      "details": {
+        "run": {
+          "real": 6.01,
+          "game": 6
+        },
+        "paused": {
+          "real": 3.008,
+          "game": 0
+        },
+        "resumed": {
+          "real": 3.014,
+          "game": 3
+        },
+        "visibility": "simulated visibilitychange, not a real background tab"
+      },
+      "record_sha256": "71d78dd3d63a71e7fff1cc1d8b569b56fa54ba056b94c54608a205309751c598"
+    },
+    {
+      "check": "chromium-mobile.console-network",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright chromium 161.0.8219.4",
+      "at": "2026-12-23T15:36:23.147Z",
+      "areas": [
+        "console-network"
+      ],
+      "faults": [],
+      "record_sha256": "bffe2ca249224f28756165a3228b07246f10d1b0406e881d92f4a15b0f6dcbf0"
+    },
+    {
+      "check": "chromium-mobile.first-present",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright chromium 161.0.8219.4",
+      "at": "2026-12-23T15:35:45.244Z",
+      "areas": [
+        "mechanics",
+        "economy"
+      ],
+      "details": {
+        "input": "touchscreen tap",
+        "state": {
+          "loaded": 1,
+          "coins": 5,
+          "left": "9:58",
+          "leftSeconds": 598,
+          "clock": "2:02 PM",
+          "intro": false,
+          "result": false,
+          "make": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand tools (×1)"
+          },
+          "wrap": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand ribbons (×1)"
+          },
+          "load": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand carrying (×1)"
+          }
+        }
+      },
+      "record_sha256": "b275f75bad1a066de7502644bef21dae49424eb8e1332bc3e226c3c44ffce57a"
+    },
+    {
+      "check": "chromium-mobile.layout",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright chromium 161.0.8219.4",
+      "at": "2026-12-23T15:35:42.630Z",
+      "areas": [],
+      "details": {
+        "controls": {
+          "[data-station=\"make\"] .work": [
+            109,
+            62
+          ],
+          "[data-station=\"make\"] .buy[data-kind=\"elf\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"make\"] .buy[data-kind=\"machine\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"wrap\"] .work": [
+            109,
+            62
+          ],
+          "[data-station=\"wrap\"] .buy[data-kind=\"elf\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"wrap\"] .buy[data-kind=\"machine\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"load\"] .work": [
+            109,
+            62
+          ],
+          "[data-station=\"load\"] .buy[data-kind=\"elf\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"load\"] .buy[data-kind=\"machine\"]": [
+            149,
+            109
+          ]
+        },
+        "overflow": 0,
+        "hidden": []
+      },
+      "record_sha256": "9e3017beee359f26c667e1ba6d0faea7fe9225afe175a8c65ccb3034c6051528"
+    },
+    {
+      "check": "chromium-mobile.load-subpath",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright chromium 161.0.8219.4",
+      "at": "2026-12-23T15:35:42.259Z",
+      "areas": [
+        "subpath-assets"
+      ],
+      "details": {
+        "images": 59,
+        "requests": 14,
+        "base": "http://127.0.0.1:53962/twelve-daiys-of-christmas/day-11/game/"
+      },
+      "record_sha256": "779469a389e28c21c98b039ecbab4f2a99cc4c7264277e21cfbc62deaf2458e9"
+    },
+    {
+      "check": "chromium-mobile.play-loss",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright chromium 161.0.8219.4",
+      "at": "2026-12-23T15:36:07.278Z",
+      "areas": [
+        "win-loss",
+        "timer",
+        "restart"
+      ],
+      "details": {
+        "clock": "accelerated",
+        "turns": 150,
+        "text": "You were 600 presents short. The whole line needed more speed, so try spending coins sooner."
+      },
+      "record_sha256": "d35e68c76b65acdb46e8829a8e3ffc7d2a6f44ebd02687cebb240e3a33744734"
+    },
+    {
+      "check": "chromium-mobile.play-win",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright chromium 161.0.8219.4",
+      "at": "2026-12-23T15:36:04.057Z",
+      "areas": [
+        "win-loss",
+        "economy",
+        "restart"
+      ],
+      "details": {
+        "clock": "accelerated",
+        "input": "scripted clicks from visible text",
+        "played": {
+          "spent": 2932,
+          "purchases": 23,
+          "overflow": 0,
+          "chargedWhileUnaffordable": 0,
+          "turns": 400
+        },
+        "result": {
+          "outcome": "won",
+          "loaded": "600 of 600",
+          "used": "5:22",
+          "left": "4:38"
+        }
+      },
+      "record_sha256": "dfe15714d9a5afb84eaa50423f78f7249198b81881d8dcab21ada87720aa48cb"
+    },
+    {
+      "check": "chromium-mobile.touch",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright chromium 161.0.8219.4",
+      "at": "2026-12-23T15:35:56.555Z",
+      "areas": [
+        "touch"
+      ],
+      "details": {
+        "tap": "touchscreen",
+        "holdAndCancel": "dispatched PointerEvents",
+        "held": {
+          "pointerup": 4,
+          "pointercancel": 4
+        },
+        "first": {
+          "loaded": 1,
+          "coins": 5,
+          "left": "9:59",
+          "leftSeconds": 599,
+          "clock": "2:01 PM",
+          "intro": false,
+          "result": false,
+          "make": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand tools (×1)"
+          },
+          "wrap": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand ribbons (×1)"
+          },
+          "load": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand carrying (×1)"
+          }
+        }
+      },
+      "record_sha256": "1437b67bcc052f404cb1bf96fd4c24156e074d9f9c0ba6aee6c8ca386896da01"
+    },
+    {
+      "check": "firefox-desktop.accessibility",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright firefox 162.0.1",
+      "at": "2026-12-23T15:36:01.699Z",
+      "areas": [
+        "accessibility"
+      ],
+      "details": {
+        "scans": [
+          {
+            "label": "introduction",
+            "violations": [],
+            "needsHumanReview": [],
+            "passes": 15
+          },
+          {
+            "label": "playing",
+            "violations": [],
+            "needsHumanReview": [
+              {
+                "id": "color-contrast",
+                "impact": "serious",
+                "help": "Elements must meet minimum color contrast ratio thresholds",
+                "nodes": [
+                  {
+                    "target": "#note",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  },
+                  {
+                    "target": "section[data-station=\"make\"] > .scene[aria-hidden=\"true\"] > .status",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  }
+                ]
+              }
+            ],
+            "passes": 22
+          },
+          {
+            "label": "result",
+            "violations": [],
+            "needsHumanReview": [],
+            "passes": 15
+          }
+        ],
+        "motion": {
+          "pop": 0.01,
+          "cool": "none"
+        },
+        "focusInside": true
+      },
+      "record_sha256": "6507af06abe734a5926607649cc27956da9bef299efe4bc722695b4a0d71ebc4"
+    },
+    {
+      "check": "firefox-desktop.clock-realtime",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright firefox 162.0.1",
+      "at": "2026-12-23T15:35:55.633Z",
+      "areas": [
+        "timer"
+      ],
+      "details": {
+        "run": {
+          "real": 6.011,
+          "game": 6
+        },
+        "paused": {
+          "real": 3.024,
+          "game": 0
+        },
+        "resumed": {
+          "real": 3.018,
+          "game": 3
+        },
+        "visibility": "simulated visibilitychange, not a real background tab"
+      },
+      "record_sha256": "0c5597a03ebeb04e574acb83168c41122880253477f764cb94f93f73580d1afe"
+    },
+    {
+      "check": "firefox-desktop.console-network",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright firefox 162.0.1",
+      "at": "2026-12-23T15:36:01.702Z",
+      "areas": [
+        "console-network"
+      ],
+      "faults": [],
+      "record_sha256": "dc8de5957e996f13a38fa594ca6e47a43f01d164b9f74c22ed6fa38ed4718102"
+    },
+    {
+      "check": "firefox-desktop.dialog-escape",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright firefox 162.0.1",
+      "at": "2026-12-23T15:35:23.566Z",
+      "areas": [
+        "keyboard"
+      ],
+      "details": {
+        "outcome": "introduction stays open"
+      },
+      "record_sha256": "101282850a079823c85906d8031750dc7e87e0c1e97644a1d18abe78d052df3a"
+    },
+    {
+      "check": "firefox-desktop.first-present",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright firefox 162.0.1",
+      "at": "2026-12-23T15:35:16.072Z",
+      "areas": [
+        "mechanics",
+        "economy"
+      ],
+      "details": {
+        "input": "mouse",
+        "state": {
+          "loaded": 1,
+          "coins": 5,
+          "left": "9:57",
+          "leftSeconds": 597,
+          "clock": "2:03 PM",
+          "intro": false,
+          "result": false,
+          "make": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand tools (×1)"
+          },
+          "wrap": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand ribbons (×1)"
+          },
+          "load": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand carrying (×1)"
+          }
+        }
+      },
+      "record_sha256": "0d75bb39ea43bc412354a0d7f6ca7944f62c570ea838fc40edaaa4b1ca957a3e"
+    },
+    {
+      "check": "firefox-desktop.keyboard",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright firefox 162.0.1",
+      "at": "2026-12-23T15:35:21.371Z",
+      "areas": [
+        "keyboard"
+      ],
+      "details": {
+        "navigationKey": "Tab",
+        "order": [
+          "make:work",
+          "make:elf",
+          "make:machine",
+          "wrap:work",
+          "wrap:elf",
+          "wrap:machine",
+          "load:work",
+          "load:elf",
+          "load:machine",
+          "body",
+          "make:work",
+          "make:elf",
+          "make:machine",
+          "wrap:work"
+        ],
+        "state": {
+          "loaded": 1,
+          "coins": 5,
+          "left": "9:57",
+          "leftSeconds": 597,
+          "clock": "2:03 PM",
+          "intro": false,
+          "result": false,
+          "make": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand tools (×1)"
+          },
+          "wrap": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand ribbons (×1)"
+          },
+          "load": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand carrying (×1)"
+          }
+        }
+      },
+      "record_sha256": "0fe312add57edff45ce07d5a1d8975b17d104d8ee14a71cd5aebb1b339eac901"
+    },
+    {
+      "check": "firefox-desktop.layout",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright firefox 162.0.1",
+      "at": "2026-12-23T15:35:11.115Z",
+      "areas": [],
+      "details": {
+        "controls": {
+          "[data-station=\"make\"] .work": [
+            317,
+            48
+          ],
+          "[data-station=\"make\"] .buy[data-kind=\"elf\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"make\"] .buy[data-kind=\"machine\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"wrap\"] .work": [
+            317,
+            48
+          ],
+          "[data-station=\"wrap\"] .buy[data-kind=\"elf\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"wrap\"] .buy[data-kind=\"machine\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"load\"] .work": [
+            317,
+            48
+          ],
+          "[data-station=\"load\"] .buy[data-kind=\"elf\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"load\"] .buy[data-kind=\"machine\"]": [
+            194,
+            147
+          ]
+        },
+        "overflow": 0,
+        "hidden": []
+      },
+      "record_sha256": "0e782b229a45e1eb430ff58f4d96ca0818b69c469b6ce9374b6ad708ac9d191d"
+    },
+    {
+      "check": "firefox-desktop.load-subpath",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright firefox 162.0.1",
+      "at": "2026-12-23T15:35:08.913Z",
+      "areas": [
+        "subpath-assets"
+      ],
+      "details": {
+        "images": 59,
+        "requests": 15,
+        "base": "http://127.0.0.1:53962/twelve-daiys-of-christmas/day-11/game/"
+      },
+      "record_sha256": "08839d5f0e63ee04ef203c0750bc2d2d7742ece8546179fb7af0830600d7afc8"
+    },
+    {
+      "check": "firefox-desktop.play-loss",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright firefox 162.0.1",
+      "at": "2026-12-23T15:35:42.419Z",
+      "areas": [
+        "win-loss",
+        "timer",
+        "restart"
+      ],
+      "details": {
+        "clock": "accelerated",
+        "turns": 150,
+        "text": "You were 600 presents short. The whole line needed more speed, so try spending coins sooner."
+      },
+      "record_sha256": "23ff3fb4823e79206429d9f377ba2a3ce09cafc5eab7562c52212781364db00d"
+    },
+    {
+      "check": "firefox-desktop.play-win",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright firefox 162.0.1",
+      "at": "2026-12-23T15:35:38.087Z",
+      "areas": [
+        "win-loss",
+        "economy",
+        "restart"
+      ],
+      "details": {
+        "clock": "accelerated",
+        "input": "scripted clicks from visible text",
+        "played": {
+          "spent": 2932,
+          "purchases": 23,
+          "overflow": 0,
+          "chargedWhileUnaffordable": 0,
+          "turns": 399
+        },
+        "result": {
+          "outcome": "won",
+          "loaded": "600 of 600",
+          "used": "5:22",
+          "left": "4:38"
+        }
+      },
+      "record_sha256": "aff3800dd8ead6064a9b83c9b7fc02be47b53037cef7a0bd01d3830e9b7008e2"
+    },
+    {
+      "check": "firefox-desktop.result-escape",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright firefox 162.0.1",
+      "at": "2026-12-23T15:35:27.850Z",
+      "areas": [
+        "keyboard"
+      ],
+      "details": {
+        "outcome": "result stays open"
+      },
+      "record_sha256": "fd5a00c04d937b3222f40851a105ef6a2bec48eb728c2433c1f4ebc0586b7493"
+    },
+    {
+      "check": "firefox-mobile.accessibility",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright firefox 162.0.1",
+      "at": "2026-12-23T15:36:56.032Z",
+      "areas": [
+        "accessibility"
+      ],
+      "details": {
+        "scans": [
+          {
+            "label": "introduction",
+            "violations": [],
+            "needsHumanReview": [],
+            "passes": 15
+          },
+          {
+            "label": "playing",
+            "violations": [],
+            "needsHumanReview": [
+              {
+                "id": "color-contrast",
+                "impact": "serious",
+                "help": "Elements must meet minimum color contrast ratio thresholds",
+                "nodes": [
+                  {
+                    "target": "#note",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  },
+                  {
+                    "target": "section[data-station=\"make\"] > .body > h2",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  },
+                  {
+                    "target": "section[data-station=\"make\"] > .body > .waiting > .count",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  },
+                  {
+                    "target": "section[data-station=\"make\"] > .body > dl > div:nth-child(1) > dt",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  },
+                  {
+                    "target": "section[data-station=\"make\"] > .body > dl > div:nth-child(1) > .elves",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  }
+                ]
+              }
+            ],
+            "passes": 22
+          },
+          {
+            "label": "result",
+            "violations": [],
+            "needsHumanReview": [],
+            "passes": 15
+          }
+        ],
+        "motion": {
+          "pop": 0.01,
+          "cool": "none"
+        },
+        "focusInside": true
+      },
+      "record_sha256": "ef231d83a0a90a044f013d871a01d9c93f45f75371bb78677d2b955e138f0b46"
+    },
+    {
+      "check": "firefox-mobile.clock-realtime",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright firefox 162.0.1",
+      "at": "2026-12-23T15:36:51.442Z",
+      "areas": [
+        "timer"
+      ],
+      "details": {
+        "run": {
+          "real": 6.018,
+          "game": 6
+        },
+        "paused": {
+          "real": 3.028,
+          "game": 0
+        },
+        "resumed": {
+          "real": 3.028,
+          "game": 3
+        },
+        "visibility": "simulated visibilitychange, not a real background tab"
+      },
+      "record_sha256": "529a561f6a6a967118b5fff2632fec154fed295d59fee5a4143b4f1a01f2ea90"
+    },
+    {
+      "check": "firefox-mobile.console-network",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright firefox 162.0.1",
+      "at": "2026-12-23T15:36:56.043Z",
+      "areas": [
+        "console-network"
+      ],
+      "faults": [],
+      "record_sha256": "4bc87b5858211c8ec641edddcece6f769d040bf925cea941b1add53694d3b1f8"
+    },
+    {
+      "check": "firefox-mobile.first-present",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright firefox 162.0.1",
+      "at": "2026-12-23T15:36:13.137Z",
+      "areas": [
+        "mechanics",
+        "economy"
+      ],
+      "details": {
+        "input": "touchscreen tap",
+        "state": {
+          "loaded": 1,
+          "coins": 5,
+          "left": "9:58",
+          "leftSeconds": 598,
+          "clock": "2:02 PM",
+          "intro": false,
+          "result": false,
+          "make": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand tools (×1)"
+          },
+          "wrap": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand ribbons (×1)"
+          },
+          "load": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand carrying (×1)"
+          }
+        }
+      },
+      "record_sha256": "f9ee0770d48346a8f05e76b5e0f555576201da5ec86930a3390c1f9d83a67954"
+    },
+    {
+      "check": "firefox-mobile.layout",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright firefox 162.0.1",
+      "at": "2026-12-23T15:36:09.099Z",
+      "areas": [],
+      "details": {
+        "controls": {
+          "[data-station=\"make\"] .work": [
+            109,
+            62
+          ],
+          "[data-station=\"make\"] .buy[data-kind=\"elf\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"make\"] .buy[data-kind=\"machine\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"wrap\"] .work": [
+            109,
+            62
+          ],
+          "[data-station=\"wrap\"] .buy[data-kind=\"elf\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"wrap\"] .buy[data-kind=\"machine\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"load\"] .work": [
+            109,
+            62
+          ],
+          "[data-station=\"load\"] .buy[data-kind=\"elf\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"load\"] .buy[data-kind=\"machine\"]": [
+            149,
+            109
+          ]
+        },
+        "overflow": 0,
+        "hidden": []
+      },
+      "record_sha256": "265861c11bdb6d7f5caa22b1df52e0910c0bd47a110df86241a8bd9190f8b4c6"
+    },
+    {
+      "check": "firefox-mobile.load-subpath",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright firefox 162.0.1",
+      "at": "2026-12-23T15:36:06.477Z",
+      "areas": [
+        "subpath-assets"
+      ],
+      "details": {
+        "images": 59,
+        "requests": 15,
+        "base": "http://127.0.0.1:53962/twelve-daiys-of-christmas/day-11/game/"
+      },
+      "record_sha256": "00c72f8e91f9790045537503c3d1dc2e78762dc55a3beace8b32a4b31373bebc"
+    },
+    {
+      "check": "firefox-mobile.play-loss",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright firefox 162.0.1",
+      "at": "2026-12-23T15:36:38.204Z",
+      "areas": [
+        "win-loss",
+        "timer",
+        "restart"
+      ],
+      "details": {
+        "clock": "accelerated",
+        "turns": 150,
+        "text": "You were 600 presents short. The whole line needed more speed, so try spending coins sooner."
+      },
+      "record_sha256": "61f715fe5500bebbad7ec8da82ed13a002d3942172554605a39f0e610e79b1c5"
+    },
+    {
+      "check": "firefox-mobile.play-win",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright firefox 162.0.1",
+      "at": "2026-12-23T15:36:33.844Z",
+      "areas": [
+        "win-loss",
+        "economy",
+        "restart"
+      ],
+      "details": {
+        "clock": "accelerated",
+        "input": "scripted clicks from visible text",
+        "played": {
+          "spent": 2932,
+          "purchases": 23,
+          "overflow": 0,
+          "chargedWhileUnaffordable": 0,
+          "turns": 399
+        },
+        "result": {
+          "outcome": "won",
+          "loaded": "600 of 600",
+          "used": "5:21",
+          "left": "4:39"
+        }
+      },
+      "record_sha256": "a3fd8adcfb0d2096543eae4afffd082a6df6f480c67e842f34596a5492aab126"
+    },
+    {
+      "check": "firefox-mobile.touch",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright firefox 162.0.1",
+      "at": "2026-12-23T15:36:25.432Z",
+      "areas": [
+        "touch"
+      ],
+      "details": {
+        "tap": "touchscreen",
+        "holdAndCancel": "dispatched PointerEvents",
+        "held": {
+          "pointerup": 4,
+          "pointercancel": 4
+        },
+        "first": {
+          "loaded": 1,
+          "coins": 5,
+          "left": "9:59",
+          "leftSeconds": 599,
+          "clock": "2:01 PM",
+          "intro": false,
+          "result": false,
+          "make": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand tools (×1)"
+          },
+          "wrap": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand ribbons (×1)"
+          },
+          "load": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand carrying (×1)"
+          }
+        }
+      },
+      "record_sha256": "6e8b3d30784e030393e5b85f036da4cb122f831ea03f634fec9a13ff8c047655"
+    },
+    {
+      "check": "webkit-desktop.accessibility",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright webkit 27.2",
+      "at": "2026-12-23T15:36:06.164Z",
+      "areas": [
+        "accessibility"
+      ],
+      "details": {
+        "scans": [
+          {
+            "label": "introduction",
+            "violations": [],
+            "needsHumanReview": [],
+            "passes": 15
+          },
+          {
+            "label": "playing",
+            "violations": [],
+            "needsHumanReview": [
+              {
+                "id": "color-contrast",
+                "impact": "serious",
+                "help": "Elements must meet minimum color contrast ratio thresholds",
+                "nodes": [
+                  {
+                    "target": "#note",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  },
+                  {
+                    "target": "section[data-station=\"make\"] > .scene[aria-hidden=\"true\"] > .status",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  }
+                ]
+              }
+            ],
+            "passes": 22
+          },
+          {
+            "label": "result",
+            "violations": [],
+            "needsHumanReview": [],
+            "passes": 15
+          }
+        ],
+        "motion": {
+          "pop": 0.01,
+          "cool": "none"
+        },
+        "focusInside": true
+      },
+      "record_sha256": "253b8c560f92023bd3df4d75005303aef948b0f12634a4433d76cbe3af04e2f0"
+    },
+    {
+      "check": "webkit-desktop.clock-realtime",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright webkit 27.2",
+      "at": "2026-12-23T15:36:01.872Z",
+      "areas": [
+        "timer"
+      ],
+      "details": {
+        "run": {
+          "real": 6.014,
+          "game": 6
+        },
+        "paused": {
+          "real": 3.021,
+          "game": 0
+        },
+        "resumed": {
+          "real": 3.017,
+          "game": 3
+        },
+        "visibility": "simulated visibilitychange, not a real background tab"
+      },
+      "record_sha256": "86508c1b4320c5a1933b24bbed69a0c243ca7706e33ed2b508a3ec82e422443a"
+    },
+    {
+      "check": "webkit-desktop.console-network",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright webkit 27.2",
+      "at": "2026-12-23T15:36:06.171Z",
+      "areas": [
+        "console-network"
+      ],
+      "faults": [],
+      "record_sha256": "dbbdfcaeb3ccccab58b73533c6803bbba91547bae22104d157f8d4763c561d1f"
+    },
+    {
+      "check": "webkit-desktop.dialog-escape",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright webkit 27.2",
+      "at": "2026-12-23T15:35:12.302Z",
+      "areas": [
+        "keyboard"
+      ],
+      "details": {
+        "outcome": "introduction stays open"
+      },
+      "record_sha256": "34116e241b9bfb6540745ec02cb19a615eade4cc237279c25b1d8c6ee1c4c852"
+    },
+    {
+      "check": "webkit-desktop.first-present",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright webkit 27.2",
+      "at": "2026-12-23T15:35:08.715Z",
+      "areas": [
+        "mechanics",
+        "economy"
+      ],
+      "details": {
+        "input": "mouse",
+        "state": {
+          "loaded": 1,
+          "coins": 5,
+          "left": "9:58",
+          "leftSeconds": 598,
+          "clock": "2:02 PM",
+          "intro": false,
+          "result": false,
+          "make": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand tools (×1)"
+          },
+          "wrap": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand ribbons (×1)"
+          },
+          "load": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand carrying (×1)"
+          }
+        }
+      },
+      "record_sha256": "5d53e512259a51dca531ad6be20d4735cbb4feade09267f4d302454cf49c369d"
+    },
+    {
+      "check": "webkit-desktop.keyboard",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright webkit 27.2",
+      "at": "2026-12-23T15:35:11.121Z",
+      "areas": [
+        "keyboard"
+      ],
+      "details": {
+        "navigationKey": "Tab",
+        "order": [
+          "body",
+          "make:work",
+          "make:elf",
+          "make:machine",
+          "wrap:work",
+          "wrap:elf",
+          "wrap:machine",
+          "load:work",
+          "load:elf",
+          "load:machine",
+          "body",
+          "make:work",
+          "make:elf",
+          "make:machine"
+        ],
+        "state": {
+          "loaded": 1,
+          "coins": 5,
+          "left": "9:59",
+          "leftSeconds": 599,
+          "clock": "2:01 PM",
+          "intro": false,
+          "result": false,
+          "make": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand tools (×1)"
+          },
+          "wrap": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand ribbons (×1)"
+          },
+          "load": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand carrying (×1)"
+          }
+        }
+      },
+      "record_sha256": "88153a6ed57451a4d997faa3182cc2357686dcbfd73f4f28bd025ca906511b5a"
+    },
+    {
+      "check": "webkit-desktop.layout",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright webkit 27.2",
+      "at": "2026-12-23T15:35:05.669Z",
+      "areas": [],
+      "details": {
+        "controls": {
+          "[data-station=\"make\"] .work": [
+            317,
+            48
+          ],
+          "[data-station=\"make\"] .buy[data-kind=\"elf\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"make\"] .buy[data-kind=\"machine\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"wrap\"] .work": [
+            317,
+            48
+          ],
+          "[data-station=\"wrap\"] .buy[data-kind=\"elf\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"wrap\"] .buy[data-kind=\"machine\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"load\"] .work": [
+            317,
+            48
+          ],
+          "[data-station=\"load\"] .buy[data-kind=\"elf\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"load\"] .buy[data-kind=\"machine\"]": [
+            194,
+            147
+          ]
+        },
+        "overflow": 0,
+        "hidden": []
+      },
+      "record_sha256": "5f8117557de825304d44d184c17e9a4117276a43a9588d0873214a0586a1730d"
+    },
+    {
+      "check": "webkit-desktop.load-subpath",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright webkit 27.2",
+      "at": "2026-12-23T15:35:04.706Z",
+      "areas": [
+        "subpath-assets"
+      ],
+      "details": {
+        "images": 59,
+        "requests": 14,
+        "base": "http://127.0.0.1:53962/twelve-daiys-of-christmas/day-11/game/"
+      },
+      "record_sha256": "136f513b9cd72fef9b7a6bb41519d7ddf28fa8ee3434064e53506437e53153d4"
+    },
+    {
+      "check": "webkit-desktop.play-loss",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright webkit 27.2",
+      "at": "2026-12-23T15:35:49.366Z",
+      "areas": [
+        "win-loss",
+        "timer",
+        "restart"
+      ],
+      "details": {
+        "clock": "accelerated",
+        "turns": 150,
+        "text": "You were 600 presents short. The whole line needed more speed, so try spending coins sooner."
+      },
+      "record_sha256": "2e7d649692bb7e3d4e9fd5ac49e5e4d3de65a5d2966dc894208d95fcc4798676"
+    },
+    {
+      "check": "webkit-desktop.play-win",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright webkit 27.2",
+      "at": "2026-12-23T15:35:46.069Z",
+      "areas": [
+        "win-loss",
+        "economy",
+        "restart"
+      ],
+      "details": {
+        "clock": "accelerated",
+        "input": "scripted clicks from visible text",
+        "played": {
+          "spent": 2932,
+          "purchases": 23,
+          "overflow": 0,
+          "chargedWhileUnaffordable": 0,
+          "turns": 385
+        },
+        "result": {
+          "outcome": "won",
+          "loaded": "600 of 600",
+          "used": "5:33",
+          "left": "4:27"
+        }
+      },
+      "record_sha256": "c629aa2c6031af1ceb1e51804221966bf9b8e5457e9e5e2bb2940575ed024cd6"
+    },
+    {
+      "check": "webkit-desktop.result-escape",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright webkit 27.2",
+      "at": "2026-12-23T15:35:15.786Z",
+      "areas": [
+        "keyboard"
+      ],
+      "details": {
+        "outcome": "result stays open"
+      },
+      "record_sha256": "11bfa50c687c601f14a32daec0556fd221c7ce8e854d94a30836c2dbe327aeb5"
+    },
+    {
+      "check": "webkit-mobile.accessibility",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright webkit 27.2",
+      "at": "2026-12-23T15:36:55.914Z",
+      "areas": [
+        "accessibility"
+      ],
+      "details": {
+        "scans": [
+          {
+            "label": "introduction",
+            "violations": [],
+            "needsHumanReview": [],
+            "passes": 15
+          },
+          {
+            "label": "playing",
+            "violations": [],
+            "needsHumanReview": [
+              {
+                "id": "color-contrast",
+                "impact": "serious",
+                "help": "Elements must meet minimum color contrast ratio thresholds",
+                "nodes": [
+                  {
+                    "target": "#note",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  },
+                  {
+                    "target": "section[data-station=\"make\"] > .body > h2",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  },
+                  {
+                    "target": "section[data-station=\"make\"] > .body > .waiting > .count",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  },
+                  {
+                    "target": "section[data-station=\"make\"] > .body > dl > div:nth-child(1) > dt",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  },
+                  {
+                    "target": "section[data-station=\"make\"] > .body > dl > div:nth-child(1) > .elves",
+                    "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                  }
+                ]
+              }
+            ],
+            "passes": 22
+          },
+          {
+            "label": "result",
+            "violations": [],
+            "needsHumanReview": [],
+            "passes": 15
+          }
+        ],
+        "motion": {
+          "pop": 0.01,
+          "cool": "none"
+        },
+        "focusInside": true
+      },
+      "record_sha256": "6359ee73c73a0d409d7af4344d06a6df1fb3d5bc16b5da81f95aa05a2098fd53"
+    },
+    {
+      "check": "webkit-mobile.clock-realtime",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright webkit 27.2",
+      "at": "2026-12-23T15:36:52.283Z",
+      "areas": [
+        "timer"
+      ],
+      "details": {
+        "run": {
+          "real": 6.026,
+          "game": 6
+        },
+        "paused": {
+          "real": 3.012,
+          "game": 0
+        },
+        "resumed": {
+          "real": 3.005,
+          "game": 3
+        },
+        "visibility": "simulated visibilitychange, not a real background tab"
+      },
+      "record_sha256": "07b58c179e4f52c1fa92cf23a91a83cb81d89d8edd32c53e5b27906af7603433"
+    },
+    {
+      "check": "webkit-mobile.console-network",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright webkit 27.2",
+      "at": "2026-12-23T15:36:55.919Z",
+      "areas": [
+        "console-network"
+      ],
+      "faults": [],
+      "record_sha256": "95573c9590389909d7dc0aa233b005f54e9ef6c1e707056c7a6408731e215b18"
+    },
+    {
+      "check": "webkit-mobile.first-present",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright webkit 27.2",
+      "at": "2026-12-23T15:36:10.846Z",
+      "areas": [
+        "mechanics",
+        "economy"
+      ],
+      "details": {
+        "input": "touchscreen tap",
+        "state": {
+          "loaded": 1,
+          "coins": 5,
+          "left": "9:58",
+          "leftSeconds": 598,
+          "clock": "2:02 PM",
+          "intro": false,
+          "result": false,
+          "make": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand tools (×1)"
+          },
+          "wrap": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand ribbons (×1)"
+          },
+          "load": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand carrying (×1)"
+          }
+        }
+      },
+      "record_sha256": "bc5be2651bef0266e2c158ae11985c922cfafff93dd8a98ffabdb9740abbbcfb"
+    },
+    {
+      "check": "webkit-mobile.layout",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright webkit 27.2",
+      "at": "2026-12-23T15:36:07.883Z",
+      "areas": [],
+      "details": {
+        "controls": {
+          "[data-station=\"make\"] .work": [
+            109,
+            62
+          ],
+          "[data-station=\"make\"] .buy[data-kind=\"elf\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"make\"] .buy[data-kind=\"machine\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"wrap\"] .work": [
+            109,
+            62
+          ],
+          "[data-station=\"wrap\"] .buy[data-kind=\"elf\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"wrap\"] .buy[data-kind=\"machine\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"load\"] .work": [
+            109,
+            62
+          ],
+          "[data-station=\"load\"] .buy[data-kind=\"elf\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"load\"] .buy[data-kind=\"machine\"]": [
+            149,
+            109
+          ]
+        },
+        "overflow": 0,
+        "hidden": []
+      },
+      "record_sha256": "d26d6516a02ab4b45022180e290a93f5d15556a132f7635cec1044e662ae81e0"
+    },
+    {
+      "check": "webkit-mobile.load-subpath",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright webkit 27.2",
+      "at": "2026-12-23T15:36:07.172Z",
+      "areas": [
+        "subpath-assets"
+      ],
+      "details": {
+        "images": 59,
+        "requests": 14,
+        "base": "http://127.0.0.1:53962/twelve-daiys-of-christmas/day-11/game/"
+      },
+      "record_sha256": "9d19355a53b65c27aece5d7febcc3664ec36293ec78b690f7c7ca439972a1244"
+    },
+    {
+      "check": "webkit-mobile.play-loss",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright webkit 27.2",
+      "at": "2026-12-23T15:36:39.829Z",
+      "areas": [
+        "win-loss",
+        "timer",
+        "restart"
+      ],
+      "details": {
+        "clock": "accelerated",
+        "turns": 150,
+        "text": "You were 600 presents short. The whole line needed more speed, so try spending coins sooner."
+      },
+      "record_sha256": "47dd19cb8aca9f7bb31bcd9c9c4644bccb63c59d56485b6f8c5f604630f77af0"
+    },
+    {
+      "check": "webkit-mobile.play-win",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright webkit 27.2",
+      "at": "2026-12-23T15:36:36.745Z",
+      "areas": [
+        "win-loss",
+        "economy",
+        "restart"
+      ],
+      "details": {
+        "clock": "accelerated",
+        "input": "scripted clicks from visible text",
+        "played": {
+          "spent": 2932,
+          "purchases": 23,
+          "overflow": 0,
+          "chargedWhileUnaffordable": 0,
+          "turns": 396
+        },
+        "result": {
+          "outcome": "won",
+          "loaded": "600 of 600",
+          "used": "5:25",
+          "left": "4:35"
+        }
+      },
+      "record_sha256": "c5156e3b1820b4bb219b9121d4f56d8102a8ef6f8c7bb5a4be82dfe8adead0ce"
+    },
+    {
+      "check": "webkit-mobile.touch",
+      "result": "pass",
+      "candidate_sha256": "cff01656515170dcd3c2679d3e23c3bc46bd107ef0b079fdf99af99e8ae488f6",
+      "browser": "Playwright webkit 27.2",
+      "at": "2026-12-23T15:36:22.469Z",
+      "areas": [
+        "touch"
+      ],
+      "details": {
+        "tap": "touchscreen",
+        "holdAndCancel": "dispatched PointerEvents",
+        "held": {
+          "pointerup": 4,
+          "pointercancel": 4
+        },
+        "first": {
+          "loaded": 1,
+          "coins": 5,
+          "left": "9:59",
+          "leftSeconds": 599,
+          "clock": "2:01 PM",
+          "intro": false,
+          "result": false,
+          "make": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand tools (×1)"
+          },
+          "wrap": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand ribbons (×1)"
+          },
+          "load": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand carrying (×1)"
+          }
+        }
+      },
+      "record_sha256": "a3d983cdec26ccc14a46f2bc306d5addd5d349ee19ad4accc26fe6f520c5bf33"
+    }
+  ]
+}

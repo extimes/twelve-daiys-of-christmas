@@ -1,0 +1,24 @@
+# D11-004: inactive preparation only. Not installed in .github/workflows.
+# No deployment or provider inference. Do not enable until John authorizes it.
+# No installation steps; pre-provisioned Windows runner only. Disabled even if copied.
+name: Day 11 verification draft
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  logic:
+    if: ${{ false }}
+    runs-on: [self-hosted, Windows]
+    timeout-minutes: 10
+    steps:
+      # Requires an already checked-out candidate and existing Node/Chrome.
+      # External checkout/setup actions are intentionally omitted.
+      - name: Local verification (requires explicit authorization to activate)
+        shell: powershell
+        working-directory: day-11
+        run: |
+          $stage = Join-Path (Get-Location) ('evidence/runs/ci-' + $env:GITHUB_RUN_ID)
+          New-Item -ItemType Directory -Path $stage -ErrorAction Stop | Out-Null
+          ./orchestration/runtime/verify.ps1 -Deadline ([datetime]::UtcNow.AddMinutes(5)) -EvidenceDirectory $stage
+# Browser availability and independent acceptance remain explicit coverage gates.
