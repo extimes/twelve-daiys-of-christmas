@@ -73,7 +73,7 @@ You can start on any day or follow the entire series in sequence.
 | Dec 21 | 👩 [**8 Maids a-Scanning**](./day-08/) | Document classification, OCR and LLM interpretation: extracting information and checking what it actually means. |
 | Dec 22 | 💃 [**9 Ladies Dancing**](./day-09/) | Turning approved artwork into a video trailer: animation, continuity, editing and the work required to reach a usable result. |
 | Dec 23 | 💻 [**10 Lords a-Coding**](./day-10/) | Autonomous software engineering: implementation, testing, gameplay simulation and human acceptance. |
-| Dec 24 | 🎵 [**11 Pipers a-Pipelining**](./day-11/) | Cross-model AI software delivery: agent orchestration, independent verification, pipeline reliability and release governance. |
+| Dec 24 | 🎵 [**11 Pipers Pipelining**](./day-11/) | Cross-model AI software delivery: agent orchestration, independent verification, pipeline reliability and release governance. |
 | Dec 25 | 🎮 **12 Drummers Drumming** | The Christmas Day finale! |
 
 ---
