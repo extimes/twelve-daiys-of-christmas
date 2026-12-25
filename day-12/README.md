@@ -62,6 +62,48 @@ Scores stay in your browser on your device. Nothing is sent anywhere, and there 
 
 The [acceptance record](PRODUCT-OWNER-ACCEPTANCE.md) has the full list.
 
+## 🎬 AI-Produced Launch Trailer
+
+The final publication asset extended the experiment beyond software delivery into autonomous browser interaction and media production.
+
+ChatGPT was given the public game URL and instructed to play Santa's Workshop, capture actual gameplay and assemble a LinkedIn-ready promotional video.
+
+Without human assistance during gameplay, ChatGPT:
+
+- Manufactured, wrapped and loaded presents.
+- Hired elves and upgraded production equipment.
+- Responded to operational bottlenecks.
+- Reached 600 presents in **6 minutes, 35.3 seconds**.
+- Recorded its leaderboard entry using the initials `GPT`.
+- Continued into bonus gameplay, finishing with 618 presents.
+- Captured 34 screenshots and assembled a 20-second promotional video.
+
+### Results and Evidence
+
+| Metric | Result |
+| :--- | :--- |
+| Presents required | 600 |
+| Time to completion | 6:35.3 |
+| Final production | 618 presents |
+| Screenshots captured | 34 |
+| Trailer duration | 20 seconds |
+| Video format | MP4, 1080 × 1350 |
+
+![ChatGPT's winning leaderboard entry](./media/030-leaderboard.jpg)
+
+- [Watch the launch trailer](./media/day-12-santas-workshop-trailer.mp4)
+- [Download the original gameplay screenshots](./media/day-12-gameplay-screenshots.zip)
+
+The trailer is an edited montage of authentic screenshots captured during a successful playthrough, rather than continuous screen-recorded footage. No gameplay results were fabricated.
+
+### Enterprise Implications
+
+This final experiment demonstrates how AI can interact with a deployed application, observe its behavior and transform those observations into a publication-ready asset.
+
+Potential enterprise applications include product demonstrations, training materials, release communications, workflow documentation and customer onboarding.
+
+The experiment also illustrates the importance of preserving source evidence and distinguishing observed behavior from generated content.
+
 <details>
 <summary><strong>⚙️ Technical section</strong></summary>
 
