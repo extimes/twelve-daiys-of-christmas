@@ -1,0 +1,39 @@
+PASS chromium-desktop.load-subpath
+PASS chromium-desktop.layout
+PASS chromium-desktop.first-present
+PASS chromium-desktop.keyboard
+PASS chromium-desktop.dialog-escape
+PASS chromium-desktop.result-escape
+PASS chromium-desktop.play-win
+PASS chromium-desktop.play-loss
+PASS chromium-desktop.clock-realtime
+PASS chromium-desktop.accessibility
+PASS chromium-desktop.continue-leaderboard
+PASS chromium-desktop.pending-score-after-continue
+PASS chromium-desktop.keyboard-after-dialogs
+PASS chromium-desktop.full-board
+PASS chromium-desktop.storage-blocked
+PASS chromium-desktop.storage-invalid
+PASS chromium-desktop.storage-quota
+PASS chromium-desktop.full-board-prompt
+PASS chromium-desktop.restart-clears-pending
+PASS chromium-desktop.stage-motion
+PASS chromium-mobile.load-subpath
+PASS chromium-mobile.layout
+PASS chromium-mobile.first-present
+PASS chromium-mobile.touch
+FAIL chromium-mobile.play-win Coins were taken for an unaffordable upgrade
+
+1 !== 0
+
+PASS chromium-mobile.play-loss
+PASS chromium-mobile.clock-realtime
+PASS chromium-mobile.accessibility
+PASS chromium-mobile.continue-leaderboard
+PASS chromium-mobile.pending-score-after-continue
+PASS chromium-mobile.full-board
+PASS chromium-mobile.storage-blocked
+PASS chromium-mobile.storage-invalid
+PASS chromium-mobile.storage-quota
+PASS chromium-mobile.full-board-prompt
+BLOCKED chromium-mobile.restart-clears-pending page.evaluate: Target crashed 

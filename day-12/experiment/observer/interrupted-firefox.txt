@@ -1,0 +1,36 @@
+PASS firefox-desktop.load-subpath
+PASS firefox-desktop.layout
+PASS firefox-desktop.first-present
+PASS firefox-desktop.keyboard
+PASS firefox-desktop.dialog-escape
+PASS firefox-desktop.result-escape
+PASS firefox-desktop.play-win
+PASS firefox-desktop.play-loss
+PASS firefox-desktop.clock-realtime
+PASS firefox-desktop.accessibility
+PASS firefox-desktop.continue-leaderboard
+PASS firefox-desktop.pending-score-after-continue
+PASS firefox-desktop.keyboard-after-dialogs
+PASS firefox-desktop.full-board
+PASS firefox-desktop.storage-blocked
+PASS firefox-desktop.storage-invalid
+PASS firefox-desktop.storage-quota
+PASS firefox-desktop.full-board-prompt
+PASS firefox-desktop.restart-clears-pending
+PASS firefox-desktop.stage-motion
+PASS firefox-mobile.load-subpath
+PASS firefox-mobile.layout
+PASS firefox-mobile.first-present
+PASS firefox-mobile.touch
+FAIL firefox-mobile.play-win Coins were taken for an unaffordable upgrade
+
+1 !== 0
+
+PASS firefox-mobile.play-loss
+PASS firefox-mobile.clock-realtime
+FAIL firefox-mobile.accessibility page.evaluate: Page crashed
+BLOCKED firefox-mobile.continue-leaderboard locator.fill: Target page, context or browser has been closed
+Call log:
+[2m  - waiting for locator('#initials')[22m
+
+26 passed; 3 failed or blocked. Report: <workspace>\wt\verify\day-11.2\browser\observer-firefox.json

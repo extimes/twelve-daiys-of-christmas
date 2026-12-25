@@ -1,0 +1,21 @@
+{
+  "testedCommit": "a1f34985ddf5b89e2b5d65b2068640a5eb2dee7d797756a63d1523504a232b47",
+  "gameTree": "bb29797f04e40a721f6a0efd4fc9eae4ea877567bfc1336134efd8867bc8f90b",
+  "startedAt": "2026-12-23T22:06:50.877Z",
+  "checks": [
+    {
+      "name": "webkit-desktop.keyboard",
+      "status": "fail",
+      "error": "AssertionError [ERR_ASSERTION]: Not every control is reachable by keyboard\n+ actual - expected\n\n+ []\n- [\n-   'load:elf',\n-   'load:machine',\n-   'load:work',\n-   'make:elf',\n-   'make:machine',\n-   'make:work',\n-   'wrap:elf',\n-   'wrap:machine',\n-   'wrap:work'\n- ]\n\n    at Object.run (<worktree>\\day-11.2\\browser\\checks.cjs:168:12)\n    at async main (<worktree>\\day-11.2\\browser\\run.cjs:59:24)",
+      "records": [],
+      "faults": []
+    }
+  ],
+  "limitations": [
+    "Mobile checks emulate a 360x800 touch viewport, not physical devices.",
+    "Full games use an accelerated performance clock; clock-realtime uses normal time.",
+    "axe incomplete rules require human judgment; no automated scan proves accessibility.",
+    "Storage is local to this browser and origin. Read-before-write does not provide atomic cross-tab transactions."
+  ],
+  "finishedAt": "2026-12-23T22:06:51.493Z"
+}
