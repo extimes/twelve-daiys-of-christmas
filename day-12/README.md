@@ -41,6 +41,7 @@ Scores stay in your browser on your device. Nothing is sent anywhere, and there 
 | Check | By | Result |
 | :--- | :--- | :--- |
 | Playing the game | John | Good enough to ship |
+| Public site in Chrome, on Android and Windows | John | Tested after release |
 | Logic tests | Scripts | 44 of 44 passed |
 | Browser checks: 3 engines, desktop and phone size | Scripts | 111 of 111 passed |
 | Published files match the accepted ones | Script | [33 of 33 identical](experiment/package/README.md) |
@@ -54,7 +55,7 @@ Scores stay in your browser on your device. Nothing is sent anywhere, and there 
 
 ## Known limitations
 
-- **Not tested:** a real phone, Safari, or a screen reader. Automated phone checks used emulated screens.
+- **Not tested:** Safari, iPhones, or a screen reader. Automated phone checks used emulated screens.
 - **No WCAG compliance claim.** Some text contrast could not be judged automatically.
 - **The "+1" pop-up is still hard to read on mobile** ([D11-005](../day-11/issues/D11-005.md)).
 - Clearing your browser data clears your scores. Anyone can edit their own scores in browser tools.
