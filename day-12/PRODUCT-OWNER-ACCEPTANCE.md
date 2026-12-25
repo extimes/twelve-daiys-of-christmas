@@ -30,6 +30,8 @@ John played through the candidate and judged it good enough to ship. That is a p
 
 **Not recorded:** the device, the browser, the number of games, and which individual features were checked. This record does not assume any of them. In particular, it is not evidence of a real-phone, Safari or screen reader test.
 
+**After release:** on December 24, 2026, John reported testing the public GitHub Pages site in Chrome on Android and Chrome on Windows. The phone model, software versions and features checked were not recorded. This came after the acceptance decision and was not part of its basis.
+
 ### 2. Automated test results
 
 Run by AI agents and scripts, with no human judgment. Full games used an accelerated clock.
@@ -72,7 +74,7 @@ The results below come from the automated checks and the observer's review, not 
 
 ## Documented limitations
 
-- **Not verified:** a real phone, Safari, a screen reader, and some text contrast. Phone checks used emulated screens, and Playwright WebKit is not Safari.
+- **Not verified:** Safari, iPhones, a screen reader, and some text contrast. Automated phone checks used emulated screens, and Playwright WebKit is not Safari. At acceptance, no real-phone test was recorded; John has since tested on Android, as noted above.
 - **No WCAG compliance claim is made.**
 - **The "+1" pop-up is still hard to read on mobile** ([D11-005](../day-11/issues/D11-005.md)). It was not in this scope.
 - **One browser check can fail by chance.** The observer traced it to a timing flaw in the check, not the game.
