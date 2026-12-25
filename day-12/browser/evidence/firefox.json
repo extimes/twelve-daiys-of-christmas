@@ -1,0 +1,979 @@
+{
+  "testedCommit": "cbe234884815803731e1f84ab3315c88369676d9c45f47d3cd646bc3d9660f52",
+  "gameTree": "fbfca52a83d5d09fe529b020a0fd22244e2698c788afe9297b9e850c48957587",
+  "startedAt": "2026-12-23T22:10:28.414Z",
+  "checks": [
+    {
+      "name": "firefox-desktop.load-subpath",
+      "status": "pass",
+      "data": {
+        "images": 60,
+        "requests": 16,
+        "base": "http://127.0.0.1:60929/twelve-daiys-of-christmas/day-11.2/game/"
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-desktop.layout",
+      "status": "pass",
+      "data": {
+        "controls": {
+          "[data-station=\"make\"] .work": [
+            317,
+            48
+          ],
+          "[data-station=\"make\"] .buy[data-kind=\"elf\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"make\"] .buy[data-kind=\"machine\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"wrap\"] .work": [
+            317,
+            48
+          ],
+          "[data-station=\"wrap\"] .buy[data-kind=\"elf\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"wrap\"] .buy[data-kind=\"machine\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"load\"] .work": [
+            317,
+            48
+          ],
+          "[data-station=\"load\"] .buy[data-kind=\"elf\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"load\"] .buy[data-kind=\"machine\"]": [
+            194,
+            147
+          ]
+        },
+        "overflow": 0,
+        "hidden": []
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-desktop.first-present",
+      "status": "pass",
+      "data": {
+        "input": "mouse",
+        "state": {
+          "loaded": 1,
+          "coins": 5,
+          "left": "9:58",
+          "leftSeconds": 598,
+          "clock": "2:02 PM",
+          "intro": false,
+          "result": false,
+          "make": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand tools (×1)"
+          },
+          "wrap": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand ribbons (×1)"
+          },
+          "load": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand carrying (×1)"
+          }
+        }
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-desktop.keyboard",
+      "status": "pass",
+      "data": {
+        "navigationKey": "Tab",
+        "order": [
+          "make:work",
+          "make:elf",
+          "make:machine",
+          "wrap:work",
+          "wrap:elf",
+          "wrap:machine",
+          "load:work",
+          "load:elf",
+          "load:machine",
+          "body",
+          "make:work",
+          "make:elf",
+          "make:machine",
+          "wrap:work"
+        ],
+        "state": {
+          "loaded": 1,
+          "coins": 5,
+          "left": "9:59",
+          "leftSeconds": 599,
+          "clock": "2:01 PM",
+          "intro": false,
+          "result": false,
+          "make": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand tools (×1)"
+          },
+          "wrap": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand ribbons (×1)"
+          },
+          "load": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand carrying (×1)"
+          }
+        }
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-desktop.dialog-escape",
+      "status": "pass",
+      "data": {
+        "outcome": "introduction stays open"
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-desktop.result-escape",
+      "status": "pass",
+      "data": {
+        "outcome": "result stays open"
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-desktop.play-win",
+      "status": "pass",
+      "data": {
+        "clock": "accelerated",
+        "input": "scripted clicks from visible text",
+        "played": {
+          "spent": 2932,
+          "purchases": 23,
+          "overflow": 0,
+          "chargedWhileUnaffordable": 0,
+          "turns": 400
+        },
+        "result": {
+          "outcome": "won",
+          "loaded": "600 of 600",
+          "used": "5:22",
+          "left": "4:38"
+        }
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-desktop.play-loss",
+      "status": "pass",
+      "data": {
+        "clock": "accelerated",
+        "turns": 150,
+        "text": "You were 600 presents short. The whole line needed more speed, so try spending coins sooner."
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-desktop.clock-realtime",
+      "status": "pass",
+      "data": {
+        "run": {
+          "real": 6.016,
+          "game": 6
+        },
+        "paused": {
+          "real": 3.012,
+          "game": 0
+        },
+        "resumed": {
+          "real": 3.014,
+          "game": 3
+        },
+        "visibility": "simulated visibilitychange, not a real background tab"
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-desktop.accessibility",
+      "status": "pass",
+      "data": {},
+      "records": [
+        {
+          "scans": [
+            {
+              "label": "introduction",
+              "violations": [],
+              "needsHumanReview": [],
+              "passes": 15
+            },
+            {
+              "label": "playing",
+              "violations": [],
+              "needsHumanReview": [
+                {
+                  "id": "color-contrast",
+                  "impact": "serious",
+                  "help": "Elements must meet minimum color contrast ratio thresholds",
+                  "nodeCount": 2,
+                  "nodes": [
+                    {
+                      "target": "#note",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"make\"] > .scene[aria-hidden=\"true\"] > .status",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    }
+                  ]
+                }
+              ],
+              "passes": 22
+            },
+            {
+              "label": "result",
+              "violations": [],
+              "needsHumanReview": [],
+              "passes": 18
+            }
+          ],
+          "motion": {
+            "pop": 0.01,
+            "cool": "none"
+          },
+          "focusInside": true
+        }
+      ]
+    },
+    {
+      "name": "firefox-desktop.continue-leaderboard",
+      "status": "pass",
+      "data": {
+        "completedMs": 123400,
+        "bonusLoaded": 827,
+        "persistent": true
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-desktop.pending-score-after-continue",
+      "status": "pass",
+      "data": {
+        "savedOriginalTime": "2:03.4"
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-desktop.keyboard-after-dialogs",
+      "status": "pass",
+      "data": {
+        "ok": true
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-desktop.full-board",
+      "status": "pass",
+      "data": {
+        "rows": 10
+      },
+      "records": [
+        {
+          "label": "victory with a full board",
+          "violations": [],
+          "needsHumanReview": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodeCount": 46,
+              "nodes": [
+                {
+                  "target": "#resultTitle",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultText",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#result > div > dl > div:nth-child(1) > dt",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultLoaded",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultUsedLabel",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultUsed",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultLeftLabel",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultLeft",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#scoreTime",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#scoreRank",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "label",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#initials",
+                  "summary": "Fix any of the following:\n  Element has no value; test color contrast with a value entered"
+                },
+                {
+                  "target": ".save",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#keep",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#restart",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScoresTitle",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(1) > span:nth-child(1)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(1) > span:nth-child(2)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(1) > span:nth-child(3)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(2) > span:nth-child(1)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(2) > span:nth-child(2)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(2) > span:nth-child(3)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(3) > span:nth-child(1)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(3) > span:nth-child(2)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(3) > span:nth-child(3)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(4) > span:nth-child(1)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(4) > span:nth-child(2)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(4) > span:nth-child(3)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(5) > span:nth-child(1)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(5) > span:nth-child(2)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(5) > span:nth-child(3)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(6) > span:nth-child(1)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(6) > span:nth-child(2)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(6) > span:nth-child(3)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(7) > span:nth-child(1)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(7) > span:nth-child(2)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(7) > span:nth-child(3)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(8) > span:nth-child(1)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(8) > span:nth-child(2)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultScores > .score-list > li:nth-child(8) > span:nth-child(3)",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                }
+              ]
+            }
+          ],
+          "passes": 22
+        }
+      ]
+    },
+    {
+      "name": "firefox-desktop.storage-blocked",
+      "status": "pass",
+      "data": {
+        "gracefulFallback": true
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-desktop.storage-invalid",
+      "status": "pass",
+      "data": {
+        "playable": true
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-desktop.storage-quota",
+      "status": "pass",
+      "data": {
+        "quotaFallback": true,
+        "memorySurvivesRestart": true
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-desktop.full-board-prompt",
+      "status": "pass",
+      "data": {
+        "prompted": true,
+        "fastestTenRetained": true
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-desktop.restart-clears-pending",
+      "status": "pass",
+      "data": {
+        "pendingCleared": true
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-desktop.stage-motion",
+      "status": "pass",
+      "data": {
+        "nonblocking": true,
+        "cleanedUp": true,
+        "reducedMotion": true
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-mobile.load-subpath",
+      "status": "pass",
+      "data": {
+        "images": 60,
+        "requests": 16,
+        "base": "http://127.0.0.1:60929/twelve-daiys-of-christmas/day-11.2/game/"
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-mobile.layout",
+      "status": "pass",
+      "data": {
+        "controls": {
+          "[data-station=\"make\"] .work": [
+            109,
+            62
+          ],
+          "[data-station=\"make\"] .buy[data-kind=\"elf\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"make\"] .buy[data-kind=\"machine\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"wrap\"] .work": [
+            109,
+            62
+          ],
+          "[data-station=\"wrap\"] .buy[data-kind=\"elf\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"wrap\"] .buy[data-kind=\"machine\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"load\"] .work": [
+            109,
+            62
+          ],
+          "[data-station=\"load\"] .buy[data-kind=\"elf\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"load\"] .buy[data-kind=\"machine\"]": [
+            149,
+            109
+          ]
+        },
+        "overflow": 0,
+        "hidden": []
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-mobile.first-present",
+      "status": "pass",
+      "data": {
+        "input": "touchscreen tap",
+        "state": {
+          "loaded": 1,
+          "coins": 5,
+          "left": "9:58",
+          "leftSeconds": 598,
+          "clock": "2:02 PM",
+          "intro": false,
+          "result": false,
+          "make": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand tools (×1)"
+          },
+          "wrap": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand ribbons (×1)"
+          },
+          "load": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand carrying (×1)"
+          }
+        }
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-mobile.touch",
+      "status": "pass",
+      "data": {
+        "tap": "touchscreen",
+        "holdAndCancel": "dispatched PointerEvents",
+        "held": {
+          "pointerup": 4,
+          "pointercancel": 4
+        },
+        "first": {
+          "loaded": 1,
+          "coins": 5,
+          "left": "9:59",
+          "leftSeconds": 599,
+          "clock": "2:01 PM",
+          "intro": false,
+          "result": false,
+          "make": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand tools (×1)"
+          },
+          "wrap": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand ribbons (×1)"
+          },
+          "load": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand carrying (×1)"
+          }
+        }
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-mobile.play-win",
+      "status": "pass",
+      "data": {
+        "clock": "accelerated",
+        "input": "scripted clicks from visible text",
+        "played": {
+          "spent": 2932,
+          "purchases": 23,
+          "overflow": 0,
+          "chargedWhileUnaffordable": 0,
+          "turns": 400
+        },
+        "result": {
+          "outcome": "won",
+          "loaded": "600 of 600",
+          "used": "5:22",
+          "left": "4:38"
+        }
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-mobile.play-loss",
+      "status": "pass",
+      "data": {
+        "clock": "accelerated",
+        "turns": 150,
+        "text": "You were 600 presents short. The whole line needed more speed, so try spending coins sooner."
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-mobile.clock-realtime",
+      "status": "pass",
+      "data": {
+        "run": {
+          "real": 6.012,
+          "game": 6
+        },
+        "paused": {
+          "real": 3.018,
+          "game": 0
+        },
+        "resumed": {
+          "real": 3.013,
+          "game": 3
+        },
+        "visibility": "simulated visibilitychange, not a real background tab"
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-mobile.accessibility",
+      "status": "pass",
+      "data": {},
+      "records": [
+        {
+          "scans": [
+            {
+              "label": "introduction",
+              "violations": [],
+              "needsHumanReview": [],
+              "passes": 15
+            },
+            {
+              "label": "playing",
+              "violations": [],
+              "needsHumanReview": [
+                {
+                  "id": "color-contrast",
+                  "impact": "serious",
+                  "help": "Elements must meet minimum color contrast ratio thresholds",
+                  "nodeCount": 18,
+                  "nodes": [
+                    {
+                      "target": "#note",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"make\"] > .body > h2",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"make\"] > .body > .waiting > .count",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"make\"] > .body > dl > div:nth-child(1) > dt",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"make\"] > .body > dl > div:nth-child(1) > .elves",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"make\"] > .body > dl > div:nth-child(2) > dt",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"make\"] > .body > dl > div:nth-child(2) > .rate",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"make\"] > .body > dl > .kit > dt",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"make\"] > .body > dl > .kit > .machine",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"wrap\"] > .body > h2",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"wrap\"] > .body > .waiting > .count",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"wrap\"] > .body > dl > div:nth-child(1) > dt",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"wrap\"] > .body > dl > div:nth-child(1) > .elves",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"wrap\"] > .body > dl > div:nth-child(2) > dt",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"wrap\"] > .body > dl > div:nth-child(2) > .rate",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"wrap\"] > .body > dl > .kit > dt",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"wrap\"] > .body > dl > .kit > .machine",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"load\"] > .body > h2",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    }
+                  ]
+                }
+              ],
+              "passes": 22
+            },
+            {
+              "label": "result",
+              "violations": [],
+              "needsHumanReview": [],
+              "passes": 18
+            }
+          ],
+          "motion": {
+            "pop": 0.01,
+            "cool": "none"
+          },
+          "focusInside": true
+        }
+      ]
+    },
+    {
+      "name": "firefox-mobile.continue-leaderboard",
+      "status": "pass",
+      "data": {
+        "completedMs": 123400,
+        "bonusLoaded": 827,
+        "persistent": true
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-mobile.pending-score-after-continue",
+      "status": "pass",
+      "data": {
+        "savedOriginalTime": "2:03.4"
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-mobile.full-board",
+      "status": "pass",
+      "data": {
+        "rows": 10
+      },
+      "records": [
+        {
+          "label": "victory with a full board",
+          "violations": [],
+          "needsHumanReview": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodeCount": 15,
+              "nodes": [
+                {
+                  "target": "#resultTitle",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultText",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#result > div > dl > div:nth-child(1) > dt",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultLoaded",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultUsedLabel",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultUsed",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultLeftLabel",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#resultLeft",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#scoreTime",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#scoreRank",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "label",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#initials",
+                  "summary": "Fix any of the following:\n  Element has no value; test color contrast with a value entered"
+                },
+                {
+                  "target": ".save",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#keep",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                },
+                {
+                  "target": "#restart",
+                  "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                }
+              ]
+            }
+          ],
+          "passes": 23
+        }
+      ]
+    },
+    {
+      "name": "firefox-mobile.storage-blocked",
+      "status": "pass",
+      "data": {
+        "gracefulFallback": true
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-mobile.storage-invalid",
+      "status": "pass",
+      "data": {
+        "playable": true
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-mobile.storage-quota",
+      "status": "pass",
+      "data": {
+        "quotaFallback": true,
+        "memorySurvivesRestart": true
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-mobile.full-board-prompt",
+      "status": "pass",
+      "data": {
+        "prompted": true,
+        "fastestTenRetained": true
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-mobile.restart-clears-pending",
+      "status": "pass",
+      "data": {
+        "pendingCleared": true
+      },
+      "records": []
+    },
+    {
+      "name": "firefox-mobile.stage-motion",
+      "status": "pass",
+      "data": {
+        "nonblocking": true,
+        "cleanedUp": true,
+        "reducedMotion": true
+      },
+      "records": []
+    }
+  ],
+  "limitations": [
+    "Mobile checks emulate a 360x800 touch viewport, not physical devices.",
+    "Full games use an accelerated performance clock; clock-realtime uses normal time.",
+    "axe incomplete rules require human judgment; no automated scan proves accessibility.",
+    "Storage is local to this browser and origin. Read-before-write does not provide atomic cross-tab transactions."
+  ],
+  "finishedAt": "2026-12-23T22:12:41.209Z"
+}

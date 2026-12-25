@@ -1,0 +1,46 @@
+PASS  start: empty workshop, no coins, clock at zero
+PASS  restart: a new state shares nothing with a finished game
+PASS  first present can be made, wrapped and loaded by hand for free
+PASS  starvation: no wrapping without toys, no loading without wrapped presents
+PASS  starved elves do not bank work for later
+PASS  hand cooldown is shared by all stations
+PASS  partial batch: a x5 hand action moves only what exists
+PASS  automation runs at the documented rate at every station and machine level
+PASS  machinery multiplies hand output
+PASS  quotes match what a purchase really does
+PASS  coins come only from loading
+PASS  overspending refused at one coin short, accepted at the exact price
+PASS  elf and machine limits hold
+PASS  bottleneck: fast Make and slow Wrap builds a backlog, upgrading Wrap moves it to Load
+PASS  conservation, whole numbers and no negatives over random play
+PASS  time: result does not depend on how frames are sliced
+PASS  advance and actions never modify the state passed in
+PASS  boundary: still playing just before departure, lost exactly at ten minutes
+PASS  boundary: a present loaded in the final step wins
+PASS  overshoot: loading stops exactly at the target
+PASS  completion time: null until the target, then fixed for good
+PASS  completion time: automatic loading records the step that reached the target
+PASS  keep playing: everything is kept and work goes on
+PASS  keep playing: time left over from the winning frame is not charged
+PASS  keep playing: only a win can be continued
+PASS  keep playing: winning in the final step can still be continued
+PASS  terminal states are frozen
+PASS  balance (simulated): Attentive: upgrades the slowest station -> won
+PASS  balance (simulated): Relaxed first-timer: works every 2 s, shops every 8 s -> won
+PASS  balance (simulated): Impulse buyer: always takes the cheapest offer anywhere -> won
+PASS  balance (simulated): Hands only: never buys anything -> lost
+PASS  balance (simulated): Toy hoarder: spends only on Manufacture -> lost
+PASS  balance (simulated): Walks away after one elf per station -> lost
+PASS  leaderboard: absent, malformed and non-array data are empty
+PASS  leaderboard: invalid records are discarded, extra properties are removed
+PASS  leaderboard: ranks fastest ten, keeps ties in insertion order
+PASS  leaderboard: initials require exactly three letters or digits
+PASS  leaderboard: invalid completion times never write
+PASS  leaderboard: unavailable storage and throwing getters are harmless
+PASS  leaderboard: quota failure preserves previous records and returns unsaved result
+PASS  leaderboard: persistence survives new reader and time displays simulation precision
+PASS  leaderboard: qualification uses earlier-first ties and exact tenth place
+PASS  leaderboard: visit fallback merges without duplicating persisted records
+PASS  leaderboard: rereads new records from another tab before inserting
+
+44 passed, 0 failed

@@ -1,0 +1,739 @@
+{
+  "startedAt": "2026-12-25T01:12:18.023Z",
+  "checks": [
+    {
+      "name": "webkit-desktop.load-subpath",
+      "status": "pass",
+      "data": {
+        "images": 60,
+        "requests": 15,
+        "base": "http://127.0.0.1:56775/twelve-daiys-of-christmas/day-11.2/game/"
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-desktop.layout",
+      "status": "pass",
+      "data": {
+        "controls": {
+          "[data-station=\"make\"] .work": [
+            317,
+            48
+          ],
+          "[data-station=\"make\"] .buy[data-kind=\"elf\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"make\"] .buy[data-kind=\"machine\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"wrap\"] .work": [
+            317,
+            48
+          ],
+          "[data-station=\"wrap\"] .buy[data-kind=\"elf\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"wrap\"] .buy[data-kind=\"machine\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"load\"] .work": [
+            317,
+            48
+          ],
+          "[data-station=\"load\"] .buy[data-kind=\"elf\"]": [
+            194,
+            147
+          ],
+          "[data-station=\"load\"] .buy[data-kind=\"machine\"]": [
+            194,
+            147
+          ]
+        },
+        "overflow": 0,
+        "hidden": []
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-desktop.first-present",
+      "status": "pass",
+      "data": {
+        "input": "mouse",
+        "state": {
+          "loaded": 1,
+          "coins": 5,
+          "left": "9:58",
+          "leftSeconds": 598,
+          "clock": "2:02 PM",
+          "intro": false,
+          "result": false,
+          "make": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand tools (×1)"
+          },
+          "wrap": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand ribbons (×1)"
+          },
+          "load": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand carrying (×1)"
+          }
+        }
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-desktop.keyboard",
+      "status": "pass",
+      "data": {
+        "navigationKey": "Tab",
+        "order": [
+          "make:work",
+          "make:elf",
+          "make:machine",
+          "wrap:work",
+          "wrap:elf",
+          "wrap:machine",
+          "load:work",
+          "load:elf",
+          "load:machine",
+          "body",
+          "make:work",
+          "make:elf",
+          "make:machine",
+          "wrap:work"
+        ],
+        "state": {
+          "loaded": 1,
+          "coins": 5,
+          "left": "9:59",
+          "leftSeconds": 599,
+          "clock": "2:01 PM",
+          "intro": false,
+          "result": false,
+          "make": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand tools (×1)"
+          },
+          "wrap": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand ribbons (×1)"
+          },
+          "load": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand carrying (×1)"
+          }
+        }
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-desktop.dialog-escape",
+      "status": "pass",
+      "data": {
+        "outcome": "introduction stays open"
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-desktop.result-escape",
+      "status": "pass",
+      "data": {
+        "outcome": "result stays open"
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-desktop.play-win",
+      "status": "pass",
+      "data": {
+        "clock": "accelerated",
+        "input": "scripted clicks from visible text",
+        "played": {
+          "spent": 2932,
+          "purchases": 23,
+          "overflow": 0,
+          "chargedWhileUnaffordable": 0,
+          "turns": 392
+        },
+        "result": {
+          "outcome": "won",
+          "loaded": "600 of 600",
+          "used": "5:26",
+          "left": "4:34"
+        }
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-desktop.play-loss",
+      "status": "pass",
+      "data": {
+        "clock": "accelerated",
+        "turns": 150,
+        "text": "You were 600 presents short. The whole line needed more speed, so try spending coins sooner."
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-desktop.clock-realtime",
+      "status": "pass",
+      "data": {
+        "run": {
+          "real": 6.021,
+          "game": 6
+        },
+        "paused": {
+          "real": 3.04,
+          "game": 0
+        },
+        "resumed": {
+          "real": 3.028,
+          "game": 3
+        },
+        "visibility": "simulated visibilitychange, not a real background tab"
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-desktop.accessibility",
+      "status": "pass",
+      "data": {},
+      "records": [
+        {
+          "scans": [
+            {
+              "label": "introduction",
+              "violations": [],
+              "needsHumanReview": [],
+              "passes": 15
+            },
+            {
+              "label": "playing",
+              "violations": [],
+              "needsHumanReview": [
+                {
+                  "id": "color-contrast",
+                  "impact": "serious",
+                  "help": "Elements must meet minimum color contrast ratio thresholds",
+                  "nodeCount": 2,
+                  "nodes": [
+                    {
+                      "target": "#note",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"make\"] > .scene[aria-hidden=\"true\"] > .status",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    }
+                  ]
+                }
+              ],
+              "passes": 22
+            },
+            {
+              "label": "result",
+              "violations": [],
+              "needsHumanReview": [],
+              "passes": 18
+            }
+          ],
+          "motion": {
+            "pop": 0.01,
+            "cool": "none"
+          },
+          "focusInside": true
+        }
+      ]
+    },
+    {
+      "name": "webkit-desktop.continue-leaderboard",
+      "status": "pass",
+      "data": {
+        "completedMs": 123400,
+        "bonusLoaded": 828,
+        "persistent": true
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-desktop.pending-score-after-continue",
+      "status": "pass",
+      "data": {
+        "savedOriginalTime": "2:03.4"
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-desktop.keyboard-after-dialogs",
+      "status": "pass",
+      "data": {
+        "ok": true
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-desktop.full-board",
+      "status": "pass",
+      "data": {
+        "rows": 10
+      },
+      "records": [
+        {
+          "label": "victory with a full board",
+          "violations": [],
+          "needsHumanReview": [],
+          "passes": 23
+        }
+      ]
+    },
+    {
+      "name": "webkit-desktop.storage-blocked",
+      "status": "pass",
+      "data": {
+        "gracefulFallback": true
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-desktop.storage-invalid",
+      "status": "pass",
+      "data": {
+        "playable": true
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-desktop.storage-quota",
+      "status": "pass",
+      "data": {
+        "quotaFallback": true,
+        "memorySurvivesRestart": true
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-desktop.full-board-prompt",
+      "status": "pass",
+      "data": {
+        "prompted": true,
+        "fastestTenRetained": true
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-desktop.restart-clears-pending",
+      "status": "pass",
+      "data": {
+        "pendingCleared": true
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-desktop.stage-motion",
+      "status": "pass",
+      "data": {
+        "nonblocking": true,
+        "cleanedUp": true,
+        "reducedMotion": true
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-mobile.load-subpath",
+      "status": "pass",
+      "data": {
+        "images": 60,
+        "requests": 15,
+        "base": "http://127.0.0.1:56775/twelve-daiys-of-christmas/day-11.2/game/"
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-mobile.layout",
+      "status": "pass",
+      "data": {
+        "controls": {
+          "[data-station=\"make\"] .work": [
+            109,
+            62
+          ],
+          "[data-station=\"make\"] .buy[data-kind=\"elf\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"make\"] .buy[data-kind=\"machine\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"wrap\"] .work": [
+            109,
+            62
+          ],
+          "[data-station=\"wrap\"] .buy[data-kind=\"elf\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"wrap\"] .buy[data-kind=\"machine\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"load\"] .work": [
+            109,
+            62
+          ],
+          "[data-station=\"load\"] .buy[data-kind=\"elf\"]": [
+            149,
+            109
+          ],
+          "[data-station=\"load\"] .buy[data-kind=\"machine\"]": [
+            149,
+            109
+          ]
+        },
+        "overflow": 0,
+        "hidden": []
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-mobile.first-present",
+      "status": "pass",
+      "data": {
+        "input": "touchscreen tap",
+        "state": {
+          "loaded": 1,
+          "coins": 5,
+          "left": "9:58",
+          "leftSeconds": 598,
+          "clock": "2:02 PM",
+          "intro": false,
+          "result": false,
+          "make": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand tools (×1)"
+          },
+          "wrap": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand ribbons (×1)"
+          },
+          "load": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand carrying (×1)"
+          }
+        }
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-mobile.touch",
+      "status": "pass",
+      "data": {
+        "tap": "touchscreen",
+        "holdAndCancel": "dispatched PointerEvents",
+        "held": {
+          "pointerup": 4,
+          "pointercancel": 4
+        },
+        "first": {
+          "loaded": 1,
+          "coins": 5,
+          "left": "9:59",
+          "leftSeconds": 599,
+          "clock": "2:01 PM",
+          "intro": false,
+          "result": false,
+          "make": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand tools (×1)"
+          },
+          "wrap": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand ribbons (×1)"
+          },
+          "load": {
+            "count": 0,
+            "elves": "0 of 6",
+            "machine": "Hand carrying (×1)"
+          }
+        }
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-mobile.play-win",
+      "status": "pass",
+      "data": {
+        "clock": "accelerated",
+        "input": "scripted clicks from visible text",
+        "played": {
+          "spent": 2932,
+          "purchases": 23,
+          "overflow": 0,
+          "chargedWhileUnaffordable": 0,
+          "turns": 388
+        },
+        "result": {
+          "outcome": "won",
+          "loaded": "600 of 600",
+          "used": "5:27",
+          "left": "4:33"
+        }
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-mobile.play-loss",
+      "status": "pass",
+      "data": {
+        "clock": "accelerated",
+        "turns": 150,
+        "text": "You were 600 presents short. The whole line needed more speed, so try spending coins sooner."
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-mobile.clock-realtime",
+      "status": "pass",
+      "data": {
+        "run": {
+          "real": 6.041,
+          "game": 6
+        },
+        "paused": {
+          "real": 3.024,
+          "game": 0
+        },
+        "resumed": {
+          "real": 3.018,
+          "game": 3
+        },
+        "visibility": "simulated visibilitychange, not a real background tab"
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-mobile.accessibility",
+      "status": "pass",
+      "data": {},
+      "records": [
+        {
+          "scans": [
+            {
+              "label": "introduction",
+              "violations": [],
+              "needsHumanReview": [],
+              "passes": 15
+            },
+            {
+              "label": "playing",
+              "violations": [],
+              "needsHumanReview": [
+                {
+                  "id": "color-contrast",
+                  "impact": "serious",
+                  "help": "Elements must meet minimum color contrast ratio thresholds",
+                  "nodeCount": 18,
+                  "nodes": [
+                    {
+                      "target": "#note",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"make\"] > .body > h2",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"make\"] > .body > .waiting > .count",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"make\"] > .body > dl > div:nth-child(1) > dt",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"make\"] > .body > dl > div:nth-child(1) > .elves",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"make\"] > .body > dl > div:nth-child(2) > dt",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"make\"] > .body > dl > div:nth-child(2) > .rate",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"make\"] > .body > dl > .kit > dt",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"make\"] > .body > dl > .kit > .machine",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"wrap\"] > .body > h2",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"wrap\"] > .body > .waiting > .count",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"wrap\"] > .body > dl > div:nth-child(1) > dt",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"wrap\"] > .body > dl > div:nth-child(1) > .elves",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"wrap\"] > .body > dl > div:nth-child(2) > dt",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"wrap\"] > .body > dl > div:nth-child(2) > .rate",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"wrap\"] > .body > dl > .kit > dt",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"wrap\"] > .body > dl > .kit > .machine",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    },
+                    {
+                      "target": "section[data-station=\"load\"] > .body > h2",
+                      "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+                    }
+                  ]
+                }
+              ],
+              "passes": 22
+            },
+            {
+              "label": "result",
+              "violations": [],
+              "needsHumanReview": [],
+              "passes": 18
+            }
+          ],
+          "motion": {
+            "pop": 0.01,
+            "cool": "none"
+          },
+          "focusInside": true
+        }
+      ]
+    },
+    {
+      "name": "webkit-mobile.continue-leaderboard",
+      "status": "pass",
+      "data": {
+        "completedMs": 123400,
+        "bonusLoaded": 827,
+        "persistent": true
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-mobile.pending-score-after-continue",
+      "status": "pass",
+      "data": {
+        "savedOriginalTime": "2:03.4"
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-mobile.full-board",
+      "status": "pass",
+      "data": {
+        "rows": 10
+      },
+      "records": [
+        {
+          "label": "victory with a full board",
+          "violations": [],
+          "needsHumanReview": [],
+          "passes": 24
+        }
+      ]
+    },
+    {
+      "name": "webkit-mobile.storage-blocked",
+      "status": "pass",
+      "data": {
+        "gracefulFallback": true
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-mobile.storage-invalid",
+      "status": "pass",
+      "data": {
+        "playable": true
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-mobile.storage-quota",
+      "status": "pass",
+      "data": {
+        "quotaFallback": true,
+        "memorySurvivesRestart": true
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-mobile.full-board-prompt",
+      "status": "pass",
+      "data": {
+        "prompted": true,
+        "fastestTenRetained": true
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-mobile.restart-clears-pending",
+      "status": "pass",
+      "data": {
+        "pendingCleared": true
+      },
+      "records": []
+    },
+    {
+      "name": "webkit-mobile.stage-motion",
+      "status": "pass",
+      "data": {
+        "nonblocking": true,
+        "cleanedUp": true,
+        "reducedMotion": true
+      },
+      "records": []
+    }
+  ],
+  "limitations": [
+    "Mobile checks emulate a 360x800 touch viewport, not physical devices.",
+    "Full games use an accelerated performance clock; clock-realtime uses normal time.",
+    "axe incomplete rules require human judgment; no automated scan proves accessibility.",
+    "Storage is local to this browser and origin. Read-before-write does not provide atomic cross-tab transactions."
+  ],
+  "finishedAt": "2026-12-25T01:14:55.811Z"
+}

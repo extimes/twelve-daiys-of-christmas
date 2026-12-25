@@ -74,7 +74,7 @@ You can start on any day or follow the entire series in sequence.
 | Dec 22 | 💃 [**9 Ladies Dancing**](./day-09/) | Turning approved artwork into a video trailer: animation, continuity, editing and the work required to reach a usable result. |
 | Dec 23 | 💻 [**10 Lords a-Coding**](./day-10/) | Autonomous software engineering: implementation, testing, gameplay simulation and human acceptance. |
 | Dec 24 | 🎵 [**11 Pipers Pipelining**](./day-11/) | Cross-model AI software delivery: agent orchestration, independent verification, pipeline reliability and release governance. |
-| Dec 25 | 🎮 **12 Drummers Drumming** | The Christmas Day finale! |
+| Dec 25 | 🎮 [**12 Drummers Drumming**](./day-12/) | The Christmas Day finale! Two AI agents from different vendors, working as equals, finish the game. [**Play it**](https://extimes.github.io/twelve-daiys-of-christmas/day-12/game/). |
 
 ---
 
@@ -114,6 +114,8 @@ Between now and then, we'll explore the individual building blocks, the opportun
 Will it all come together by Christmas morning?
 
 Well, that's part of the experiment.
+
+**It did.** [Play Santa's Workshop](https://extimes.github.io/twelve-daiys-of-christmas/day-12/game/), or [read how it was built](./day-12/).
 
 ---
 
