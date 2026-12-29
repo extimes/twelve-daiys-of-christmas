@@ -1,6 +1,8 @@
 # 🎄 The Twelve dAIys of Christmas
 
-**12 Days. 12 AI Experiments. One Christmas Day Finale.**
+**12 Days. 12 AI Experiments. One Playable Christmas Day Finale.**
+
+**The series is complete.** [Play Santa's Workshop](https://extimes.github.io/twelve-daiys-of-christmas/day-12/game/), [read **The Twelve dAIys of Christmas - Unwrapped**](./unwrapped/) for the errors, issues and effort behind it, or [**download the complete published content**](./downloads/).
 
 📅 December 14–25, 2026  
 🎅 Created by John Zak
@@ -11,11 +13,11 @@ What can you actually accomplish with AI using tools available to practically an
 
 How much technical expertise do you need? How much does it cost? What happens when things go wrong? And how much of what we're being told about AI holds up when we actually try it?
 
-Over twelve days, I'm exploring those questions through a series of Christmas-themed AI experiments, published daily on LinkedIn.
+Over twelve days, I explored those questions through a series of Christmas-themed AI experiments, published daily on LinkedIn.
 
-We'll start with familiar AI chatbots, progressively introduce more sophisticated capabilities, and work toward building a playable browser game for Christmas Day.
+We started with familiar AI chatbots, progressively introduced more sophisticated capabilities, and built a playable browser game for Christmas Day.
 
-Along the way, we'll explore the implications for business, technology, productivity, governance, and decision-making.
+Along the way, we explored the implications for business, technology, productivity, governance, and decision-making.
 
 Santa's workshop is our testing ground.
 
@@ -105,17 +107,9 @@ The goal is to make these experiments accessible using free or freemium AI tools
 
 Pricing, model availability, and free-tier allowances may change over time.
 
-## 🎮 Where Is This All Going?
+## 🎮 The Christmas Day Finale
 
-On Christmas Day, we'll bring together capabilities explored throughout the series to create a playable holiday browser game.
-
-Between now and then, we'll explore the individual building blocks, the opportunities they create, and the challenges of getting them to work together.
-
-Will it all come together by Christmas morning?
-
-Well, that's part of the experiment.
-
-**It did.** [Play Santa's Workshop](https://extimes.github.io/twelve-daiys-of-christmas/day-12/game/), or [read how it was built](./day-12/).
+The individual experiments came together in a playable holiday browser game, published for Christmas Day. [Play Santa's Workshop](https://extimes.github.io/twelve-daiys-of-christmas/day-12/game/), or [read how it was built](./day-12/).
 
 ---
 
@@ -125,7 +119,7 @@ Try the experiments. Change the prompts. Challenge the assumptions. Break things
 
 If you get different results, discover a better approach, or see an application in your own organization, I'd love to hear about it.
 
-Follow the series on [LinkedIn](https://linkedin.com/in/JohnZak) or bookmark this repository and check back daily.
+Follow the series on [LinkedIn](https://linkedin.com/in/JohnZak), [read Unwrapped](./unwrapped/) or [download the published archive](./downloads/).
 
 **Happy experimenting, and Merry Christmas!** 🎄
 
